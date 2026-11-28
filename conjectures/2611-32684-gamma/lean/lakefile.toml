@@ -1,0 +1,12 @@
+name = "gamma"
+version = "1.0.0"
+defaultTargets = ["Gamma", "Challenge", "Solution"]
+
+[[lean_lib]]
+name = "Gamma"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

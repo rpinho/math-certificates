@@ -1,0 +1,21 @@
+name: Palomar full preflight
+
+on:
+  push:
+    branches: [palomar-preflight]
+
+permissions:
+  contents: read
+
+jobs:
+  gamma:
+    name: Chromatic derivative
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@952cc3697b3f335c6cc0c21932e55ee92921dd35
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 952cc3697b3f335c6cc0c21932e55ee92921dd35
+      request_id: gamma2611326
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"conjectures/2611-32684-gamma/lean","comparator_config_path":"conjectures/2611-32684-gamma/lean/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
