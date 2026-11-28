@@ -2,12 +2,13 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "d3_minimal_periodicity",
-    "d4_minimal_periodicity",
-    "d5_minimal_periodicity",
-    "all_d_ge_6_minimal_periodicity",
-    "d4_refutes_conj4",
-    "all_d_ge_6_refutes_conj4"
+    "PalomarSumfree3.greedy_sequence_exists_uniquely",
+    "PalomarSumfree3.d3_minimal_periodicity",
+    "PalomarSumfree3.d4_minimal_periodicity",
+    "PalomarSumfree3.d5_minimal_periodicity",
+    "PalomarSumfree3.all_d_ge_6_minimal_periodicity",
+    "PalomarSumfree3.d4_refutes_conj4",
+    "PalomarSumfree3.all_d_ge_6_refutes_conj4"
   ],
   "permitted_axioms": [
     "propext",
