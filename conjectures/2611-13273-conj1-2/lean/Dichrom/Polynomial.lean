@@ -28,9 +28,7 @@ def Poly.deriv : Poly → Poly
   | .mul p q => .add (.mul p.deriv q) (.mul p q.deriv)
 
 def sumPoly (l : List α) (f : α → Poly) : Poly :=
-  match l with
-  | [] => .C 0
-  | a::t => .add (f a) (sumPoly t f)
+  l.foldr (fun a q => .add (f a) q) (.C 0)
 
 def falling (z : Poly) : Nat → Poly
   | 0 => .C 1

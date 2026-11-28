@@ -19,20 +19,21 @@ namespace Dichrom
 
 open Lean.Grind
 attribute [local instance] Semiring.natCast Ring.intCast
-variable {α K : Type} [CommRing K]
+variable {α β K : Type} [CommRing K]
+
+def total (l : List α) (f : α → K) : K :=
+  match l with
+  | [] => 0
+  | a :: as => f a + total as f
 
 def splits : List α → List (List α × List α)
   | [] => [([], [])]
   | a :: l => (splits l).map (fun (s,r) => (a::s,r)) ++
                 (splits l).map (fun (s,r) => (s,a::r))
 
+/-- A sublist and its complementary sublist account for every vertex. -/
 theorem split_size {l s r : List α} (h : (s,r) ∈ splits l) :
-    s.length + r.length = l.length := by
-  induction l generalizing s r with
-  | nil => simp [splits] at h; simp [h]
-  | cons a l ih =>
-    simp [splits] at h
-    rcases h with ⟨b,hm,rfl⟩ | ⟨b,c,hm,rfl,rfl⟩ <;> specialize ih hm <;> simp_all <;> omega
+    s.length + r.length = l.length := by sorry
 
 abbrev Blocks (α : Type) := List (List α)
 
@@ -64,9 +65,7 @@ def Poly.deriv : Poly → Poly
   | .mul p q => .add (.mul p.deriv q) (.mul p q.deriv)
 
 def sumPoly (l : List α) (f : α → Poly) : Poly :=
-  match l with
-  | [] => .C 0
-  | a::t => .add (f a) (sumPoly t f)
+  l.foldr (fun a q => .add (f a) q) (.C 0)
 
 def falling (z : Poly) : Nat → Poly
   | 0 => .C 1
@@ -80,8 +79,8 @@ def defect (ok : List α → Bool) (l : List α) : Poly :=
   .add (.mul .X p.deriv) (.mul (.C (-(l.length : Int))) p)
 
 def maps (cs : List β) : (n : Nat) → List (Fin n → β)
-  | 0 => [Fin.elim0]
   | n+1 => cs.flatMap (fun c => (maps cs n).map (fun f => Fin.cases c f))
+  | 0 => [Fin.elim0]
 
 structure Digraph (n : Nat) where
   arc : Fin n → Fin n → Bool
@@ -120,17 +119,17 @@ def mulC : List Int → List Int → List Int
   | a::t,u => addC (u.map (a*·)) (0::mulC t u)
 
 def rawCoeffs : Poly → List Int
-  | .C z => [z]
-  | .X => [0,1]
-  | .add p q => addC (rawCoeffs p) (rawCoeffs q)
   | .mul p q => mulC (rawCoeffs p) (rawCoeffs q)
+  | .add p q => addC (rawCoeffs p) (rawCoeffs q)
+  | .X => [0,1]
+  | .C z => [z]
 
 def consC (a : Int) (l : List Int) :=
   if l.isEmpty && a == 0 then [] else a::l
 
 def trim : List Int → List Int
-  | [] => []
   | a::t => consC a (trim t)
+  | [] => []
 
 /-- Monomial coefficients, constant first, with all trailing zeros removed. -/
 def Poly.coeffs (p : Poly) := trim (rawCoeffs p)

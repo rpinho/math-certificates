@@ -23,17 +23,17 @@ def mulC : List Int → List Int → List Int
   | a::t,u => addC (u.map (a*·)) (0::mulC t u)
 
 def rawCoeffs : Poly → List Int
-  | .C z => [z]
-  | .X => [0,1]
-  | .add p q => addC (rawCoeffs p) (rawCoeffs q)
   | .mul p q => mulC (rawCoeffs p) (rawCoeffs q)
+  | .add p q => addC (rawCoeffs p) (rawCoeffs q)
+  | .X => [0,1]
+  | .C z => [z]
 
 def consC (a : Int) (l : List Int) :=
   if l.isEmpty && a == 0 then [] else a::l
 
 def trim : List Int → List Int
-  | [] => []
   | a::t => consC a (trim t)
+  | [] => []
 
 /-- Monomial coefficients, constant first, with all trailing zeros removed. -/
 def Poly.coeffs (p : Poly) := trim (rawCoeffs p)

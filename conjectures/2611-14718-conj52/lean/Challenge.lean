@@ -183,16 +183,9 @@ def SeqDominatesStat {n : Nat} (G : SimpleGraph n) : Prop :=
 def Conjecture52 : Prop :=
   ∀ (n : Nat) (G : SimpleGraph n), maxDegreeLe3 G → SeqDominatesStat G
 
-def graphOfEdges {n : Nat} (edges : List (Nat × Nat)) : SimpleGraph n where
-  adj u v := decide (u ≠ v) && (edges.contains (u.val, v.val) || edges.contains (v.val, u.val))
-  symm u v := by simp [ne_comm, Bool.or_comm]
-  loopless v := by simp
-
 def F3Edges : List (Nat × Nat) :=
   [(0, 1), (0, 2), (0, 3), (1, 4), (2, 8), (3, 12), (4, 5),
    (5, 6), (5, 7), (6, 13), (8, 9), (9, 10), (9, 11), (10, 14)]
-
-def F3 : SimpleGraph 15 := graphOfEdges F3Edges
 
 /-- The unit at index `i` is numbered `L,h,R,a,b` at positions `5*i` through `5*i+4`.
 Rooting at the first left leaf gives the bridge parent of each later left leaf. -/
@@ -201,30 +194,21 @@ def chainParent (v : Nat) : Nat :=
   else if v % 5 = 3 then v - 2
   else v - 1
 
-private theorem chainParent_lt {v : Nat} (hv : v ≠ 0) : chainParent v < v := by
-  unfold chainParent
-  split <;> first | omega | split <;> omega
-
-def Fm (m : Nat) : SimpleGraph (5 * m) where
-  adj u v := decide ((u.val ≠ 0 ∧ v.val = chainParent u.val) ∨
-    (v.val ≠ 0 ∧ u.val = chainParent v.val))
-  symm u v := by simp [or_comm]
-  loopless v := by
-    simp only [or_self, decide_eq_false_iff_not]
-    exact fun ⟨h0, heq⟩ => (Nat.ne_of_lt (chainParent_lt h0)) heq.symm
-
-theorem F3_isTree : IsTree F3 := by sorry
-
-theorem F3_maxDegreeLe3 : maxDegreeLe3 F3 := by sorry
-
-theorem F3_Nstat : QProb.Eq (Nstat F3 6) ⟨1, 55, by decide⟩ := by sorry
-
-theorem F3_Nseq : QProb.Eq (Nseq F3 6) ⟨64, 3375, by decide⟩ := by sorry
+theorem fifteen_vertex_counterexample :
+    ∃ g : SimpleGraph 15,
+      (∀ u v, g.adj u v =
+        (decide (u ≠ v) && (F3Edges.contains (u.val, v.val) || F3Edges.contains (v.val, u.val)))) ∧
+      IsTree g ∧ maxDegreeLe3 g ∧ QProb.Eq (Nstat g 6) ⟨1, 55, by decide⟩ ∧
+      QProb.Eq (Nseq g 6) ⟨64, 3375, by decide⟩ ∧ QProb.Lt (Nstat g 6) (Nseq g 6) := by sorry
 
 theorem conj52_disproof_F3 : ¬ Conjecture52 := by sorry
 
-theorem infinite_family_Fm_disproof (m : Nat) (hm : 3 ≤ m) :
-    IsTree (Fm m) ∧ maxDegreeLe3 (Fm m) ∧
-    QProb.Lt (Nstat (Fm m) (2*m)) (Nseq (Fm m) (2*m)) ∧ ¬SeqDominatesStat (Fm m) := by sorry
+theorem tree_chain_counterexamples (m : Nat) (hm : 3 ≤ m) :
+    ∃ g : SimpleGraph (5 * m),
+      (∀ u v, g.adj u v =
+        decide ((u.val ≠ 0 ∧ v.val = chainParent u.val) ∨
+          (v.val ≠ 0 ∧ u.val = chainParent v.val))) ∧
+      IsTree g ∧ maxDegreeLe3 g ∧
+      QProb.Lt (Nstat g (2*m)) (Nseq g (2*m)) ∧ ¬SeqDominatesStat g := by sorry
 
 end SubcubicConj52

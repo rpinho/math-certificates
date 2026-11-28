@@ -2,12 +2,11 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "SubcubicConj52.F3_isTree",
-    "SubcubicConj52.F3_maxDegreeLe3",
-    "SubcubicConj52.F3_Nstat",
-    "SubcubicConj52.F3_Nseq",
+    "SubcubicConj52.fifteen_vertex_counterexample",
     "SubcubicConj52.conj52_disproof_F3",
-    "SubcubicConj52.infinite_family_Fm_disproof"
+    "SubcubicConj52.tree_chain_counterexamples",
+    "SubcubicConj52.NstatTotal_pos",
+    "SubcubicConj52.remOrder_lt"
   ],
   "permitted_axioms": [
     "propext",

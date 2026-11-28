@@ -9,8 +9,8 @@ variable {α β : Type} [DecidableEq β]
 
 /-- Explicit enumeration of maps, by independent choices at the vertices. -/
 def maps (cs : List β) : (n : Nat) → List (Fin n → β)
-  | 0 => [Fin.elim0]
   | n+1 => cs.flatMap (fun c => (maps cs n).map (fun f => Fin.cases c f))
+  | 0 => [Fin.elim0]
 
 def put (g : β → List α) (c : β) (s : List α) (d : β) := if d = c then s else g d
 

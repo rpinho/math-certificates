@@ -1,47 +1,79 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: "An infinite family of subcubic tree counterexamples to random sequential adsorption dominance"
-  description: "On a 15-vertex subcubic tree, random sequential adsorption gives probability 64/3375 of at most six occupied vertices, while a uniformly sampled maximal independent set gives probability 1/55. This strict CDF reversal refutes Higuita-Diaz, López and Roldán-Correa’s Conjecture 5.2. Lean also proves the reversal at threshold 2m for a chain of m five-vertex units for every m ≥ 3. The finite search over smaller graphs and the two unicyclic examples are outside the compared formalization."
-  authors: [Ricardo Pinho]
-  responsible_maintainers: [Ricardo Pinho]
+  name: An infinite family of subcubic tree counterexamples to random sequential adsorption dominance
+  description: On a 15-vertex subcubic tree, random sequential adsorption gives probability 64/3375
+    of at most six occupied vertices, while a uniformly sampled maximal independent set gives probability
+    1/55. This strict CDF reversal refutes Higuita-Diaz, López and Roldán-Correa’s Conjecture 5.2.
+    Lean also proves the reversal at threshold 2m for a chain of m five-vertex units for every m
+    ≥ 3. The finite search over smaller graphs and the two unicyclic examples are outside the compared
+    formalization.
+  authors:
+  - Ricardo Pinho
+  responsible_maintainers:
+  - Ricardo Pinho
   license: MIT
 classification:
-  arxiv: ["math.PR", "math.CO"]
-  msc2020: ["60C05", "05C69"]
+  arxiv:
+  - math.PR
+  - math.CO
+  msc2020:
+  - 60C05
+  - 05C69
 sources:
-  - title: "Random Sequential Adsorption versus the Uniform Ensemble of Jammed Configurations: Stochastic Dominance on Graphs"
-    authors: ["Robinson Higuita-Diaz", "Lykos López", "Alejandro Roldán-Correa"]
-    id: https://arxiv.org/abs/2611.14718v2
-    location: "Conjecture 5.2 and Section 2.1"
-    type: paper
-    relationship: background
-    note: "The formal CDF uses the paper's uniform vertex-deletion recursion."
-  - title: "An infinite family of subcubic tree counterexamples to random sequential adsorption dominance"
-    id: https://github.com/rpinho/math-certificates/tree/041de30858ffc3940fac3abf26c6c08683579dda/conjectures/2611-14718-conj52
-    type: other
-    relationship: formalizes
-    note: The original public packet contains the proof, code and referee evidence used here.
-  - title: Earlier independent counterexample
-    id: https://github.com/AmirMakir/broken-conjectures/commit/98ebee5037f45ab9812aa220518852e449438b28
-    type: web discussion
-    relationship: background
-    note: "AmirMakir disclosed the same 15-vertex tree and its minimum order before the present packet. This Lean development also checks the infinite chain family."
+- title: 'Random Sequential Adsorption versus the Uniform Ensemble of Jammed Configurations: Stochastic
+    Dominance on Graphs'
+  authors:
+  - Robinson Higuita-Diaz
+  - Lykos López
+  - Alejandro Roldán-Correa
+  id: https://arxiv.org/abs/2611.14718v2
+  location: Conjecture 5.2 and Section 2.1
+  type: paper
+  relationship: background
+  note: The formal CDF uses the paper's uniform vertex-deletion recursion.
+- title: An infinite family of subcubic tree counterexamples to random sequential adsorption dominance
+  id: https://github.com/rpinho/math-certificates/tree/041de30858ffc3940fac3abf26c6c08683579dda/conjectures/2611-14718-conj52
+  type: other
+  relationship: formalizes
+  note: The original public packet contains the proof, code and referee evidence used here.
+- title: Earlier independent counterexample
+  id: https://github.com/AmirMakir/broken-conjectures/commit/98ebee5037f45ab9812aa220518852e449438b28
+  type: web discussion
+  relationship: background
+  note: AmirMakir disclosed the same 15-vertex tree and its minimum order before the present packet.
+    This Lean development also checks the infinite chain family.
 status:
-  scope: "The explicit 15-vertex tree and the infinite family of subcubic trees. The comparison is at one threshold per tree."
-  known_gaps: ["The census, order minimality, unicyclic witnesses and global all-threshold comparisons are outside Lean coverage."]
+  scope: The explicit 15-vertex tree and the infinite family of subcubic trees. The comparison is
+    at one threshold per tree.
 automation:
   methods:
-    - method: agent
-      tool_setup: "Gemini 4 Carbon High via Antigravity CLI"
-      notes: Produced the mathematical argument or witness.
-    - method: agent
-      tool_setup: "GPT-6.2 Sol via Codex"
-      notes: "Produced the standalone Lean statement and proof code."
-    - method: agent
-      tool_setup: GPT-6.2 Sol via Codex
-      notes: Adapted the source and metadata for the Palomar preflight.
-  notes: "AI agents produced the statement, proof, and code. Lean checked the formal proof. GPT-6.2 Astra via Codex reviewed the mathematical result in a cross-family clean-room AI review. No human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and is listed to carry human responsibility for the entry."
+  - method: agent
+    models:
+    - Gemini 4 Carbon High
+    framework: Antigravity CLI
+    prompting_notes: Produced the mathematical argument or witness.
+  - method: agent
+    models:
+    - GPT-6.2 Sol
+    framework: Codex
+    prompting_notes: Produced the standalone Lean statement and proof code.
+  - method: agent
+    models:
+    - GPT-6.2 Sol
+    framework: Codex
+    prompting_notes: Adapted the source and metadata for the Palomar preflight.
+  notes: AI agents produced the statement, proof, and code. Lean checked the formal proof. GPT-6.2
+    Astra via Codex reviewed the mathematical result in a cross-family clean-room AI review. No
+    human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and
+    is listed to carry human responsibility for the entry.
 review:
   status: agent-reviewed
-  reviewers: ["GPT-6.2 Astra via Codex"]
-  notes: "The clean-room review upheld the mathematical reversal, with a caveat about an incorrect mass at other thresholds in the original JSON. The repaired replay reports no annotation errors, and the independent census covered 1,375,631 graphs. See referee/REFEREE.md and referee/referee_verify_repaired.log."
+  reviewers:
+  - GPT-6.2 Astra via Codex
+  notes: The clean-room review upheld the mathematical reversal, with a caveat about an incorrect
+    mass at other thresholds in the original JSON. The repaired replay reports no annotation errors,
+    and the independent census covered 1,375,631 graphs. See referee/REFEREE.md and referee/referee_verify_repaired.log.
+fidelity:
+  divergences: The census, order minimality, unicyclic witnesses and global all-threshold comparisons
+    are outside Lean coverage.

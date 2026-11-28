@@ -1,42 +1,69 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: "Minimal periodicity for the greedy 3-sumfree sequences seeded by 1, d−1, 2d−1"
-  description: "For the greedy strict 3-sumfree sequence beginning with 1, d−1, 2d−1 and d ≥ 3, the least zero-based preperiod, least period, and additive shift are (5,1,5) at d=3, (7,3,27) at d=4, and (13,10,104) at d=5. For every d ≥ 6 they are (d+3,d,8d−3). The period and shift at d=4 and the shift for every d ≥ 6 refute the corresponding formulas of van Berkel and Bosma’s Conjecture 4."
-  authors: [Ricardo Pinho]
-  responsible_maintainers: [Ricardo Pinho]
+  name: Minimal periodicity for the greedy 3-sumfree sequences seeded by 1, d−1, 2d−1
+  description: For the greedy strict 3-sumfree sequence beginning with 1, d−1, 2d−1 and d ≥ 3, the
+    least zero-based preperiod, least period, and additive shift are (5,1,5) at d=3, (7,3,27) at
+    d=4, and (13,10,104) at d=5. For every d ≥ 6 they are (d+3,d,8d−3). The period and shift at
+    d=4 and the shift for every d ≥ 6 refute the corresponding formulas of van Berkel and Bosma’s
+    Conjecture 4.
+  authors:
+  - Ricardo Pinho
+  responsible_maintainers:
+  - Ricardo Pinho
   license: MIT
 classification:
-  arxiv: ["math.NT", "math.CO"]
-  msc2020: ["11B13", "11B83"]
+  arxiv:
+  - math.NT
+  - math.CO
+  msc2020:
+  - 11B13
+  - 11B83
 sources:
-  - title: "On t-sumfree sequences"
-    authors: ["Daan van Berkel", "Wieb Bosma"]
-    id: https://arxiv.org/abs/2609.16843v2
-    location: "Conjecture 4 and Lemma 3"
-    type: paper
-    relationship: background
-    note: "Conjecture 4 and the finite cutoff criterion motivate the formal statement."
-  - title: "Minimal periodicity for the greedy 3-sumfree sequences seeded by 1, d−1, 2d−1"
-    id: https://github.com/rpinho/math-certificates/tree/041de30858ffc3940fac3abf26c6c08683579dda/conjectures/2609-16843-conj4
-    type: other
-    relationship: formalizes
-    note: The original public packet contains the proof, code and referee evidence used here.
+- title: On t-sumfree sequences
+  authors:
+  - Daan van Berkel
+  - Wieb Bosma
+  id: https://arxiv.org/abs/2609.16843v2
+  location: Conjecture 4 and Lemma 3
+  type: paper
+  relationship: background
+  note: Conjecture 4 and the finite cutoff criterion motivate the formal statement.
+- title: Minimal periodicity for the greedy 3-sumfree sequences seeded by 1, d−1, 2d−1
+  id: https://github.com/rpinho/math-certificates/tree/041de30858ffc3940fac3abf26c6c08683579dda/conjectures/2609-16843-conj4
+  type: other
+  relationship: formalizes
+  note: The original public packet contains the proof, code and referee evidence used here.
 status:
-  scope: "The family with the three displayed seeds. The period is a period of first differences, and the additive shift is the increase over one period."
-  known_gaps: ["The conjecture for other families of three starting values is outside the comparison."]
+  scope: The family with the three displayed seeds. The period is a period of first differences,
+    and the additive shift is the increase over one period.
 automation:
   methods:
-    - method: agent
-      tool_setup: "Gemini 4 Carbon High via Antigravity CLI"
-      notes: Produced the mathematical argument or witness.
-    - method: agent
-      tool_setup: "Gemini 4 Carbon High via Antigravity CLI"
-      notes: "Produced the standalone Lean statement and proof code."
-    - method: agent
-      tool_setup: GPT-6.2 Sol via Codex
-      notes: Adapted the source and metadata for the Palomar preflight.
-  notes: "AI agents produced the statement, proof, and code. Lean checked the formal proof. GPT-6.2 Astra via Codex reviewed the mathematical result in a cross-family clean-room AI review. No human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and is listed to carry human responsibility for the entry."
+  - method: agent
+    models:
+    - Gemini 4 Carbon High
+    framework: Antigravity CLI
+    prompting_notes: Produced the mathematical argument or witness.
+  - method: agent
+    models:
+    - Gemini 4 Carbon High
+    framework: Antigravity CLI
+    prompting_notes: Produced the standalone Lean statement and proof code.
+  - method: agent
+    models:
+    - GPT-6.2 Sol
+    framework: Codex
+    prompting_notes: Adapted the source and metadata for the Palomar preflight.
+  notes: AI agents produced the statement, proof, and code. Lean checked the formal proof. GPT-6.2
+    Astra via Codex reviewed the mathematical result in a cross-family clean-room AI review. No
+    human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and
+    is listed to carry human responsibility for the entry.
 review:
   status: agent-reviewed
-  reviewers: ["GPT-6.2 Astra via Codex"]
-  notes: "The initial review said HOLDS WITH CAVEATS and corrected finite-case proof and certificate fields. The repaired independent replay reports zero scientific witness disagreements across 40 cases. See referee/REFEREE.md and referee/referee_verify_repaired.log in the cited packet."
+  reviewers:
+  - GPT-6.2 Astra via Codex
+  notes: The initial review said HOLDS WITH CAVEATS and corrected finite-case proof and certificate
+    fields. The repaired independent replay reports zero scientific witness disagreements across
+    40 cases. See referee/REFEREE.md and referee/referee_verify_repaired.log in the cited packet.
+fidelity:
+  divergences: The conjecture for other families of three starting values is outside the comparison.

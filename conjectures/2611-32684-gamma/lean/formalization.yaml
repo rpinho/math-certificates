@@ -1,58 +1,68 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: "An 11-vertex counterexample to nonnegativity of the chromatic derivative at two"
-  description: >-
-    There is a 3-connected non-bipartite simple graph with 11 vertices and 20
-    edges whose chromatic polynomial has derivative −2 at two. Its signed half
-    derivative at two is therefore −1, refuting the nonnegativity conjecture
-    in the discussion of Supkar and Yaddanapudi. Lean checks connectivity,
-    non-bipartiteness, the polynomial identity on every finite palette, and
-    the derivative. The finite search for smaller counterexamples is outside
-    the compared theorem.
-  authors: [Ricardo Pinho]
-  responsible_maintainers: [Ricardo Pinho]
+  name: An 11-vertex counterexample to nonnegativity of the chromatic derivative at two
+  description: There is a 3-connected non-bipartite simple graph with 11 vertices and 20 edges whose
+    chromatic polynomial has derivative −2 at two. Its signed half derivative at two is therefore
+    −1, refuting the nonnegativity conjecture in the discussion of Supkar and Yaddanapudi. Lean
+    checks connectivity, non-bipartiteness, the polynomial identity on every finite palette, and
+    the derivative. The finite search for smaller counterexamples is outside the compared theorem.
+  authors:
+  - Ricardo Pinho
+  responsible_maintainers:
+  - Ricardo Pinho
   license: MIT
 classification:
-  arxiv: [math.CO]
-  msc2020: ["05C31", "05C15", "05C40"]
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C31
+  - 05C15
+  - 05C40
 sources:
-  - title: Schnyder Woods and the Chromatic Polynomial
-    authors: [Aatman Supkar, Upamanyu Yaddanapudi]
-    id: https://arxiv.org/abs/2611.32684v1
-    location: Discussion
-    type: paper
-    relationship: background
-    note: The paper poses the nonnegativity conjecture and defines the signed half derivative.
-  - title: A negative chromatic derivative at two on an 11-vertex graph
-    id: https://github.com/rpinho/math-certificates/tree/11c8d9ea56cee96d3492b24908e4cf7cc479ff05/conjectures/2611-32684-gamma
-    type: other
-    relationship: formalizes
-    note: The linked packet contains the original witness, proof and Lean development.
+- title: Schnyder Woods and the Chromatic Polynomial
+  authors:
+  - Aatman Supkar
+  - Upamanyu Yaddanapudi
+  id: https://arxiv.org/abs/2611.32684v1
+  location: Discussion
+  type: paper
+  relationship: background
+  note: The paper poses the nonnegativity conjecture and defines the signed half derivative.
+- title: A negative chromatic derivative at two on an 11-vertex graph
+  id: https://github.com/rpinho/math-certificates/tree/11c8d9ea56cee96d3492b24908e4cf7cc479ff05/conjectures/2611-32684-gamma
+  type: other
+  relationship: formalizes
+  note: The linked packet contains the original witness, proof and Lean development.
 status:
-  scope: One explicit graph. The theorem identifies its chromatic polynomial through all finite-palette counts.
-  known_gaps:
-    - The externally checked census through order ten is outside the Lean comparison.
+  scope: One explicit graph. The theorem identifies its chromatic polynomial through all finite-palette
+    counts.
 automation:
   methods:
-    - method: agent
-      tool_setup: GPT-6.2 Astra via Codex
-      notes: Produced the counterexample and its mathematical argument.
-    - method: agent
-      tool_setup: GPT-6.2 Astra via Codex
-      notes: Produced the standalone Lean statement and proof code.
-    - method: agent
-      tool_setup: GPT-6.2 Sol via Codex
-      notes: Adapted the source and metadata for the Palomar preflight.
-  notes: >-
-    AI agents produced the mathematical statement, proof, and code. Lean
-    checked the formal proof. Gemini 4 Carbon High performed a clean-room
-    cross-family AI review of the mathematical witness and argument. No human
-    has refereed the mathematics. Ricardo Pinho is the maintainer and intended
-    submitter and is listed to carry human responsibility for the entry.
+  - method: agent
+    models:
+    - GPT-6.2 Astra
+    framework: Codex
+    prompting_notes: Produced the counterexample and its mathematical argument.
+  - method: agent
+    models:
+    - GPT-6.2 Astra
+    framework: Codex
+    prompting_notes: Produced the standalone Lean statement and proof code.
+  - method: agent
+    models:
+    - GPT-6.2 Sol
+    framework: Codex
+    prompting_notes: Adapted the source and metadata for the Palomar preflight.
+  notes: AI agents produced the mathematical statement, proof, and code. Lean checked the formal
+    proof. Gemini 4 Carbon High performed a clean-room cross-family AI review of the mathematical
+    witness and argument. No human has refereed the mathematics. Ricardo Pinho is the maintainer
+    and intended submitter and is listed to carry human responsibility for the entry.
 review:
   status: agent-reviewed
-  reviewers: [Gemini 4 Carbon High via Antigravity CLI]
-  notes: >-
-    The earlier mathematical witness and argument received HOLDS after
-    independent exact counting. See referee/REFEREE.md at the source commit
-    above. Lean checked the formal code.
+  reviewers:
+  - Gemini 4 Carbon High via Antigravity CLI
+  notes: The earlier mathematical witness and argument received HOLDS after independent exact counting.
+    See referee/REFEREE.md at the source commit above. Lean checked the formal code.
+fidelity:
+  divergences: The externally checked census through order ten is outside the Lean comparison.

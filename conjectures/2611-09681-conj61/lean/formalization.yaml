@@ -1,47 +1,74 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: v0.4
 project:
-  name: "Kernel-checked counterexamples to two 11-adic partition congruences"
-  description: "For the two coefficient families in Banerjee and Smoot’s Conjecture 6.1, take α=3, n=0, and shift δ=54. At a=36 in the first family the coefficient is 62043410886974649205238011198, with residue 33 modulo 121. At a=40 in the second it is 66134580699742235651549220246110, with residue 55. Both instances satisfy their respective hypotheses. This is a Lean verification of counterexamples previously published by AmirMakir."
-  authors: [Ricardo Pinho]
-  responsible_maintainers: [Ricardo Pinho]
+  name: Kernel-checked counterexamples to two 11-adic partition congruences
+  description: For the two coefficient families in Banerjee and Smoot’s Conjecture 6.1, take α=3,
+    n=0, and shift δ=54. At a=36 in the first family the coefficient is 62043410886974649205238011198,
+    with residue 33 modulo 121. At a=40 in the second it is 66134580699742235651549220246110, with
+    residue 55. Both instances satisfy their respective hypotheses. This is a Lean verification
+    of counterexamples previously published by AmirMakir.
+  authors:
+  - Ricardo Pinho
+  responsible_maintainers:
+  - Ricardo Pinho
   license: MIT
 classification:
-  arxiv: ["math.NT"]
-  msc2020: ["11P83", "11F33"]
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11P83
+  - 11F33
 sources:
-  - title: "On a Problem of Gordon and Hughes: The 11-adic Properties of Meromorphic Modular Functions on X₀(22)"
-    authors: ["Koustav Banerjee", "Nicolas Allen Smoot"]
-    id: https://arxiv.org/abs/2611.09681v1
-    location: "Conjecture 6.1, parts (1) and (2)"
-    type: paper
-    relationship: background
-    note: "The printed congruences, shift equation and admissible residue classes are formalized over integer coefficients."
-  - title: "Kernel-checked counterexamples to two 11-adic partition congruences"
-    id: https://github.com/rpinho/math-certificates/tree/69408d47010c6f8038bb8c6c9059f30c888f9741/conjectures/2611-09681-conj61
-    type: other
-    relationship: formalizes
-    note: The original public packet contains the proof, code and referee evidence used here.
-  - title: Earlier independent counterexample
-    id: https://github.com/AmirMakir/broken-conjectures/commit/234e28fc050dc60282f18f3a185e669d4f7cd335
-    type: web discussion
-    relationship: background
-    note: "AmirMakir published the same coefficient counterexamples and residues before this formalization."
+- title: 'On a Problem of Gordon and Hughes: The 11-adic Properties of Meromorphic Modular Functions
+    on X₀(22)'
+  authors:
+  - Koustav Banerjee
+  - Nicolas Allen Smoot
+  id: https://arxiv.org/abs/2611.09681v1
+  location: Conjecture 6.1, parts (1) and (2)
+  type: paper
+  relationship: background
+  note: The printed congruences, shift equation and admissible residue classes are formalized over
+    integer coefficients.
+- title: Kernel-checked counterexamples to two 11-adic partition congruences
+  id: https://github.com/rpinho/math-certificates/tree/69408d47010c6f8038bb8c6c9059f30c888f9741/conjectures/2611-09681-conj61
+  type: other
+  relationship: formalizes
+  note: The original public packet contains the proof, code and referee evidence used here.
+- title: Earlier independent counterexample
+  id: https://github.com/AmirMakir/broken-conjectures/commit/234e28fc050dc60282f18f3a185e669d4f7cd335
+  type: web discussion
+  relationship: background
+  note: AmirMakir published the same coefficient counterexamples and residues before this formalization.
 status:
-  scope: "Both universal congruences are refuted by the exhibited degree-54 coefficients of the specified Euler products."
-  known_gaps: ["The external search for minimal values of a is outside the Lean comparison."]
+  scope: Both universal congruences are refuted by the exhibited degree-54 coefficients of the specified
+    Euler products.
 automation:
   methods:
-    - method: agent
-      tool_setup: "GPT-6.1 Sol via Codex"
-      notes: Produced the mathematical argument or witness.
-    - method: agent
-      tool_setup: "GPT-6.2 Astra via Codex"
-      notes: "Produced the standalone Lean statement and proof code."
-    - method: agent
-      tool_setup: GPT-6.2 Sol via Codex
-      notes: Adapted the source and metadata for the Palomar preflight.
-  notes: "AI agents produced the statement, proof, and code. Lean checked the formal proof. Gemini 4 Carbon High via Antigravity CLI reviewed the mathematical result in a cross-family clean-room AI review. No human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and is listed to carry human responsibility for the entry."
+  - method: agent
+    models:
+    - GPT-6.1 Sol
+    framework: Codex
+    prompting_notes: Produced the mathematical argument or witness.
+  - method: agent
+    models:
+    - GPT-6.2 Astra
+    framework: Codex
+    prompting_notes: Produced the standalone Lean statement and proof code.
+  - method: agent
+    models:
+    - GPT-6.2 Sol
+    framework: Codex
+    prompting_notes: Adapted the source and metadata for the Palomar preflight.
+  notes: AI agents produced the statement, proof, and code. Lean checked the formal proof. Gemini
+    4 Carbon High via Antigravity CLI reviewed the mathematical result in a cross-family clean-room
+    AI review. No human has refereed the mathematics. Ricardo Pinho is the maintainer and intended
+    submitter and is listed to carry human responsibility for the entry.
 review:
   status: agent-reviewed
-  reviewers: ["Gemini 4 Carbon High via Antigravity CLI"]
-  notes: "The clean-room review returned HOLDS after direct truncated product expansion and an independent Euler logarithmic-derivative recurrence. See referee/REFEREE.md."
+  reviewers:
+  - Gemini 4 Carbon High via Antigravity CLI
+  notes: The clean-room review returned HOLDS after direct truncated product expansion and an independent
+    Euler logarithmic-derivative recurrence. See referee/REFEREE.md.
+fidelity:
+  divergences: The external search for minimal values of a is outside the Lean comparison.
