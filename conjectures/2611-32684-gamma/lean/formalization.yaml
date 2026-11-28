@@ -38,8 +38,11 @@ automation:
       tool_setup: GPT-6.2 Astra via Codex
       notes: Produced the counterexample and its mathematical argument.
     - method: agent
-      tool_setup: Codex
-      notes: Produced the Lean statement and proof code and adapted them for Palomar. The historical formalization receipt available here omits its model identifier.
+      tool_setup: GPT-6.2 Astra via Codex
+      notes: Produced the standalone Lean statement and proof code.
+    - method: agent
+      tool_setup: GPT-6.2 Sol via Codex
+      notes: Adapted the source and metadata for the Palomar preflight.
   notes: >-
     AI agents produced the mathematical statement, proof, and code. Lean
     checked the formal proof. Gemini 4 Carbon High performed a clean-room

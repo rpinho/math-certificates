@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Dichrom.theoremA",
+    "Dichrom.theoremA_strict",
+    "Dichrom.theoremB",
+    "Dichrom.theoremB_strict",
+    "Dichrom.shifted_coefficients",
+    "Dichrom.endpoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

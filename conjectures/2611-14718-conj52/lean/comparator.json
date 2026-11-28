@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SubcubicConj52.F3_isTree",
+    "SubcubicConj52.F3_maxDegreeLe3",
+    "SubcubicConj52.F3_Nstat",
+    "SubcubicConj52.F3_Nseq",
+    "SubcubicConj52.conj52_disproof_F3",
+    "SubcubicConj52.infinite_family_Fm_disproof"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

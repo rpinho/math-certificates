@@ -1,0 +1,13 @@
+name = "banerjee_smoot_conj61"
+version = "1.0.0"
+defaultTargets = ["BanerjeeSmootConj61", "Challenge", "Solution"]
+moreLeanArgs = ["-j1", "-M1000", "-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "BanerjeeSmootConj61"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

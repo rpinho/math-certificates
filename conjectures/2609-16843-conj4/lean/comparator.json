@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "d3_minimal_periodicity",
+    "d4_minimal_periodicity",
+    "d5_minimal_periodicity",
+    "all_d_ge_6_minimal_periodicity",
+    "d4_refutes_conj4",
+    "all_d_ge_6_refutes_conj4"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -8,14 +8,38 @@ permissions:
   contents: read
 
 jobs:
-  gamma:
-    name: Chromatic derivative
+  verify:
+    name: ${{ matrix.entry }}
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - entry: Chromatic derivative
+            project: conjectures/2611-32684-gamma/lean
+            request: gamma2611326
+          - entry: Greedy 3-sumfree periods
+            project: conjectures/2609-16843-conj4/lean
+            request: sumthree2609
+          - entry: Greedy 2-sumfree counterexamples
+            project: conjectures/2609-18522-conj5-9/lean
+            request: sumtwo260918
+          - entry: 11-adic partition congruences
+            project: conjectures/2611-09681-conj61/lean
+            request: bs6112611096
+          - entry: Dichromatic polynomials
+            project: conjectures/2611-13273-conj1-2/lean
+            request: dichrom26111
+          - entry: Subcubic adsorption
+            project: conjectures/2611-14718-conj52/lean
+            request: subcubic2611
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@952cc3697b3f335c6cc0c21932e55ee92921dd35
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: 952cc3697b3f335c6cc0c21932e55ee92921dd35
-      request_id: gamma2611326
+      request_id: ${{ matrix.request }}
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"project_path":"conjectures/2611-32684-gamma/lean","comparator_config_path":"conjectures/2611-32684-gamma/lean/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: >-
+        {"project_path":"${{ matrix.project }}","comparator_config_path":"${{ matrix.project }}/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BanerjeeSmoot.part1_coefficient",
+    "BanerjeeSmoot.part2_coefficient",
+    "banerjee_smoot_conj61_part1_false",
+    "banerjee_smoot_conj61_part2_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

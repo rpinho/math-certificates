@@ -1,0 +1,46 @@
+version: v0.4
+project:
+  name: "Monotonicity and derivative signs of normalized dichromatic polynomials"
+  description: "For a loopless digraph of order n ≥ 2, its dichromatic polynomial divided by xⁿ is nondecreasing on rational x ≥ n−1, giving the endpoint comparison at n−1 and n. For cyclic digraphs it is strictly increasing there, and the numerator of the derivative is positive at rational x > n−1. A separate theorem gives nonnegative shifted coefficients of the derivative numerator for hereditary systems of allowable blocks. This development credits the earlier TrureTuring formalization of the weak real monotonicity."
+  authors: [Ricardo Pinho]
+  responsible_maintainers: [Ricardo Pinho]
+  license: MIT
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C20", "05C31"]
+sources:
+  - title: "Properties of the Dichromatic Polynomial"
+    authors: ["Lila Crew", "Benjamin Keller", "Katharina Kuehr", "Shao Yuan Lin", "Megan Ixchel Monroy Rodríguez", "Tabitha Williams"]
+    id: https://arxiv.org/abs/2611.13273v1
+    location: "Conjectures 1 and 2"
+    type: paper
+    relationship: background
+    note: "The normalized values and monotonicity in the two conjectures motivate the rational and coefficient statements."
+  - title: "Monotonicity and derivative signs of normalized dichromatic polynomials"
+    id: https://github.com/rpinho/math-certificates/tree/c249acbc011bfdbd418f5c22455f223d943dc36f/conjectures/2611-13273-conj1-2
+    type: other
+    relationship: formalizes
+    note: The original public packet contains the proof, code and referee evidence used here.
+related_formalizations:
+  - id: https://github.com/the-omega-institute/trureturing/pull/31959
+    relationship: independent
+    note: "Earlier Mathlib formalization of weak monotonicity over the reals, which implies the endpoint inequality."
+status:
+  scope: "The order comparison is over Rat. The shifted-coefficient theorem is over the integer coefficients and applies more generally to hereditary allowable-block systems."
+  known_gaps: ["The compared monotonicity theorem is rational. This package does not contain a real-domain bridge."]
+automation:
+  methods:
+    - method: agent
+      tool_setup: "GPT-6.2 Astra via Codex"
+      notes: Produced the mathematical argument or witness.
+    - method: agent
+      tool_setup: "GPT-6.2 Astra via Codex"
+      notes: "Produced the standalone Lean statement and proof code."
+    - method: agent
+      tool_setup: GPT-6.2 Sol via Codex
+      notes: Adapted the source and metadata for the Palomar preflight.
+  notes: "AI agents produced the statement, proof, and code. Lean checked the formal proof. Gemini 4 Carbon High via Antigravity CLI reviewed the mathematical result in a cross-family clean-room AI review. No human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and is listed to carry human responsibility for the entry."
+review:
+  status: agent-reviewed
+  reviewers: ["Gemini 4 Carbon High via Antigravity CLI"]
+  notes: "The mathematical argument received HOLDS after a line-by-line audit and exact checks on 4,478 digraphs and 18,241 marked-vertex pairs. See referee/REFEREE.md."

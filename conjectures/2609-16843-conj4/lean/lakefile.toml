@@ -1,0 +1,16 @@
+name = "SumfreeConj4"
+version = "0.1.0"
+defaultTargets = ["SumfreeConj4", "CheckAxioms", "Challenge", "Solution"]
+moreLeanArgs = ["-M", "1800"]
+
+[[lean_lib]]
+name = "SumfreeConj4"
+
+[[lean_lib]]
+name = "CheckAxioms"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

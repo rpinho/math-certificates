@@ -1,0 +1,47 @@
+version: v0.4
+project:
+  name: "Two counterexamples to formulas for greedy 2-sumfree sequences"
+  description: "The strict greedy 2-sumfree sequence with seeds (4,11) has least preperiod 11, least period 10, and additive shift 33, whereas the formula in Conjecture 5 gives period 9. With seeds (5,10) the parameters are (6,6,24), whereas Conjecture 9 gives preperiod 7. Lean proves the parameters and refutes both predictions. A prior independent counterexample to Conjecture 9 used different seeds."
+  authors: [Ricardo Pinho]
+  responsible_maintainers: [Ricardo Pinho]
+  license: MIT
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B13", "11B83"]
+sources:
+  - title: "Periodicity conjectures for all 2-sumfree sequences"
+    authors: ["Daan van Berkel", "Wieb Bosma"]
+    id: https://arxiv.org/abs/2609.18522v1
+    location: "Conjectures 5 and 9"
+    type: paper
+    relationship: background
+    note: "The corresponding clauses of the printed formulas determine the two predictions checked in Lean."
+  - title: "Two counterexamples to formulas for greedy 2-sumfree sequences"
+    id: https://github.com/rpinho/math-certificates/tree/c4d7f3ee39c989d163451d433ce09c51445eff00/conjectures/2609-18522-conj5-9
+    type: other
+    relationship: formalizes
+    note: The original public packet contains the proof, code and referee evidence used here.
+  - title: Earlier independent counterexample
+    id: https://github.com/the-omega-institute/trureturing/issues/34312#issuecomment-7178554093
+    type: web discussion
+    relationship: background
+    note: "TrureTuring supplied an earlier counterexample to Conjecture 9 with seeds (251,1005). The present packet verifies a different witness and also covers Conjecture 5."
+status:
+  scope: "Two pairs of seeds and the corresponding clauses of the paper. Indices start at zero."
+  known_gaps: ["The larger scan of pairs and the general ultimate-periodicity question are outside the comparison."]
+automation:
+  methods:
+    - method: agent
+      tool_setup: "GPT-6.2 Astra via Codex"
+      notes: Produced the mathematical argument or witness.
+    - method: agent
+      tool_setup: "Gemini 4 Carbon High via Antigravity CLI"
+      notes: "Produced the standalone Lean statement and proof code."
+    - method: agent
+      tool_setup: GPT-6.2 Sol via Codex
+      notes: Adapted the source and metadata for the Palomar preflight.
+  notes: "AI agents produced the statement, proof, and code. Lean checked the formal proof. Gemini 4 Carbon High via Antigravity CLI reviewed the mathematical result in a cross-family clean-room AI review. No human has refereed the mathematics. Ricardo Pinho is the maintainer and intended submitter and is listed to carry human responsibility for the entry."
+review:
+  status: agent-reviewed
+  reviewers: ["Gemini 4 Carbon High via Antigravity CLI"]
+  notes: "The clean-room review of the mathematical witnesses returned HOLDS. It independently checked all 1,845 printed table entries, 15 positive controls and 16 negative controls. See referee/REFEREE.md."
