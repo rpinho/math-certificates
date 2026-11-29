@@ -1,0 +1,4 @@
+COMPLETE n=12 cap=4 unique=89 connected=80 raw=89 sha256=2c4eec8809275a030331e96c4f03b991463e5a003887bccc621d5dd4eed165cc
+START n=16 cap=5 d=3 source=n12-a4.g6
+glue n=16 cap=5 d=3 cores=89 eligible=89 unions=5130 assignments=627 emitted=35 early_hit=0
+COMPLETE n=16 cap=5 unique=2 connected=2 raw=35 sha256=49b0403fa9b4043bde6a54e9bec141d084a9e220f4a18658388ccc7656596323

@@ -1,0 +1,5 @@
+START order=25 sampled_order21_cores=1000000 source_count=24707527
+glue n=25 cap=8 d=3 cores=1000000 eligible=1000000 unions=53765623 assignments=57410809 emitted=60616 early_hit=0
+START order=29 sampled_order25_cores=50474
+glue n=29 cap=9 d=3 cores=50474 eligible=50474 unions=40895 assignments=0 emitted=0 early_hit=0
+DONE sampled_input=1000000 unique_order25_cores=50474 candidates=0

@@ -1,0 +1,10 @@
+START n=25 cap=8 d=2 source=n22-a7.g6
+REUSE n25-a8-d2.raw from completed run
+glue n=25 cap=8 d=2 cores=15459 eligible=15459 unions=3277213 assignments=4340745 emitted=2443799 early_hit=0
+START n=21 cap=7 d=1 source=n19-a6.g6
+REUSE n21-a7-d1.raw from completed run
+glue n=21 cap=7 d=1 cores=147 eligible=147 unions=96649 assignments=7944 emitted=5639 early_hit=0
+START n=21 cap=7 d=2 source=n18-a6.g6
+glue n=21 cap=7 d=2 cores=247732 eligible=247732 unions=108438500 assignments=262147398 emitted=144710611 early_hit=0
+START n=21 cap=7 d=3 source=n17-a6.g6
+INCOMPLETE order=29 full search: stopped after the complete order-21 degree-two layer to run the order-29 degree-two-core case.

@@ -1,0 +1,10 @@
+START n18-a6-d1 from n16-a5.g6
+reference n=18 cap=6 d=1 cores=2 examined=81 emitted=81
+AGREE n18-a6-d1 canonical=32 sha256=012569f92879a7a7ec37c21be4e1c6d750fcb780d1013618cf8b9f64e8bd4cf4
+START n18-a6-d2 from n15-a5.g6
+reference n=18 cap=6 d=2 cores=3266 examined=2417923 emitted=1801131
+AGREE n18-a6-d2 canonical=244940 sha256=4b93fb88df5d22461579af415ff77f4362d96c0f013ac8f7867c6d6c7af4d819
+START n18-a6-d3 from n14-a5.g6
+reference n=18 cap=6 d=3 cores=22858 examined=1553755 emitted=53603
+AGREE n18-a6-d3 canonical=2760 sha256=b47286cedc52c149b436f0bc824ae5f14ca75f17ebe0ea4a79a9b7fdc74e5eae
+REFERENCE COMPLETE layers=3

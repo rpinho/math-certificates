@@ -1,0 +1,20 @@
+START n=19 cap=6 d=2 source=n16-a5.g6
+glue n=19 cap=6 d=2 cores=2 eligible=2 unions=776 assignments=282 emitted=282 early_hit=0
+START n=15 cap=5 d=2 source=n12-a4.g6
+glue n=15 cap=5 d=2 cores=89 eligible=89 unions=227862 assignments=35947 emitted=31292 early_hit=0
+COMPLETE n=11 cap=4 unique=403 connected=372 raw=403 sha256=e08f53df08db8142a4271a7b66379ab19c200ad814a77dc5d49005a05458174f
+START n=15 cap=5 d=3 source=n11-a4.g6
+glue n=15 cap=5 d=3 cores=403 eligible=330 unions=8430 assignments=13872 emitted=1320 early_hit=0
+COMPLETE n=15 cap=5 unique=3266 connected=3171 raw=32612 sha256=f0df9b57498a4d2c13dfd024930336f32a47c915bc7839e272fc771ab0c66b4b
+START n=19 cap=6 d=3 source=n15-a5.g6
+glue n=19 cap=6 d=3 cores=3266 eligible=3266 unions=240567 assignments=66353 emitted=1390 early_hit=0
+COMPLETE n=19 cap=6 unique=147 connected=145 raw=1672 sha256=238a77d4fa186bb256eefe6505b8300d2a62321320a0d49c6921674910cf777e
+START n=22 cap=7 d=2 source=n19-a6.g6
+glue n=22 cap=7 d=2 cores=147 eligible=147 unions=102973 assignments=30388 emitted=30179 early_hit=0
+START n=18 cap=6 d=1 source=n16-a5.g6
+glue n=18 cap=6 d=1 cores=2 eligible=2 unions=776 assignments=81 emitted=81 early_hit=0
+START n=18 cap=6 d=2 source=n15-a5.g6
+glue n=18 cap=6 d=2 cores=3266 eligible=3266 unions=19938861 assignments=2417923 emitted=1801131 early_hit=0
+START n=14 cap=5 d=1 source=n12-a4.g6
+glue n=14 cap=5 d=1 cores=89 eligible=89 unions=159874 assignments=5744 emitted=5744 early_hit=0
+START n=14 cap=5 d=2 source=n11-a4.g6

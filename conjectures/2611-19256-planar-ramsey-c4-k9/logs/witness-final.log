@@ -1,0 +1,5 @@
+ACCEPT certificates/kelly-figure1.json n=16 edges=26 faces=12 alpha=5 gap=0 relation=equal
+ACCEPT certificates/equality16-1.json n=16 edges=27 faces=13 alpha=5 gap=0 relation=equal
+ACCEPT certificates/equality16-2.json n=16 edges=26 faces=12 alpha=5 gap=0 relation=equal
+REJECT certificates/corrupted-figure1.json: larger independent set exists
+corrupt_exit=1

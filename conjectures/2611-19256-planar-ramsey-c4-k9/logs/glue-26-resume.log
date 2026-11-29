@@ -1,0 +1,27 @@
+START n=22 cap=7 d=2 source=n19-a6.g6
+REUSE n22-a7-d2.raw from completed run
+glue n=22 cap=7 d=2 cores=147 eligible=147 unions=102973 assignments=30388 emitted=30179 early_hit=0
+START n=18 cap=6 d=1 source=n16-a5.g6
+REUSE n18-a6-d1.raw from completed run
+glue n=18 cap=6 d=1 cores=2 eligible=2 unions=776 assignments=81 emitted=81 early_hit=0
+START n=18 cap=6 d=2 source=n15-a5.g6
+REUSE n18-a6-d2.raw from completed run
+glue n=18 cap=6 d=2 cores=3266 eligible=3266 unions=19938861 assignments=2417923 emitted=1801131 early_hit=0
+START n=14 cap=5 d=1 source=n12-a4.g6
+REUSE n14-a5-d1.raw from completed run
+glue n=14 cap=5 d=1 cores=89 eligible=89 unions=159874 assignments=5744 emitted=5744 early_hit=0
+START n=14 cap=5 d=2 source=n11-a4.g6
+glue n=14 cap=5 d=2 cores=403 eligible=403 unions=535452 assignments=185227 emitted=165625 early_hit=0
+COMPLETE n=10 cap=4 unique=560 connected=498 raw=560 sha256=2ee17a9646514e02faf16c16e360dd0eeb7a6d30deaba252754feb1341324411
+START n=14 cap=5 d=3 source=n10-a4.g6
+glue n=14 cap=5 d=3 cores=560 eligible=302 unions=4653 assignments=14031 emitted=1154 early_hit=0
+COMPLETE n=14 cap=5 unique=22858 connected=22339 raw=172523 sha256=6b4e3a72bd38cb77865eeb7a2ce2d896030b9fa016ab67ca2146b14576e2009c
+START n=18 cap=6 d=3 source=n14-a5.g6
+glue n=18 cap=6 d=3 cores=22858 eligible=20573 unions=712216 assignments=1553755 emitted=53603 early_hit=0
+COMPLETE n=18 cap=6 unique=247732 connected=244362 raw=1854815 sha256=91348d893ba5220924372a44dbef9aecd09c89a7542bb3ce41d0febf36a468c2
+START n=22 cap=7 d=3 source=n18-a6.g6
+glue n=22 cap=7 d=3 cores=247732 eligible=247700 unions=15896268 assignments=8763715 emitted=59185 early_hit=0
+COMPLETE n=22 cap=7 unique=15459 connected=15310 raw=89364 sha256=2ba35d78d947c551617d913d334e44865a9ce96f463e6161073195c3dd981679
+START n=26 cap=8 d=3 source=n22-a7.g6
+glue n=26 cap=8 d=3 cores=15459 eligible=15459 unions=940503 assignments=0 emitted=0 early_hit=0
+COMPLETE n=26 cap=8 unique=0 connected=0 raw=0 sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

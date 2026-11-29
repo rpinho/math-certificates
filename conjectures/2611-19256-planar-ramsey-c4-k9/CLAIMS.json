@@ -1,0 +1,289 @@
+{
+  "scope": "Computer-assisted PR(C4,K9) = 26, verifying Zhou’s Conjecture 1.1 through order 28 and at orders 30–32, 34–35 and 38. This confirms the K9 value predicted in 2008. Order 29 and the general conjecture remain open. AI producer and AI referee. No human mathematical review or Lean formalization.",
+  "claims": [
+    {
+      "value": "26",
+      "kind": "rigorous",
+      "label": "Exact planar Ramsey number PR(C4,K9)",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "new_bound": true,
+      "evidence": [
+        "referee/REFEREE.md",
+        "code/SEARCH.md",
+        "logs/glue-26-resume.log",
+        "logs/reference-26.log",
+        "referee/logs/S26-8-d3a.log",
+        "certificates/ramsey-lower-25.json"
+      ],
+      "verification_scope": "The C program reconstructs the upper class. Exactness also requires coverage of all core layers, the minimum-degree reduction and the separate lower witness."
+    },
+    {
+      "value": "15459",
+      "kind": "rigorous",
+      "label": "Distinct order-22 cap-seven cores, including disconnected graphs",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/cores-22-a7.g6.gz",
+        "logs/glue-26-resume.log",
+        "referee/logs/catalog-sha256.log"
+      ]
+    },
+    {
+      "value": "0",
+      "kind": "rigorous",
+      "label": "Order-26 class with independence number at most eight",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "logs/glue-26-resume.log",
+        "logs/reference-26.log",
+        "referee/logs/S26-8-d3a.log"
+      ]
+    },
+    {
+      "value": "5",
+      "kind": "rigorous",
+      "label": "Exact independence number of the known order-16 witness",
+      "producer": "certificates/check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/kelly-figure1.json",
+        "REPLAY.json"
+      ]
+    },
+    {
+      "value": "7",
+      "kind": "rigorous",
+      "label": "Exact independence number of the known order-22 witness",
+      "producer": "certificates/check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/ramsey-lower-22.json",
+        "REPLAY.json"
+      ]
+    },
+    {
+      "value": "8",
+      "kind": "rigorous",
+      "label": "Exact independence number of the known order-25 witness",
+      "producer": "certificates/check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/ramsey-lower-25.json",
+        "REPLAY.json"
+      ]
+    },
+    {
+      "value": "9",
+      "kind": "rigorous",
+      "label": "Exact independence number of the known order-28 witness",
+      "producer": "certificates/check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/ramsey-lower-28.json",
+        "REPLAY.json"
+      ]
+    },
+    {
+      "value": "10",
+      "kind": "rigorous",
+      "label": "Exact independence number of the known order-32 witness",
+      "producer": "certificates/check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/ramsey-lower-32.json",
+        "REPLAY.json"
+      ]
+    },
+    {
+      "value": "11",
+      "kind": "rigorous",
+      "label": "Exact independence number of the known order-35 witness",
+      "producer": "certificates/check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "certificates/ramsey-lower-35.json",
+        "REPLAY.json"
+      ]
+    },
+    {
+      "value": "28",
+      "kind": "rigorous",
+      "label": "Last order in the contiguous range",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "referee/REFEREE.md"
+      ],
+      "verification_scope": "Deduction in referee items 2–5 using the finite enumeration and published edge bound. No separate priority claim for an interval endpoint."
+    },
+    {
+      "value": "30",
+      "kind": "rigorous",
+      "label": "Upper endpoint for K10 and order-30 independence bound",
+      "producer": "referee/src/root20.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "referee/REFEREE.md"
+      ],
+      "verification_scope": "Deduction in referee items 2–5 using the finite enumeration and published edge bound. No separate priority claim for an interval endpoint."
+    },
+    {
+      "value": "34",
+      "kind": "rigorous",
+      "label": "Upper endpoint for K11 and order-34 independence bound",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "referee/REFEREE.md"
+      ],
+      "verification_scope": "Deduction in referee items 2–5 using the finite enumeration and published edge bound. No separate priority claim for an interval endpoint."
+    },
+    {
+      "value": "38",
+      "kind": "rigorous",
+      "label": "Upper endpoint for K12 and order-38 independence bound",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "referee/REFEREE.md"
+      ],
+      "verification_scope": "Deduction in referee items 2–5 using the finite enumeration and published edge bound. No separate priority claim for an interval endpoint."
+    },
+    {
+      "value": "23",
+      "kind": "cited",
+      "label": "Published K8 value",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0166218X14000894",
+      "new_bound": false
+    },
+    {
+      "value": "2014",
+      "kind": "cited",
+      "label": "Year of the K8 paper",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0166218X14000894",
+      "new_bound": false
+    },
+    {
+      "value": "2008",
+      "kind": "cited",
+      "label": "Year of the Sun–Yang–Lin–Song prediction",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0012365X07008011",
+      "new_bound": false
+    },
+    {
+      "value": "29",
+      "kind": "cited",
+      "label": "Historical printed K9 upper bound cited by the producer",
+      "source": "https://citeseerx.ist.psu.edu/document?doi=c33b3c2cd940e9b147e91c7ae242a279e32249ed&repid=rep1&type=pdf",
+      "new_bound": false
+    },
+    {
+      "value": "27",
+      "kind": "cited",
+      "label": "K9 upper bound derived from published K8 value and degree bound",
+      "source": "https://www.sciencedirect.com/science/article/pii/S0166218X14000894",
+      "new_bound": false,
+      "additional_source": "https://arxiv.org/abs/1512.04385",
+      "verification_scope": "Elementary consequence of two earlier theorems. The referee found no printed statement of 27."
+    },
+    {
+      "value": "1.1",
+      "kind": "cited",
+      "label": "Zhou conjecture number",
+      "source": "https://arxiv.org/html/2611.19256v1",
+      "new_bound": false
+    },
+    {
+      "value": "1.4",
+      "kind": "cited",
+      "label": "Zhou proposition number",
+      "source": "https://arxiv.org/html/2611.19256v1",
+      "new_bound": false
+    },
+    {
+      "value": "5/16",
+      "kind": "cited",
+      "label": "Independence ratio proposed by Zhou",
+      "source": "https://arxiv.org/html/2611.19256v1",
+      "new_bound": false
+    },
+    {
+      "value": "4",
+      "kind": "cited",
+      "source": "https://arxiv.org/html/2611.19256v1",
+      "label": "Forbidden cycle length. Degree four is also the extremal minimum-degree case at order 30, treated in referee item 5.",
+      "new_bound": false
+    },
+    {
+      "value": "1512.04385",
+      "kind": "cited",
+      "source": "https://arxiv.org/abs/1512.04385",
+      "label": "arXiv identifier for the Dowden edge bound cited by the referee",
+      "new_bound": false
+    },
+    {
+      "value": "31",
+      "kind": "rigorous",
+      "producer": "referee/src/root20.py",
+      "arithmetic": "exact",
+      "evidence": [
+        "referee/REFEREE.md",
+        "referee/logs/root20.log"
+      ],
+      "label": "Zhou bound at order 31 follows from order 30 by taking an induced subgraph",
+      "verification_scope": "Deduction from the K9 result and the order-30 proof. The root enumeration checks the 4-regular case at order 30.",
+      "new_bound": false
+    },
+    {
+      "value": "12",
+      "kind": "rigorous",
+      "producer": "code/glue.c",
+      "arithmetic": "exact",
+      "label": "Guaranteed independent set size at order 38",
+      "evidence": [
+        "referee/REFEREE.md",
+        "referee/logs/S26-8-d3a.log"
+      ],
+      "verification_scope": "The C code supplies the order-26 step. Referee item 5 supplies the degree and parity deductions at orders 34 and 38.",
+      "new_bound": false
+    }
+  ],
+  "intervals": [
+    {
+      "t": 10,
+      "lower": 29,
+      "upper": 30,
+      "witness": "certificates/ramsey-lower-28.json",
+      "derivation": "referee/REFEREE.md"
+    },
+    {
+      "t": 11,
+      "lower": 33,
+      "upper": 34,
+      "witness": "certificates/ramsey-lower-32.json",
+      "derivation": "referee/REFEREE.md"
+    },
+    {
+      "t": 12,
+      "lower": 36,
+      "upper": 38,
+      "witness": "certificates/ramsey-lower-35.json",
+      "derivation": "referee/REFEREE.md"
+    }
+  ]
+}

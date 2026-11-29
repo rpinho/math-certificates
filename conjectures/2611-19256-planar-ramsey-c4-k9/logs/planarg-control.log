@@ -1,0 +1,27 @@
+>A scratch/nauty2_9_3/geng -cd1D7 n=8 e=7-28
+>Z 11117 graphs generated in 0.00 sec
+>A planarg
+>Z  11117 graphs read from stdin, 5974 written to stdout; 0.05 sec.
+candidate n=8 alpha=2 graph6=GQhTUg
+candidate n=8 alpha=2 graph6=GQhTVg
+candidate n=8 alpha=2 graph6=GQhTVw
+candidate n=8 alpha=2 graph6=GQhVUg
+candidate n=8 alpha=2 graph6=GQhVVg
+candidate n=8 alpha=2 graph6=GQhVUk
+candidate n=8 alpha=2 graph6=GQhVVk
+candidate n=8 alpha=2 graph6=GQhVvg
+candidate n=8 alpha=2 graph6=GQhVvk
+candidate n=8 alpha=2 graph6=GQjVRg
+candidate n=8 alpha=2 graph6=GQjVVg
+candidate n=8 alpha=2 graph6=GQjVUk
+candidate n=8 alpha=2 graph6=GQjVVk
+candidate n=8 alpha=2 graph6=GQjUl[
+candidate n=8 alpha=2 graph6=GQjUn[
+candidate n=8 alpha=2 graph6=GQjVn[
+candidate n=8 alpha=2 graph6=GQjnek
+candidate n=8 alpha=2 graph6=GQzV]w
+candidate n=8 alpha=2 graph6=GQyurg
+candidate n=8 alpha=2 graph6=GQyurw
+candidate n=8 alpha=2 graph6=GQyuzw
+scan n=8 planar=5974 min_alpha=2 min_edges=13 violations=21 witness=GQhTUg hist=2:21,3:2341,4:3126,5:459,6:26,7:1,
+( nice -n 10 scratch/nauty2_9_3/geng -c 8 | nice -n 10  | nice -n 10  8; )  0.05s user 0.01s system 52% cpu 0.112 total

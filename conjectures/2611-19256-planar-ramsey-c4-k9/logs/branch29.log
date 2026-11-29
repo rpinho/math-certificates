@@ -1,0 +1,4 @@
+START order=29 core_order=25 core_min_degree=2 inputs=1559446
+glue n=29 cap=9 d=3 cores=1559446 eligible=1559446 unions=111459980 assignments=43195 emitted=15836 early_hit=0
+collect n=29 cap=9 read=15836 retained=15836 connected=15834
+DONE order=29 core_min_degree=2 examined_cores=1559446 candidate_rows=15836 planar_candidates=0

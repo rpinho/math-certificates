@@ -1,0 +1,20 @@
+START n=4
+skeleton generated=1 evaluated=1 cpu=0.00
+>A scratch/skeleton -cd1D3 n=4 e=3-6
+>Z 1 graphs generated in 0.00 sec
+START n=7
+skeleton generated=32 evaluated=32 cpu=0.00
+>A scratch/skeleton -cd1D6 n=7 e=6-21
+>Z 32 graphs generated in 0.00 sec
+START n=8
+skeleton generated=21 evaluated=21 cpu=0.00
+>A scratch/skeleton -cd1D7 n=8 e=7-28
+>Z 21 graphs generated in 0.00 sec
+START n=11
+skeleton generated=21272 evaluated=21272 cpu=13.85
+>A scratch/skeleton -cd1D10 n=11 e=10-55
+>Z 21272 graphs generated in 13.85 sec
+START n=12
+skeleton generated=6719 evaluated=6719 cpu=40.26
+>A scratch/skeleton -cd1D11 n=12 e=11-66
+>Z 6719 graphs generated in 40.26 sec
