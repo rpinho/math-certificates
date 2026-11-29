@@ -1,0 +1,50 @@
+{
+  "scope": "One explicit counterexample: the Levi graph of PG(2,3) refutes Written on the Wall conjecture 223 (for girth at least 5, second smallest Laplacian eigenvalue at most n / independence). Only this instance is certified. AI producer and AI referee. No human mathematical review or Lean formalization.",
+  "claims": [
+    {
+      "value": "4 - sqrt(3)",
+      "kind": "rigorous",
+      "producer": "referee-cleanroom/checker.py",
+      "arithmetic": "exact",
+      "new_bound": true,
+      "label": "Second smallest Laplacian eigenvalue of the Levi graph of PG(2,3); it exceeds n / independence = 2",
+      "evidence": [
+        "certificate/levi-pg23.edges",
+        "certificate/levi-pg23.witness.json",
+        "referee-cleanroom/REPORT.md",
+        "referee-cleanroom/logs/checker.out"
+      ],
+      "verification_scope": "Exact characteristic polynomial x(x-8)(x^2-8x+13)^12 of L = D - A, by Faddeev-LeVerrier and Bareiss; 4 - sqrt(3) > 2 because 4 > 3."
+    },
+    {
+      "value": "13",
+      "kind": "rigorous",
+      "producer": "referee-cleanroom/checker.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Independence number of the Levi graph of PG(2,3)",
+      "evidence": [
+        "certificate/levi-pg23.edges",
+        "certificate/levi-pg23.witness.json",
+        "referee-cleanroom/REPORT.md",
+        "referee-cleanroom/logs/checker.out"
+      ],
+      "verification_scope": "Explicit independent set of 13 and explicit perfect matching of 13 edges."
+    },
+    {
+      "value": "6",
+      "kind": "rigorous",
+      "producer": "referee-cleanroom/checker.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Girth of the Levi graph of PG(2,3)",
+      "evidence": [
+        "certificate/levi-pg23.edges",
+        "certificate/levi-pg23.witness.json",
+        "referee-cleanroom/REPORT.md",
+        "referee-cleanroom/logs/checker.out"
+      ],
+      "verification_scope": "BFS from every vertex; bipartite, no two vertices with two common neighbours, explicit 6-cycle."
+    }
+  ]
+}

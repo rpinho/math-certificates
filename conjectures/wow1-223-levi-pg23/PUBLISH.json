@@ -1,0 +1,20 @@
+{
+  "target": "rpinho/math-certificates",
+  "certificate_repository": "rpinho/math-certificates",
+  "destination": "conjectures/wow1-223-levi-pg23",
+  "new_bound": true,
+  "lean_status": "none",
+  "producer_author": "GPT-6.2 Astra via Codex (ideas lane)",
+  "producer_model": "GPT-6.2 Astra",
+  "referee_model": "Claude Opus 5.5",
+  "submitter": "rpinho",
+  "replay_inputs": {
+    "referee-cleanroom/REPORT.md": "proof",
+    "certificate/levi-pg23.edges": "certificate",
+    "certificate/levi-pg23.witness.json": "certificate"
+  },
+  "scope": "One explicit counterexample: the Levi graph of PG(2,3) refutes Written on the Wall conjecture 223 (for girth at least 5, second smallest Laplacian eigenvalue at most n / independence). Only this instance is certified. AI producer and AI referee. No human mathematical review or Lean formalization.",
+  "linked_trees": {
+    "RoucairolMilo/refutation-COCOON2022@795ff6797ee3875cd36d715515099a48568a451a": "sources/publish-trees/RoucairolMilo__refutation-COCOON2022@795ff6797ee3875cd36d715515099a48568a451a.json"
+  }
+}

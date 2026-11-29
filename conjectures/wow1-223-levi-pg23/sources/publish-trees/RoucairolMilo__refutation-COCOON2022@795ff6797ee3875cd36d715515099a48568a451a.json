@@ -1,0 +1,251 @@
+{
+  "sha": "795ff6797ee3875cd36d715515099a48568a451a",
+  "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/trees/795ff6797ee3875cd36d715515099a48568a451a",
+  "tree": [
+    {
+      "path": "Cargo.lock",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e777bae1c1645e26486ca5d8e23f9731202c96b4",
+      "size": 8239,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/e777bae1c1645e26486ca5d8e23f9731202c96b4"
+    },
+    {
+      "path": "Cargo.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef6bc3479b699f15b5c7e258b697c5933c554b0",
+      "size": 265,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/8ef6bc3479b699f15b5c7e258b697c5933c554b0"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d46875188daebbcc0e8a2ae71f94b4b3b3068fb8",
+      "size": 235,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/d46875188daebbcc0e8a2ae71f94b4b3b3068fb8"
+    },
+    {
+      "path": "savedMatrix",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "affc9fe0e4ba84475b5631e0b92d72b5bf5e23dc",
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/trees/affc9fe0e4ba84475b5631e0b92d72b5bf5e23dc"
+    },
+    {
+      "path": "savedMatrix/adj1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e239204d05c1d18ffc8a20face0b936465b60d2",
+      "size": 990,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/8e239204d05c1d18ffc8a20face0b936465b60d2"
+    },
+    {
+      "path": "savedMatrix/adj2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72a3d6f6f4e6cc3c9ae246c923fda7f7c1a39fab",
+      "size": 133774,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/72a3d6f6f4e6cc3c9ae246c923fda7f7c1a39fab"
+    },
+    {
+      "path": "savedMatrix/adj3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b92fc40f03ca577431e02cc1fa440b76d45ff2e6",
+      "size": 2914,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/b92fc40f03ca577431e02cc1fa440b76d45ff2e6"
+    },
+    {
+      "path": "savedMatrix/adjGraffiti137.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cd816a32c549675031197030836d19a312255c5",
+      "size": 154,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/6cd816a32c549675031197030836d19a312255c5"
+    },
+    {
+      "path": "savedMatrix/dist2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f44ee2af9451737bc4abf680327e045be6a3f706",
+      "size": 133786,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/f44ee2af9451737bc4abf680327e045be6a3f706"
+    },
+    {
+      "path": "savedMatrix/dist3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6104a46876528bba4315f55a1f0031e03046bbc2",
+      "size": 2914,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/6104a46876528bba4315f55a1f0031e03046bbc2"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "df484e8508049c97fc9a9fc580489cbcc5a92967",
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/trees/df484e8508049c97fc9a9fc580489cbcc5a92967"
+    },
+    {
+      "path": "src/main.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5c0184fb5bfe70261bf18e6ad9e17b50303c567",
+      "size": 699,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/c5c0184fb5bfe70261bf18e6ad9e17b50303c567"
+    },
+    {
+      "path": "src/methods",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ccfe77a43409617362b8e1c239334e587a578c0",
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/trees/2ccfe77a43409617362b8e1c239334e587a578c0"
+    },
+    {
+      "path": "src/methods/BFS.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42a2ccb56e1b1cf1ca7a10d7422977f0b1da8145",
+      "size": 4184,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/42a2ccb56e1b1cf1ca7a10d7422977f0b1da8145"
+    },
+    {
+      "path": "src/methods/GNRPA.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7f6f0257a0031cb992ea2f6fa9b160dd61c3f0e",
+      "size": 3458,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/f7f6f0257a0031cb992ea2f6fa9b160dd61c3f0e"
+    },
+    {
+      "path": "src/methods/NMCS.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bd9be5c75aad3402e386c3be80c19ea35c4686f",
+      "size": 2293,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/5bd9be5c75aad3402e386c3be80c19ea35c4686f"
+    },
+    {
+      "path": "src/methods/NMCSparallel.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50c071639245b46c413cf39b73f1ccc9ffc81b24",
+      "size": 2657,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/50c071639245b46c413cf39b73f1ccc9ffc81b24"
+    },
+    {
+      "path": "src/methods/NRPA.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b5ea989ec2e44c8aa124bec79843922fb683b2b",
+      "size": 2668,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/4b5ea989ec2e44c8aa124bec79843922fb683b2b"
+    },
+    {
+      "path": "src/methods/mod.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3cb555dbc9566f274f53ff2bff928081ddc4bd5",
+      "size": 118,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/b3cb555dbc9566f274f53ff2bff928081ddc4bd5"
+    },
+    {
+      "path": "src/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a55d4f3fc6a6c29124471ecbd9060a4f06a0a819",
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/trees/a55d4f3fc6a6c29124471ecbd9060a4f06a0a819"
+    },
+    {
+      "path": "src/models/Graffiti137.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4284393c4c6cfba5babaa43d2bdaacd3809ce5f",
+      "size": 4137,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/d4284393c4c6cfba5babaa43d2bdaacd3809ce5f"
+    },
+    {
+      "path": "src/models/conjecture1.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57e38c184066287a2cab2c81e8d28b2f58e3f669",
+      "size": 5162,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/57e38c184066287a2cab2c81e8d28b2f58e3f669"
+    },
+    {
+      "path": "src/models/conjecture2.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fd631d24920eb9982c2ed779808fe036877c79d",
+      "size": 6791,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/3fd631d24920eb9982c2ed779808fe036877c79d"
+    },
+    {
+      "path": "src/models/conjecture3.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d87d6e5dcaf6c5c4f45d6001d09f9084a33fe997",
+      "size": 5077,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/d87d6e5dcaf6c5c4f45d6001d09f9084a33fe997"
+    },
+    {
+      "path": "src/models/mod.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85e8c29ab9c8211ceec6004bdbf1726fba4e2199",
+      "size": 116,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/85e8c29ab9c8211ceec6004bdbf1726fba4e2199"
+    },
+    {
+      "path": "src/tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b27fcc68a7d9ff5e797b5e3fe1c59bc26fdf76b2",
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/trees/b27fcc68a7d9ff5e797b5e3fe1c59bc26fdf76b2"
+    },
+    {
+      "path": "src/tools/calc.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0190b6fc9e5b43b43beb712ac4030bca64a9b3ef",
+      "size": 1533,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/0190b6fc9e5b43b43beb712ac4030bca64a9b3ef"
+    },
+    {
+      "path": "src/tools/graphToDot.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d81499743941e42667e8f948f22c2a37e21aaacc",
+      "size": 3765,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/d81499743941e42667e8f948f22c2a37e21aaacc"
+    },
+    {
+      "path": "src/tools/mod.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aad238c6afcb2c9852666bc5918cc81ad929ad4e",
+      "size": 76,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/aad238c6afcb2c9852666bc5918cc81ad929ad4e"
+    },
+    {
+      "path": "src/tools/saveMatrix.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29c20761f9b88d08a4702ac4bbdc93062c6a23d3",
+      "size": 616,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/29c20761f9b88d08a4702ac4bbdc93062c6a23d3"
+    },
+    {
+      "path": "wow-july2004.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db04f6d2a1d511494e379e788b84eaebac62f58e",
+      "size": 907641,
+      "url": "https://api.github.com/repos/RoucairolMilo/refutation-COCOON2022/git/blobs/db04f6d2a1d511494e379e788b84eaebac62f58e"
+    }
+  ],
+  "truncated": false,
+  "commit": "795ff6797ee3875cd36d715515099a48568a451a"
+}

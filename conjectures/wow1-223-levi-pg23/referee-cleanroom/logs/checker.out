@@ -1,0 +1,38 @@
+# certificate levi-pg23.edges: 52 edge lines, 26 vertices
+CHECK simple graph (no loops, no repeated edges, labels 0..n-1): PASS
+CHECK n = 26: PASS - n = 26
+CHECK 52 edges: PASS - m = 52
+CHECK 4-regular: PASS - degrees [4]
+CHECK girth = 6 by BFS from every vertex: PASS - girth = 6
+CHECK girth = 6 directly: bipartite (no odd cycle), no pair with 2 common neighbours (no 4-cycle), explicit 6-cycle: PASS - 6-cycle [0, 17, 1, 13, 4, 14]
+CHECK certificate equals the incidence graph rebuilt from 1-dim subspaces of F_3^3 (same labelling): PASS
+CHECK projective-plane axioms: two points share exactly one line, two lines share exactly one point, a quadrangle exists, 4 points per line (order 3): PASS
+CHECK alpha >= 13: explicit independent set of 13 vertices, all 78 pairs non-adjacent: PASS - [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+CHECK alpha <= 13: explicit perfect matching, 13 edges each in the graph, pairwise disjoint, covering all 26 vertices (an independent set holds at most one end of each): PASS
+CHECK n / alpha = 2: PASS - n/alpha = 2
+CHECK Laplacian L = D - A: degree on diagonal, -1 for adjacent, 0 otherwise; rows sum to 0: PASS
+CHECK Levi PG(2,3): charpoly by Faddeev-LeVerrier equals det(tI - L) by Bareiss at t = 0..26: PASS
+CHECK Levi PG(2,3): charpoly monic, x^(n-1) coefficient = -trace(L): PASS
+CHECK det(xI - L) = x (x - 8) (x^2 - 8x + 13)^12, coefficient by coefficient: PASS
+CHECK x^2 - 8x + 13 has roots 4 -/+ sqrt(3): discriminant 8^2 - 4*13 = 12 = 2^2 * 3: PASS
+CHECK root order 0 < 4 - sqrt3 < 4 + sqrt3 < 8 (sqrt3 < 4 since 3 < 4^2): PASS
+CHECK multiplicities 1 + 12 + 12 + 1 = 26 = n, so the 2nd smallest eigenvalue is 4 - sqrt3 (counting with multiplicity or counting distinct values): PASS
+CHECK 4 - sqrt3 > 2 = n/alpha  <=>  2 > sqrt3  <=>  (4 - 2)^2 = 4 > 3: PASS
+CHECK independent route: Descartes on p(x + n/alpha) gives exactly 1 eigenvalue <= n/alpha (the 0), so lambda_2 > n/alpha: PASS - #eigenvalues <= 2: 1
+CHECK control C5: simple, girth 5 (>= 5), alpha 2 by exhaustive search: PASS - n=5 girth=5 alpha=2
+CHECK control C5: charpoly by Faddeev-LeVerrier equals det(tI - L) by Bareiss at t = 0..5: PASS
+CHECK control C5: charpoly monic, x^(n-1) coefficient = -trace(L): PASS
+CHECK control C5: Laplacian charpoly as expected (lambda_2 = (5 - sqrt5)/2): PASS
+CHECK control C5: lambda_2 <= n/alpha = 5/2 (>= 2 eigenvalues <= n/alpha, exact Descartes count), so the conjecture holds here: PASS - #eigenvalues <= 5/2: 3
+CHECK control Petersen: simple, girth 5 (>= 5), alpha 4 by exhaustive search: PASS - n=10 girth=5 alpha=4
+CHECK control Petersen: charpoly by Faddeev-LeVerrier equals det(tI - L) by Bareiss at t = 0..10: PASS
+CHECK control Petersen: charpoly monic, x^(n-1) coefficient = -trace(L): PASS
+CHECK control Petersen: Laplacian charpoly as expected (lambda_2 = 2): PASS
+CHECK control Petersen: lambda_2 <= n/alpha = 5/2 (>= 2 eigenvalues <= n/alpha, exact Descartes count), so the conjecture holds here: PASS - #eigenvalues <= 5/2: 6
+CHECK control Heawood: simple, girth 6 (>= 5), alpha 7 by exhaustive search: PASS - n=14 girth=6 alpha=7
+CHECK control Heawood: charpoly by Faddeev-LeVerrier equals det(tI - L) by Bareiss at t = 0..14: PASS
+CHECK control Heawood: charpoly monic, x^(n-1) coefficient = -trace(L): PASS
+CHECK control Heawood: Laplacian charpoly as expected (lambda_2 = 3 - sqrt2): PASS
+CHECK control Heawood: lambda_2 <= n/alpha = 2 (>= 2 eigenvalues <= n/alpha, exact Descartes count), so the conjecture holds here: PASS - #eigenvalues <= 2: 7
+RESULTS {"alpha": 13, "checks_failed": [], "controls": {"C5": {"alpha": 2, "eigenvalues_le_n_over_alpha": 3, "girth": 5, "lambda2": "(5 - sqrt5)/2", "n": 5, "n_over_alpha": "5/2", "satisfies_223": true}, "Heawood": {"alpha": 7, "eigenvalues_le_n_over_alpha": 7, "girth": 6, "lambda2": "3 - sqrt2", "n": 14, "n_over_alpha": "2", "satisfies_223": true}, "Petersen": {"alpha": 4, "eigenvalues_le_n_over_alpha": 6, "girth": 5, "lambda2": "2", "n": 10, "n_over_alpha": "5/2", "satisfies_223": true}}, "eigenvalues_le_n_over_alpha": 1, "girth": 6, "is_levi_pg23": true, "lambda2": "4-sqrt(3)", "lambda2_decimal": "2.26795 (display only)", "laplacian_charpoly": "x*(x-8)*(x^2-8*x+13)^12", "m": 52, "n": 26, "n_over_alpha": "2", "regular_degree": 4}
+VERDICT: COUNTEREXAMPLE

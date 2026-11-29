@@ -1,0 +1,62 @@
+{
+ "model": "Claude Opus 5.5",
+ "author": "separate clean-room cross-family referee session (producer code withheld)",
+ "producer_author": "GPT-6.2 Astra via Codex (ideas lane)",
+ "read_producer_code": false,
+ "ran_producer_code": false,
+ "checker": "checker.py",
+ "checker_sha256": "431004750fd8c69d32d8603fffaa4f761b5e07973dc594ee1ccb9b952213b2ba",
+ "search_code": {
+  "make_certificate.py": "4223d1420a345208f0fcc0631b49c24dc6449557d239233fd578f045c552056c",
+  "negative_controls.py": "1348041a594d2813a09f453630e9a50d291426785e97cef7f9d9085cde7dba68"
+ },
+ "certificate": {
+  "../certificate/levi-pg23.edges": "5557d2424a23545e3a5ff74556cef49501ce222bbf4aaf94d227a1e89282b3b9",
+  "../certificate/levi-pg23.witness.json": "9ae7fbf81182a228b46e6b64697db22bfb5320dcbdfd9fd2626e47293731b367"
+ },
+ "report": "REPORT.md",
+ "report_sha256": "176a34f851bc4aac2a574b94dc67cc37250e692cd1681d29ba2e3944068a7ce4",
+ "status": "PASS",
+ "results": {
+  "n": 26,
+  "edges": 52,
+  "regular_degree": 4,
+  "girth": 6,
+  "alpha": 13,
+  "n_over_alpha": "2",
+  "is_levi_pg23": true,
+  "laplacian_charpoly": "x*(x-8)*(x^2-8*x+13)^12",
+  "lambda2": "4-sqrt(3)",
+  "eigenvalues_le_n_over_alpha": 1,
+  "controls_satisfy_223": {
+   "C5": true,
+   "Heawood": true,
+   "Petersen": true
+  },
+  "negative_controls_rejected": 6,
+  "checks_passed": 35,
+  "checks_failed": 0,
+  "verdict": "COUNTEREXAMPLE"
+ },
+ "runs": {
+  "checker": {
+   "command": "python3 -IB referee-cleanroom/checker.py",
+   "exit_code": 0,
+   "wall_seconds": 1,
+   "peak_rss_mb": 20,
+   "log": "referee-cleanroom/logs/checker.out"
+  },
+  "negative_controls": {
+   "command": "python3 -IB referee-cleanroom/negative_controls.py",
+   "exit_code": 0,
+   "wall_seconds": 1,
+   "log": "referee-cleanroom/logs/negative_controls.out"
+  },
+  "make_certificate": {
+   "command": "python3 -IB referee-cleanroom/make_certificate.py",
+   "exit_code": 0,
+   "wall_seconds": 1,
+   "note": "regenerates certificate/ byte for byte"
+  }
+ }
+}

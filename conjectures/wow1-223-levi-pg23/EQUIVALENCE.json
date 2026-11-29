@@ -1,0 +1,15 @@
+{
+ "verdict": "PASS",
+ "referee_model": "claude-opus-5-5",
+ "referee_family": "anthropic",
+ "producer_model": "gpt-6.2-astra",
+ "producer_family": "openai",
+ "source_sha256": "94e37f50f8c5a519e47ee37fde6be9ac9b57b83e3e05be652599530e27a10189",
+ "statement_file": "STATEMENT.md",
+ "statement_sha256": "93685e822ba0c374a8f0d1cdaeab8225424aaa36a87da48ebc6e56da025bc6a5",
+ "utc": "2026-11-29T23:40:26+00:00",
+ "reasons": [
+  "B is the single graph G = Levi graph of PG(2,3) (n = 26, girth 6, \u03b1 = 13) plugged into A's inequality \"2-nd smallest Laplacian eigenvalue \u2264 n/independence\" over girth \u2265 5 graphs; it uses A's Laplacian definition, keeps the \u2264 the right way round, and claims the inequality fails (4 \u2212 \u221a3 > 2), which refutes the universal statement."
+ ],
+ "scope": "instance"
+}
