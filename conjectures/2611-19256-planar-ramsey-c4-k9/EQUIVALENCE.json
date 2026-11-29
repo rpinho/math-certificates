@@ -1,0 +1,15 @@
+{
+ "verdict": "PASS",
+ "referee_model": "claude-opus-5-5",
+ "referee_family": "anthropic",
+ "producer_model": "gpt-6.2-sol",
+ "producer_family": "openai",
+ "source_sha256": "43d918a60d754bcb618db51686857d24eb388e18e97f56fa27cddf44e036c2c9",
+ "statement_file": "STATEMENT.md",
+ "statement_sha256": "85ac6f297875826785d9a719baa37eab0e764b03905b3245d5ce3ce9f05aafa9",
+ "utc": "2026-11-29T13:54:17+00:00",
+ "reasons": [
+  "B is the t=9 instance of identity (1.3) in Proposition 1.4: PR(C4,K9) = \u230a16\u00b78/5\u230b+1 = 3\u00b79+\u230a8/5\u230b\u22122 = 26. Both halves of \"least N\" are covered. The order-26 half is stated directly. The order-25 half is a graph with \u03b1 \u2264 8, and B claims \u03b1 = 8 exactly. That is slightly stronger, but the t=8 case PR(C4,K8)=23 already forces \u03b1 \u2265 8 on 25 vertices, so it adds nothing beyond A. Every order below 25 also fails, because deleting vertices from the order-25 graph keeps it C4-free and planar with \u03b1 \u2264 8."
+ ],
+ "scope": "instance"
+}
