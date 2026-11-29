@@ -1,0 +1,13 @@
+direct P(16,6) =  4959531
+glue P(16,6) =  4959531  nonplanar-rejects(labelled) =        0
+CONTROL k6n16: glue == direct (4959531 graphs)
+dowden n=4 max_edges_planar_C4free=4 bound=4
+dowden n=5 max_edges_planar_C4free=6 bound=6
+dowden n=6 max_edges_planar_C4free=7 bound=8
+dowden n=7 max_edges_planar_C4free=9 bound=10
+dowden n=8 max_edges_planar_C4free=11 bound=12
+dowden n=9 max_edges_planar_C4free=13 bound=15
+dowden n=10 max_edges_planar_C4free=16 bound=17
+dowden n=11 max_edges_planar_C4free=18 bound=19
+dowden n=12 max_edges_planar_C4free=20 bound=21
+controls_c wall 601

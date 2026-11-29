@@ -1,6 +1,6 @@
 # Credits
 
-I assembled this packet for math-certificates. GPT-6.2 Sol (Codex) produced the enumeration, witnesses and first two reconstruction programs. Claude Opus 5.5 wrote the referee implementation, rebuilt the catalogs, examined the producer code and supplied the order-30 root computation and the parity arguments at orders 34 and 38. Neither side had human mathematical review. [Ricardo Pinho's packet summary](README.md) · [Referee report](referee/REFEREE.md)
+I assembled this packet for math-certificates. GPT-6.2 Sol (Codex) produced the enumeration, witnesses and first two reconstruction programs. The earlier Claude Opus 5.5 referee wrote an independent implementation, rebuilt the catalogs, examined the producer code and supplied the order-30 root computation and the parity arguments at orders 34 and 38. A separate Claude Opus 5.5 session wrote the clean-room enumeration, witness checker and Demoucron–Malgrange–Pertuiset planarity test. No human mathematician has reviewed the result. [Ricardo Pinho's packet summary](README.md) · [Earlier referee report](referee/REFEREE.md) · [Clean-room report](referee-cleanroom/REPORT.md)
 
 | Contribution | Source |
 | --- | --- |

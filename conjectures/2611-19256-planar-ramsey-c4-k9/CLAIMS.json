@@ -14,7 +14,10 @@
         "logs/glue-26-resume.log",
         "logs/reference-26.log",
         "referee/logs/S26-8-d3a.log",
-        "certificates/ramsey-lower-25.json"
+        "certificates/ramsey-lower-25.json",
+        "referee-cleanroom/REPORT.md",
+        "referee-cleanroom/logs/np26_all.out",
+        "referee-cleanroom/logs/witness_check.json"
       ],
       "verification_scope": "The C program reconstructs the upper class. Exactness also requires coverage of all core layers, the minimum-degree reduction and the separate lower witness."
     },
@@ -53,7 +56,7 @@
       "new_bound": false,
       "evidence": [
         "certificates/kelly-figure1.json",
-        "REPLAY.json"
+        "referee/REPLAY.json"
       ]
     },
     {
@@ -65,7 +68,7 @@
       "new_bound": false,
       "evidence": [
         "certificates/ramsey-lower-22.json",
-        "REPLAY.json"
+        "referee/REPLAY.json"
       ]
     },
     {
@@ -77,7 +80,7 @@
       "new_bound": false,
       "evidence": [
         "certificates/ramsey-lower-25.json",
-        "REPLAY.json"
+        "referee/REPLAY.json"
       ]
     },
     {
@@ -89,7 +92,7 @@
       "new_bound": false,
       "evidence": [
         "certificates/ramsey-lower-28.json",
-        "REPLAY.json"
+        "referee/REPLAY.json"
       ]
     },
     {
@@ -101,7 +104,7 @@
       "new_bound": false,
       "evidence": [
         "certificates/ramsey-lower-32.json",
-        "REPLAY.json"
+        "referee/REPLAY.json"
       ]
     },
     {
@@ -113,7 +116,7 @@
       "new_bound": false,
       "evidence": [
         "certificates/ramsey-lower-35.json",
-        "REPLAY.json"
+        "referee/REPLAY.json"
       ]
     },
     {
@@ -261,6 +264,18 @@
       ],
       "verification_scope": "The C code supplies the order-26 step. Referee item 5 supplies the degree and parity deductions at orders 34 and 38.",
       "new_bound": false
+    },
+    {
+      "value": "16268390",
+      "kind": "rigorous",
+      "label": "Labelled order-26 planarity rejections, counting repeated candidates",
+      "producer": "referee-cleanroom/src/glue.c",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "evidence": [
+        "referee-cleanroom/logs/np26_all.out",
+        "referee-cleanroom/REPORT.md"
+      ]
     }
   ],
   "intervals": [

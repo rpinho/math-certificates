@@ -1,8 +1,8 @@
 # PR(C4,K9) = 26
 
-This is a computer-assisted result. I used AI on both sides. GPT-6.2 Sol in Codex produced the search and Claude Opus 5.5 refereed it. No human mathematician has checked it.
+This is a computer-assisted result. I used AI on both sides. GPT-6.2 Sol in Codex produced the search. Two separate Claude Opus 5.5 sessions refereed the result. No human mathematician has checked it.
 
-**VERDICT: HOLDS.** Lean status: none. [Referee verdict](referee/REFEREE.md)
+**VERDICT: HOLDS.** Lean status: none. [Clean-room verdict](referee-cleanroom/REPORT.md) · [Earlier referee verdict](referee/REFEREE.md)
 
 ## The question
 
@@ -10,7 +10,7 @@ PR(C4,Kt) is the smallest number of vertices at which every simple planar graph 
 
 > Every $n$-vertex $C_4$-free planar graph satisfies $\alpha(G)\geq\frac{5n}{16}$.
 
-This is Zhou's Conjecture 1.1. Proposition 1.4 shows its equivalence to a formula for the planar Ramsey numbers. The result here confirms the value 26 predicted by Sun, Yang, Lin and Song in 2008. The general conjecture remains open. [Zhou, arXiv:2611.19256v1](https://arxiv.org/html/2611.19256v1)
+This is Zhou's Conjecture 1.1. Proposition 1.4 shows its equivalence to a formula for the planar Ramsey numbers. The result here confirms the value 26 predicted by Sun, Yang, Lin and Song in 2008. The general conjecture remains open. [Zhou, arXiv:2611.19256v1](https://arxiv.org/html/2611.19256v1) · [Verbatim conjecture and definitions](SOURCE.md) · [Statement proved here](STATEMENT.md)
 
 The published exact values went through K8. Chen, Cheng, Zhang and Zhou proved PR(C4,K8) = 23 in *Discrete Applied Mathematics* in 2014. The printed K9 upper bound was 29, according to the producer's citation to Dudek and Ruciński. The referee could not verify that table in full. The earlier K8 result and Dowden's bound already implied an upper bound of 27. A graph at that order has a vertex of degree at most three. At least 23 vertices lie outside its closed neighborhood, so an independent eight there extends to nine. The referee found no earlier determination of the exact K9 value in the sources searched. [Prior-art record](code/PRIOR_ART.md) · [Referee, item 4](referee/REFEREE.md)
 
@@ -34,27 +34,34 @@ At orders 34 and 38, the referee used Dowden's bound and parity. If every degree
 | PR(C4,K11) | [33, 34] | [32 vertices, α = 10](certificates/ramsey-lower-32.json) |
 | PR(C4,K12) | [36, 38] | [35 vertices, α = 11](certificates/ramsey-lower-35.json) |
 
-The referee did not compare these three upper bounds against the full Dudek–Ruciński table.
+The earlier referee did not compare these three upper bounds against the full Dudek–Ruciński table.
 
 ## How it was checked
 
-The producer's two implementations are partly independent. One chooses the union of the attachment sets first, the other chooses the sets one at a time. They use different independence checks and share nauty's planarity code, canonical labelling and pruning rules. Claude Opus 5.5 wrote a third reconstruction from scratch, rebuilt every layer, and obtained byte-identical catalogs and an empty final class. The referee also read the producer code to assess independence. [Producer reconstruction](code/glue.c) · [Second implementation](code/verify_glue.c) · [Referee reconstruction](referee/src/rglue.c) · [Pruned referee variant used at order 26](referee/src/rglue_a.c)
+**Clean-room referee.** The referee received the witnesses with the producer and earlier referee code withheld. The clean-room referee rebuilt the core catalogs and recovered all seven published values from K2 through K8. At order 26 its gluing search reached 16,268,390 labelled candidates, counting repeats. Nauty rejected every candidate as nonplanar. The referee ran its own Demoucron–Malgrange–Pertuiset planarity test on every rejection and found zero disagreements. Its witness checker also recovered α = 8 on the order-25 graph by two exact searches. [Catalog counts](referee-cleanroom/CATALOGS.tsv) · [Full order-26 comparison](referee-cleanroom/logs/np26_all.out) · [Witness output](referee-cleanroom/logs/witness_check.json) · [Clean-room attestation](REPLAY.json)
 
-The referee recovered the 233 triangulations on ten vertices with plantri, and 5,974 and 71,885 connected planar graphs on eight and nine vertices with planarg. It reproduced the empty K5, K7 and K8 layers. All three implementations use nauty's planarity code. NetworkX agreed on every one of the 79,684 order-23 rejections. At order 26 the referee ran an unpruned search on every hundredth core, then checked every twentieth candidate from that subset with NetworkX. All 87,606 were nonplanar. The full unpruned run stopped early and its partial output was lost. The exhaustive order-26 conclusion uses the completed pruned run. [Triangulations](referee/logs/plantri-control-referee.log) · [Connected planar counts](referee/logs/planarg-control-referee.log) · [Catalog counts](referee/logs/catalog-sha256.log) · [Order 23](referee/logs/lr-S23.log) · [Order 26 sample](referee/logs/S26-subset.log)
+The referee used Dowden’s published edge bound to limit both the minimum degree and the number of edges. As a sanity check it measured the largest edge counts in an enumeration with the edge-bound pruning disabled at orders 4 through 12. Nauty’s isomorphism rejection and canonical labelling remain trusted. DMP accepted all 15,459 order-22 cores, but the order-22 nonplanar rejections received no DMP check. At order 18 it tested a sample of the rejections. The larger-order deductions come from the earlier referee. [Edge-count control](referee-cleanroom/logs/controls_c.out) · [Order-22 accepted cores](referee-cleanroom/logs/dmp_P22_7.json) · [Clean-room report, §§4 and 7](referee-cleanroom/REPORT.md) · [Dowden](https://arxiv.org/abs/1512.04385)
 
-I replayed the graph certificates when assembling this packet. Figure 1 gave equality, the order-25 and order-28 graphs had α = 8 and 9, and the corrupted Figure 1 failed because a larger independent set exists. The referee checker recomputed planarity, C4-freeness and α for all six referee witnesses. There is no statistical holdout for an exact witness check or an exhaustive finite enumeration. [Commands, outputs, exit codes and times](REPLAY.json)
+**Earlier referee (non-clean-room).** The producer's two implementations are partly independent. One chooses the union of the attachment sets first, the other chooses the sets one at a time. They use different independence checks and share nauty's planarity code, canonical labelling and pruning rules. Claude Opus 5.5 wrote a third reconstruction from scratch, rebuilt every layer, and obtained byte-identical catalogs and an empty final class. The referee also read the producer code to assess independence. [Producer reconstruction](code/glue.c) · [Second implementation](code/verify_glue.c) · [Referee reconstruction](referee/src/rglue.c) · [Pruned referee variant used at order 26](referee/src/rglue_a.c)
 
-**What remains unchecked.** A human mathematician still needs to check the reduction and parity arguments. Full readings of Dudek–Ruciński and Chen et al. (2014), and a non-nauty planarity test on the full order-26 step, remain outstanding. The referee also lacked the full 2008 paper. [Referee limitations and next steps](referee/REPORT.md)
+The referee recovered the 233 triangulations on ten vertices with plantri, and 5,974 and 71,885 connected planar graphs on eight and nine vertices with planarg. It reproduced the empty K5, K7 and K8 layers. Both producer implementations and the earlier referee used nauty for planarity. NetworkX agreed on every one of the 79,684 order-23 rejections. At order 26 the referee ran an unpruned search on every hundredth core, then checked every twentieth candidate from that subset with NetworkX. All 87,606 were nonplanar. The full unpruned run stopped early and its partial output was lost. The exhaustive order-26 conclusion uses the completed pruned run. [Triangulations](referee/logs/plantri-control-referee.log) · [Connected planar counts](referee/logs/planarg-control-referee.log) · [Catalog counts](referee/logs/catalog-sha256.log) · [Order 23](referee/logs/lr-S23.log) · [Order 26 sample](referee/logs/S26-subset.log)
+
+I replayed the graph certificates when assembling this packet. Figure 1 gave equality, the order-25 and order-28 graphs had α = 8 and 9, and the corrupted Figure 1 failed because a larger independent set exists. The referee checker recomputed planarity, C4-freeness and α for all six referee witnesses. There is no statistical holdout for an exact witness check or an exhaustive finite enumeration. [Earlier packaging replay, with paths relative to the packet root](referee/REPLAY.json)
+
+**What remains unchecked.** A human mathematician still needs to check the reduction and parity arguments. Full readings of Dudek–Ruciński and Chen et al. (2014) remain outstanding. The referee also lacked the full 2008 paper. [Referee limitations and next steps](referee/REPORT.md)
 
 ## Replay
 
-From this folder, use Python 3.10 or later. The producer checker uses the standard library. The referee checker also needs NetworkX and prints the calculated properties. Compare those fields with the saved run.
+From this folder, use Python 3.10 or later. The producer checker uses the standard library. The clean-room witness checker also uses the standard library. The earlier referee checker needs NetworkX.
 
 ```sh
 python3 -IB certificates/check.py --expect equal certificates/kelly-figure1.json
 python3 -IB certificates/check.py certificates/ramsey-lower-25.json
 python3 -IB certificates/check.py certificates/ramsey-lower-28.json
 python3 -IB certificates/check.py --expect equal certificates/corrupted-figure1.json  # expected exit 1
+python3 -IB referee-cleanroom/src/checker.py witness certificates/ramsey-lower-25.json certificates/ramsey-lower-28.json
+python3 -IB referee-cleanroom/src/checker.py witness certificates/kelly-figure1.json
+python3 -IB referee-cleanroom/src/checker.py witness certificates/corrupted-figure1.json  # expected exit 1
 python3 -IB referee/src/check_witness.py referee/witness/*.json
 ```
 
@@ -77,13 +84,15 @@ wc -l scratch/glue-catalog/n26-a8.g6  # expected 0
 
 The compressed order-22 catalog and the larger order-25 catalog both fit in this packet. The order-22 SHA-256 is `2ba35d78d947c551617d913d334e44865a9ce96f463e6161073195c3dd981679` for the raw graph6 and `b7e57e027a2a348f4ed4922f8dbdc5193aa7eb7f188247bfd8febccb780a5e51` for the gzip file. The order-25 catalog belongs to the separate, incomplete order-29 investigation. [Order-22 catalog](certificates/cores-22-a7.g6.gz) · [Order-25 catalog](certificates/cores-25-a8-degree2.g6.gz)
 
-The referee documents preserve their original working-directory names. In this packet, producer sources and notes are under **code**, producer evidence is under **logs** and **certificates**, and the referee's files are under **referee**. For a referee rebuild, use a fresh copy of its sources and layer scripts, create the bin, cat, logs, tmp and vendor directories, and supply nauty 2.9.3. Use the build and layer commands in the original report, merging each order's degree branches before using it as input. Compare the resulting order-22 catalog with the decompressed copy above. [Original referee commands](referee/REPORT.md)
+The referee documents preserve their original working-directory names. In this packet, producer sources and notes are under **code**, producer evidence is under **logs** and **certificates**, and the earlier referee's files are under **referee**. For an earlier-referee rebuild, use a fresh copy of its sources and layer scripts, create the bin, cat, logs, tmp and vendor directories, and supply nauty 2.9.3. Use the build and layer commands in the original report, merging each order's degree branches before using it as input. Compare the resulting order-22 catalog with the decompressed copy above. [Original referee commands](referee/REPORT.md)
+
+The sealed clean-room sources, reports and cited logs are under **referee-cleanroom**. The original shell scripts refer to the referee’s own work directory. To repeat that enumeration, adapt the work directory in a scratch copy before running the commands in §8. The witness commands above run directly from the packet. [Sealed files and hashes](referee-cleanroom/SHA256SUMS) · [Clean-room reproduction](referee-cleanroom/REPORT.md)
 
 ## References
 
 - Zhou, Conjecture 1.1, Proposition 1.4 and the known lower-bound construction. [arXiv v1](https://arxiv.org/html/2611.19256v1)
 - Sun, Yang, Lin and Song, the 2008 planar Ramsey formula. [Discrete Mathematics](https://www.sciencedirect.com/science/article/pii/S0012365X07008011)
-- Chen, Cheng, Zhang and Zhou, the published K8 value, 2014. [Discrete Applied Mathematics](https://www.sciencedirect.com/science/article/pii/S0166218X14000894)
+- Chen, Cheng, Zhang and Zhou, the published K8 value, 2014. The DOI in the clean-room report’s lemma L6 is a transcription error. Zhou’s bibliography gives the DOI linked here. [Discrete Applied Mathematics](https://doi.org/10.1016/j.dam.2014.02.002) · [Zhou’s bibliography](https://arxiv.org/html/2611.19256v1#bib.bib3)
 - Dudek and Ruciński, earlier planar Ramsey bounds. [Planar Ramsey tables](https://citeseerx.ist.psu.edu/document?doi=c33b3c2cd940e9b147e91c7ae242a279e32249ed&repid=rep1&type=pdf)
 - Dowden, the extremal edge bound for C4-free planar graphs. [arXiv:1512.04385, cited in referee item 2](https://arxiv.org/abs/1512.04385)
 - Zhou and Chen, extremal minimum degrees, *Ars Combinatoria* 131. [Paper](https://combinatorialpress.com/article/ars/Volume%20131/volume-131-paper-4.pdf)

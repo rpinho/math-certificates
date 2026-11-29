@@ -9,14 +9,11 @@
   "referee_model": "Claude Opus 5.5",
   "submitter": "rpinho",
   "replay_inputs": {
-    "code/SEARCH.md": "proof",
-    "certificates/cores-22-a7.g6.gz": "certificate",
-    "certificates/ramsey-lower-22.json": "certificate",
+    "referee-cleanroom/REPORT.md": "proof",
+    "certificates/corrupted-figure1.json": "certificate",
+    "certificates/kelly-figure1.json": "certificate",
     "certificates/ramsey-lower-25.json": "certificate",
-    "certificates/ramsey-lower-28.json": "certificate",
-    "certificates/ramsey-lower-32.json": "certificate",
-    "certificates/ramsey-lower-35.json": "certificate",
-    "certificates/kelly-figure1.json": "certificate"
+    "certificates/ramsey-lower-28.json": "certificate"
   },
   "scope": "Computer-assisted PR(C4,K9) = 26, verifying Zhou’s Conjecture 1.1 through order 28 and at orders 30–32, 34–35 and 38. This confirms the K9 value predicted in 2008. Order 29 and the general conjecture remain open. AI producer and AI referee. No human mathematical review or Lean formalization."
 }

@@ -1,0 +1,67 @@
+[
+ {
+  "file": "inputs/witness/corrupted-figure1.json",
+  "n": 16,
+  "m": 26,
+  "euler_planar": true,
+  "euler": "V=16 E=26 faces=12 components=1  V-E+F=2 vs 2C=2",
+  "dmp_planar": true,
+  "c4": null,
+  "alpha_branch": 5,
+  "alpha_bk": 5,
+  "claimed_independent_set_size": 4,
+  "claimed_set_is_independent": true,
+  "problems": [
+   "claimed set size 4 != alpha 5"
+  ],
+  "valid": false
+ },
+ {
+  "file": "inputs/witness/kelly-figure1.json",
+  "n": 16,
+  "m": 26,
+  "euler_planar": true,
+  "euler": "V=16 E=26 faces=12 components=1  V-E+F=2 vs 2C=2",
+  "dmp_planar": true,
+  "c4": null,
+  "alpha_branch": 5,
+  "alpha_bk": 5,
+  "claimed_independent_set_size": 5,
+  "claimed_set_is_independent": true,
+  "problems": [],
+  "valid": true,
+  "certifies": "PR(C4,K6) >= 17"
+ },
+ {
+  "file": "inputs/witness/ramsey-lower-25.json",
+  "n": 25,
+  "m": 35,
+  "euler_planar": true,
+  "euler": "V=25 E=35 faces=18 components=4  V-E+F=8 vs 2C=8",
+  "dmp_planar": true,
+  "c4": null,
+  "alpha_branch": 8,
+  "alpha_bk": 8,
+  "claimed_independent_set_size": 8,
+  "claimed_set_is_independent": true,
+  "problems": [],
+  "valid": true,
+  "certifies": "PR(C4,K9) >= 26"
+ },
+ {
+  "file": "inputs/witness/ramsey-lower-28.json",
+  "n": 28,
+  "m": 38,
+  "euler_planar": true,
+  "euler": "V=28 E=38 faces=20 components=5  V-E+F=10 vs 2C=10",
+  "dmp_planar": true,
+  "c4": null,
+  "alpha_branch": 9,
+  "alpha_bk": 9,
+  "claimed_independent_set_size": 9,
+  "claimed_set_is_independent": true,
+  "problems": [],
+  "valid": true,
+  "certifies": "PR(C4,K10) >= 29"
+ }
+]

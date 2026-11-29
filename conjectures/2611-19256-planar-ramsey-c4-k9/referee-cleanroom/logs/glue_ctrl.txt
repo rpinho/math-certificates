@@ -1,0 +1,291 @@
+glue n=5 k=2 d=1: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=5 k=2 d=2: in=1 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=2 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(5,2) =        4  nonplanar-rejects(labelled) =        0
+glue n=6 k=2 d=2: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=6 k=2 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(6,2) =        2  nonplanar-rejects(labelled) =        0
+glue n=7 k=2 d=3: in=1 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue P(7,2) =        0  nonplanar-rejects(labelled) =        0
+glue n=5 k=3 d=0: in=1 skipdeg=0 leaves=1 planar_out=1 nonplanar=0
+glue n=5 k=3 d=0: in=2 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=3 d=0: in=1 skipdeg=0 leaves=1 planar_out=1 nonplanar=0
+glue n=5 k=3 d=1: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=5 k=3 d=1: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=5 k=3 d=1: in=1 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=5 k=3 d=2: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=5 k=3 d=2: in=1 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(5,3) =       13  nonplanar-rejects(labelled) =        0
+glue n=6 k=3 d=0: in=1 skipdeg=0 leaves=1 planar_out=1 nonplanar=0
+glue n=6 k=3 d=0: in=2 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=6 k=3 d=0: in=1 skipdeg=0 leaves=1 planar_out=1 nonplanar=0
+glue n=6 k=3 d=1: in=1 skipdeg=0 leaves=9 planar_out=9 nonplanar=0
+glue n=6 k=3 d=1: in=2 skipdeg=0 leaves=20 planar_out=20 nonplanar=0
+glue n=6 k=3 d=1: in=1 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=6 k=3 d=2: in=1 skipdeg=0 leaves=7 planar_out=7 nonplanar=0
+glue n=6 k=3 d=2: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=6 k=3 d=2: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=6 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=6 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(6,3) =       22  nonplanar-rejects(labelled) =        0
+glue n=7 k=3 d=0: in=1 skipdeg=0 leaves=1 planar_out=1 nonplanar=0
+glue n=7 k=3 d=0: in=1 skipdeg=0 leaves=1 planar_out=1 nonplanar=0
+glue n=7 k=3 d=1: in=1 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=7 k=3 d=1: in=2 skipdeg=0 leaves=27 planar_out=27 nonplanar=0
+glue n=7 k=3 d=1: in=1 skipdeg=0 leaves=10 planar_out=10 nonplanar=0
+glue n=7 k=3 d=2: in=1 skipdeg=0 leaves=11 planar_out=11 nonplanar=0
+glue n=7 k=3 d=2: in=2 skipdeg=1 leaves=9 planar_out=9 nonplanar=0
+glue n=7 k=3 d=2: in=1 skipdeg=0 leaves=9 planar_out=9 nonplanar=0
+glue n=7 k=3 d=3: in=1 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue n=7 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=7 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(7,3) =       30  nonplanar-rejects(labelled) =        0
+glue n=8 k=3 d=1: in=1 skipdeg=0 leaves=12 planar_out=12 nonplanar=0
+glue n=8 k=3 d=1: in=1 skipdeg=0 leaves=16 planar_out=16 nonplanar=0
+glue n=8 k=3 d=2: in=1 skipdeg=0 leaves=12 planar_out=12 nonplanar=0
+glue n=8 k=3 d=2: in=2 skipdeg=0 leaves=65 planar_out=65 nonplanar=0
+glue n=8 k=3 d=2: in=1 skipdeg=0 leaves=20 planar_out=20 nonplanar=0
+glue n=8 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=8 k=3 d=3: in=2 skipdeg=2 leaves=0 planar_out=0 nonplanar=0
+glue n=8 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(8,3) =       22  nonplanar-rejects(labelled) =        0
+glue n=9 k=3 d=2: in=1 skipdeg=0 leaves=22 planar_out=22 nonplanar=0
+glue n=9 k=3 d=2: in=1 skipdeg=0 leaves=25 planar_out=25 nonplanar=0
+glue n=9 k=3 d=3: in=1 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue n=9 k=3 d=3: in=2 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=9 k=3 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(9,3) =        8  nonplanar-rejects(labelled) =        0
+glue n=10 k=3 d=3: in=1 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue n=10 k=3 d=3: in=1 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue P(10,3) =        0  nonplanar-rejects(labelled) =        0
+glue n=5 k=4 d=0: in=2 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=4 d=0: in=3 skipdeg=0 leaves=3 planar_out=3 nonplanar=0
+glue n=5 k=4 d=0: in=2 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=4 d=1: in=1 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=5 k=4 d=1: in=2 skipdeg=0 leaves=5 planar_out=5 nonplanar=0
+glue n=5 k=4 d=1: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=5 k=4 d=2: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=5 k=4 d=2: in=1 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=4 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(5,4) =       17  nonplanar-rejects(labelled) =        0
+glue n=6 k=4 d=0: in=4 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=6 k=4 d=0: in=5 skipdeg=0 leaves=5 planar_out=5 nonplanar=0
+glue n=6 k=4 d=0: in=4 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=6 k=4 d=1: in=2 skipdeg=0 leaves=17 planar_out=17 nonplanar=0
+glue n=6 k=4 d=1: in=3 skipdeg=0 leaves=24 planar_out=24 nonplanar=0
+glue n=6 k=4 d=1: in=2 skipdeg=0 leaves=12 planar_out=12 nonplanar=0
+glue n=6 k=4 d=2: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=6 k=4 d=2: in=2 skipdeg=1 leaves=7 planar_out=7 nonplanar=0
+glue n=6 k=4 d=2: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=6 k=4 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=6 k=4 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(6,4) =       38  nonplanar-rejects(labelled) =        0
+glue n=7 k=4 d=0: in=7 skipdeg=0 leaves=7 planar_out=7 nonplanar=0
+glue n=7 k=4 d=0: in=8 skipdeg=0 leaves=8 planar_out=8 nonplanar=0
+glue n=7 k=4 d=0: in=7 skipdeg=0 leaves=7 planar_out=7 nonplanar=0
+glue n=7 k=4 d=1: in=4 skipdeg=0 leaves=55 planar_out=55 nonplanar=0
+glue n=7 k=4 d=1: in=5 skipdeg=0 leaves=58 planar_out=58 nonplanar=0
+glue n=7 k=4 d=1: in=4 skipdeg=0 leaves=33 planar_out=33 nonplanar=0
+glue n=7 k=4 d=2: in=2 skipdeg=0 leaves=11 planar_out=11 nonplanar=0
+glue n=7 k=4 d=2: in=3 skipdeg=2 leaves=9 planar_out=9 nonplanar=0
+glue n=7 k=4 d=2: in=2 skipdeg=1 leaves=9 planar_out=9 nonplanar=0
+glue n=7 k=4 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=7 k=4 d=3: in=2 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=7 k=4 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(7,4) =       85  nonplanar-rejects(labelled) =        0
+glue n=8 k=4 d=0: in=10 skipdeg=0 leaves=10 planar_out=10 nonplanar=0
+glue n=8 k=4 d=0: in=10 skipdeg=0 leaves=10 planar_out=10 nonplanar=0
+glue n=8 k=4 d=0: in=10 skipdeg=0 leaves=10 planar_out=10 nonplanar=0
+glue n=8 k=4 d=1: in=7 skipdeg=0 leaves=166 planar_out=166 nonplanar=0
+glue n=8 k=4 d=1: in=8 skipdeg=0 leaves=119 planar_out=119 nonplanar=0
+glue n=8 k=4 d=1: in=7 skipdeg=0 leaves=115 planar_out=115 nonplanar=0
+glue n=8 k=4 d=2: in=4 skipdeg=2 leaves=34 planar_out=34 nonplanar=0
+glue n=8 k=4 d=2: in=5 skipdeg=1 leaves=112 planar_out=112 nonplanar=0
+glue n=8 k=4 d=2: in=4 skipdeg=1 leaves=41 planar_out=41 nonplanar=0
+glue n=8 k=4 d=3: in=2 skipdeg=2 leaves=0 planar_out=0 nonplanar=0
+glue n=8 k=4 d=3: in=3 skipdeg=3 leaves=0 planar_out=0 nonplanar=0
+glue n=8 k=4 d=3: in=2 skipdeg=2 leaves=0 planar_out=0 nonplanar=0
+glue P(8,4) =      190  nonplanar-rejects(labelled) =        0
+glue n=9 k=4 d=0: in=7 skipdeg=0 leaves=7 planar_out=7 nonplanar=0
+glue n=9 k=4 d=0: in=8 skipdeg=0 leaves=8 planar_out=8 nonplanar=0
+glue n=9 k=4 d=0: in=7 skipdeg=0 leaves=7 planar_out=7 nonplanar=0
+glue n=9 k=4 d=1: in=10 skipdeg=0 leaves=218 planar_out=218 nonplanar=0
+glue n=9 k=4 d=1: in=10 skipdeg=0 leaves=221 planar_out=221 nonplanar=0
+glue n=9 k=4 d=1: in=10 skipdeg=0 leaves=237 planar_out=237 nonplanar=0
+glue n=9 k=4 d=2: in=7 skipdeg=1 leaves=209 planar_out=209 nonplanar=0
+glue n=9 k=4 d=2: in=8 skipdeg=2 leaves=335 planar_out=335 nonplanar=0
+glue n=9 k=4 d=2: in=7 skipdeg=1 leaves=263 planar_out=260 nonplanar=3
+glue n=9 k=4 d=3: in=4 skipdeg=3 leaves=0 planar_out=0 nonplanar=0
+glue n=9 k=4 d=3: in=5 skipdeg=4 leaves=0 planar_out=0 nonplanar=0
+glue n=9 k=4 d=3: in=4 skipdeg=4 leaves=0 planar_out=0 nonplanar=0
+glue P(9,4) =      384  nonplanar-rejects(labelled) =        3
+glue n=10 k=4 d=0: in=2 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=10 k=4 d=0: in=3 skipdeg=0 leaves=3 planar_out=3 nonplanar=0
+glue n=10 k=4 d=0: in=3 skipdeg=0 leaves=3 planar_out=3 nonplanar=0
+glue n=10 k=4 d=1: in=7 skipdeg=0 leaves=195 planar_out=195 nonplanar=0
+glue n=10 k=4 d=1: in=8 skipdeg=0 leaves=203 planar_out=203 nonplanar=0
+glue n=10 k=4 d=1: in=7 skipdeg=0 leaves=219 planar_out=219 nonplanar=0
+glue n=10 k=4 d=2: in=10 skipdeg=0 leaves=814 planar_out=804 nonplanar=10
+glue n=10 k=4 d=2: in=10 skipdeg=0 leaves=932 planar_out=922 nonplanar=10
+glue n=10 k=4 d=2: in=10 skipdeg=2 leaves=828 planar_out=792 nonplanar=36
+glue n=10 k=4 d=3: in=7 skipdeg=6 leaves=8 planar_out=4 nonplanar=4
+glue n=10 k=4 d=3: in=8 skipdeg=6 leaves=12 planar_out=4 nonplanar=8
+glue n=10 k=4 d=3: in=7 skipdeg=6 leaves=9 planar_out=2 nonplanar=7
+glue P(10,4) =      560  nonplanar-rejects(labelled) =       75
+glue n=11 k=4 d=1: in=2 skipdeg=0 leaves=58 planar_out=53 nonplanar=5
+glue n=11 k=4 d=1: in=3 skipdeg=0 leaves=107 planar_out=107 nonplanar=0
+glue n=11 k=4 d=1: in=3 skipdeg=0 leaves=129 planar_out=129 nonplanar=0
+glue n=11 k=4 d=2: in=7 skipdeg=0 leaves=994 planar_out=990 nonplanar=4
+glue n=11 k=4 d=2: in=8 skipdeg=0 leaves=1087 planar_out=1048 nonplanar=39
+glue n=11 k=4 d=2: in=7 skipdeg=0 leaves=1136 planar_out=1074 nonplanar=62
+glue n=11 k=4 d=3: in=10 skipdeg=7 leaves=20 planar_out=2 nonplanar=18
+glue n=11 k=4 d=3: in=10 skipdeg=6 leaves=39 planar_out=1 nonplanar=38
+glue n=11 k=4 d=3: in=10 skipdeg=7 leaves=43 planar_out=2 nonplanar=41
+glue P(11,4) =      403  nonplanar-rejects(labelled) =      207
+glue n=12 k=4 d=2: in=2 skipdeg=0 leaves=227 planar_out=185 nonplanar=42
+glue n=12 k=4 d=2: in=3 skipdeg=0 leaves=397 planar_out=375 nonplanar=22
+glue n=12 k=4 d=2: in=3 skipdeg=0 leaves=414 planar_out=407 nonplanar=7
+glue n=12 k=4 d=3: in=7 skipdeg=3 leaves=54 planar_out=10 nonplanar=44
+glue n=12 k=4 d=3: in=8 skipdeg=3 leaves=130 planar_out=26 nonplanar=104
+glue n=12 k=4 d=3: in=7 skipdeg=2 leaves=93 planar_out=15 nonplanar=78
+glue P(12,4) =       89  nonplanar-rejects(labelled) =      297
+glue n=13 k=4 d=3: in=2 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue n=13 k=4 d=3: in=3 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue n=13 k=4 d=3: in=3 skipdeg=0 leaves=0 planar_out=0 nonplanar=0
+glue P(13,4) =        0  nonplanar-rejects(labelled) =        0
+glue n=5 k=5 d=0: in=2 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=5 d=0: in=3 skipdeg=0 leaves=3 planar_out=3 nonplanar=0
+glue n=5 k=5 d=0: in=3 skipdeg=0 leaves=3 planar_out=3 nonplanar=0
+glue n=5 k=5 d=1: in=1 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=5 k=5 d=1: in=2 skipdeg=0 leaves=5 planar_out=5 nonplanar=0
+glue n=5 k=5 d=1: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=5 k=5 d=2: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=5 k=5 d=2: in=1 skipdeg=0 leaves=2 planar_out=2 nonplanar=0
+glue n=5 k=5 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(5,5) =       18  nonplanar-rejects(labelled) =        0
+glue n=6 k=5 d=0: in=5 skipdeg=0 leaves=5 planar_out=5 nonplanar=0
+glue n=6 k=5 d=0: in=6 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=6 k=5 d=0: in=6 skipdeg=0 leaves=6 planar_out=6 nonplanar=0
+glue n=6 k=5 d=1: in=2 skipdeg=0 leaves=12 planar_out=12 nonplanar=0
+glue n=6 k=5 d=1: in=3 skipdeg=0 leaves=18 planar_out=18 nonplanar=0
+glue n=6 k=5 d=1: in=3 skipdeg=0 leaves=24 planar_out=24 nonplanar=0
+glue n=6 k=5 d=2: in=1 skipdeg=0 leaves=4 planar_out=4 nonplanar=0
+glue n=6 k=5 d=2: in=2 skipdeg=1 leaves=7 planar_out=7 nonplanar=0
+glue n=6 k=5 d=2: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=6 k=5 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=6 k=5 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(6,5) =       43  nonplanar-rejects(labelled) =        0
+glue n=7 k=5 d=0: in=12 skipdeg=0 leaves=12 planar_out=12 nonplanar=0
+glue n=7 k=5 d=0: in=13 skipdeg=0 leaves=13 planar_out=13 nonplanar=0
+glue n=7 k=5 d=0: in=13 skipdeg=0 leaves=13 planar_out=13 nonplanar=0
+glue n=7 k=5 d=1: in=5 skipdeg=0 leaves=41 planar_out=41 nonplanar=0
+glue n=7 k=5 d=1: in=6 skipdeg=0 leaves=69 planar_out=69 nonplanar=0
+glue n=7 k=5 d=1: in=6 skipdeg=0 leaves=64 planar_out=64 nonplanar=0
+glue n=7 k=5 d=2: in=2 skipdeg=1 leaves=9 planar_out=9 nonplanar=0
+glue n=7 k=5 d=2: in=3 skipdeg=1 leaves=11 planar_out=11 nonplanar=0
+glue n=7 k=5 d=2: in=3 skipdeg=2 leaves=9 planar_out=9 nonplanar=0
+glue n=7 k=5 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=7 k=5 d=3: in=2 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue n=7 k=5 d=3: in=1 skipdeg=1 leaves=0 planar_out=0 nonplanar=0
+glue P(7,5) =      110  nonplanar-rejects(labelled) =        0
+glue n=8 k=5 d=0: in=28 skipdeg=0 leaves=28 planar_out=28 nonplanar=0
+glue n=8 k=5 d=0: in=29 skipdeg=0 leaves=29 planar_out=29 nonplanar=0
+glue n=8 k=5 d=0: in=28 skipdeg=0 leaves=28 planar_out=28 nonplanar=0
+glue n=8 k=5 d=1: in=12 skipdeg=0 leaves=211 planar_out=211 nonplanar=0
+glue n=8 k=5 d=1: in=13 skipdeg=0 leaves=243 planar_out=243 nonplanar=0
+glue n=8 k=5 d=1: in=13 skipdeg=0 leaves=191 planar_out=191 nonplanar=0
+glue n=8 k=5 d=2: in=5 skipdeg=2 leaves=41 planar_out=41 nonplanar=0
+glue n=8 k=5 d=2: in=6 skipdeg=3 leaves=34 planar_out=34 nonplanar=0
+glue n=8 k=5 d=2: in=6 skipdeg=2 leaves=112 planar_out=112 nonplanar=0
+glue n=8 k=5 d=3: in=2 skipdeg=2 leaves=0 planar_out=0 nonplanar=0
+glue n=8 k=5 d=3: in=3 skipdeg=3 leaves=0 planar_out=0 nonplanar=0
+glue n=8 k=5 d=3: in=3 skipdeg=3 leaves=0 planar_out=0 nonplanar=0
+glue P(8,5) =      307  nonplanar-rejects(labelled) =        0
+glue n=9 k=5 d=0: in=63 skipdeg=0 leaves=63 planar_out=63 nonplanar=0
+glue n=9 k=5 d=0: in=64 skipdeg=0 leaves=64 planar_out=64 nonplanar=0
+glue n=9 k=5 d=0: in=63 skipdeg=0 leaves=63 planar_out=63 nonplanar=0
+glue n=9 k=5 d=1: in=28 skipdeg=0 leaves=628 planar_out=628 nonplanar=0
+glue n=9 k=5 d=1: in=29 skipdeg=0 leaves=724 planar_out=724 nonplanar=0
+glue n=9 k=5 d=1: in=28 skipdeg=0 leaves=707 planar_out=707 nonplanar=0
+glue n=9 k=5 d=2: in=12 skipdeg=4 leaves=273 planar_out=270 nonplanar=3
+glue n=9 k=5 d=2: in=13 skipdeg=5 leaves=230 planar_out=230 nonplanar=0
+glue n=9 k=5 d=2: in=13 skipdeg=4 leaves=361 planar_out=361 nonplanar=0
+glue n=9 k=5 d=3: in=5 skipdeg=5 leaves=0 planar_out=0 nonplanar=0
+glue n=9 k=5 d=3: in=6 skipdeg=5 leaves=0 planar_out=0 nonplanar=0
+glue n=9 k=5 d=3: in=6 skipdeg=5 leaves=0 planar_out=0 nonplanar=0
+glue P(9,5) =      955  nonplanar-rejects(labelled) =        3
+glue n=10 k=5 d=0: in=128 skipdeg=0 leaves=128 planar_out=128 nonplanar=0
+glue n=10 k=5 d=0: in=128 skipdeg=0 leaves=128 planar_out=128 nonplanar=0
+glue n=10 k=5 d=0: in=128 skipdeg=0 leaves=128 planar_out=128 nonplanar=0
+glue n=10 k=5 d=1: in=63 skipdeg=0 leaves=2105 planar_out=2101 nonplanar=4
+glue n=10 k=5 d=1: in=64 skipdeg=0 leaves=2300 planar_out=2300 nonplanar=0
+glue n=10 k=5 d=1: in=63 skipdeg=0 leaves=2101 planar_out=2101 nonplanar=0
+glue n=10 k=5 d=2: in=28 skipdeg=6 leaves=1659 planar_out=1612 nonplanar=47
+glue n=10 k=5 d=2: in=29 skipdeg=8 leaves=1411 planar_out=1399 nonplanar=12
+glue n=10 k=5 d=2: in=28 skipdeg=8 leaves=1395 planar_out=1371 nonplanar=24
+glue n=10 k=5 d=3: in=12 skipdeg=11 leaves=9 planar_out=2 nonplanar=7
+glue n=10 k=5 d=3: in=13 skipdeg=12 leaves=8 planar_out=4 nonplanar=4
+glue n=10 k=5 d=3: in=13 skipdeg=11 leaves=12 planar_out=4 nonplanar=8
+glue P(10,5) =     3147  nonplanar-rejects(labelled) =      106
+glue n=11 k=5 d=0: in=186 skipdeg=0 leaves=186 planar_out=186 nonplanar=0
+glue n=11 k=5 d=0: in=187 skipdeg=0 leaves=187 planar_out=187 nonplanar=0
+glue n=11 k=5 d=0: in=187 skipdeg=0 leaves=187 planar_out=187 nonplanar=0
+glue n=11 k=5 d=1: in=128 skipdeg=0 leaves=5376 planar_out=5320 nonplanar=56
+glue n=11 k=5 d=1: in=128 skipdeg=0 leaves=5879 planar_out=5842 nonplanar=37
+glue n=11 k=5 d=1: in=128 skipdeg=0 leaves=5126 planar_out=5087 nonplanar=39
+glue n=11 k=5 d=2: in=63 skipdeg=7 leaves=8537 planar_out=7910 nonplanar=627
+glue n=11 k=5 d=2: in=64 skipdeg=13 leaves=8003 planar_out=7639 nonplanar=364
+glue n=11 k=5 d=2: in=63 skipdeg=10 leaves=8280 planar_out=7852 nonplanar=428
+glue n=11 k=5 d=3: in=28 skipdeg=24 leaves=50 planar_out=3 nonplanar=47
+glue n=11 k=5 d=3: in=29 skipdeg=26 leaves=20 planar_out=2 nonplanar=18
+glue n=11 k=5 d=3: in=28 skipdeg=25 leaves=32 planar_out=0 nonplanar=32
+glue P(11,5) =    10137  nonplanar-rejects(labelled) =     1648
+glue n=12 k=5 d=0: in=134 skipdeg=0 leaves=134 planar_out=134 nonplanar=0
+glue n=12 k=5 d=0: in=135 skipdeg=0 leaves=135 planar_out=135 nonplanar=0
+glue n=12 k=5 d=0: in=134 skipdeg=0 leaves=134 planar_out=134 nonplanar=0
+glue n=12 k=5 d=1: in=186 skipdeg=0 leaves=9552 planar_out=9170 nonplanar=382
+glue n=12 k=5 d=1: in=187 skipdeg=0 leaves=9165 planar_out=8818 nonplanar=347
+glue n=12 k=5 d=1: in=187 skipdeg=0 leaves=9258 planar_out=8825 nonplanar=433
+glue n=12 k=5 d=2: in=128 skipdeg=6 leaves=39140 planar_out=33877 nonplanar=5263
+glue n=12 k=5 d=2: in=128 skipdeg=6 leaves=39381 planar_out=34194 nonplanar=5187
+glue n=12 k=5 d=2: in=128 skipdeg=10 leaves=35638 planar_out=30967 nonplanar=4671
+glue n=12 k=5 d=3: in=63 skipdeg=47 leaves=393 planar_out=36 nonplanar=357
+glue n=12 k=5 d=3: in=64 skipdeg=56 leaves=222 planar_out=11 nonplanar=211
+glue n=12 k=5 d=3: in=63 skipdeg=57 leaves=142 planar_out=4 nonplanar=138
+glue P(12,5) =    25843  nonplanar-rejects(labelled) =    16989
+glue n=13 k=5 d=0: in=29 skipdeg=0 leaves=29 planar_out=29 nonplanar=0
+glue n=13 k=5 d=0: in=30 skipdeg=0 leaves=30 planar_out=30 nonplanar=0
+glue n=13 k=5 d=0: in=30 skipdeg=0 leaves=30 planar_out=30 nonplanar=0
+glue n=13 k=5 d=1: in=134 skipdeg=0 leaves=7793 planar_out=7005 nonplanar=788
+glue n=13 k=5 d=1: in=135 skipdeg=0 leaves=7755 planar_out=6951 nonplanar=804
+glue n=13 k=5 d=1: in=134 skipdeg=0 leaves=7952 planar_out=7124 nonplanar=828
+glue n=13 k=5 d=2: in=186 skipdeg=2 leaves=96575 planar_out=74858 nonplanar=21717
+glue n=13 k=5 d=2: in=187 skipdeg=4 leaves=91125 planar_out=68510 nonplanar=22615
+glue n=13 k=5 d=2: in=187 skipdeg=2 leaves=93960 planar_out=70606 nonplanar=23354
+glue n=13 k=5 d=3: in=128 skipdeg=87 leaves=2593 planar_out=75 nonplanar=2518
+glue n=13 k=5 d=3: in=128 skipdeg=95 leaves=2148 planar_out=95 nonplanar=2053
+glue n=13 k=5 d=3: in=128 skipdeg=94 leaves=2175 planar_out=127 nonplanar=2048
+glue P(13,5) =    38319  nonplanar-rejects(labelled) =    76725
+glue n=14 k=5 d=1: in=29 skipdeg=0 leaves=2279 planar_out=1938 nonplanar=341
+glue n=14 k=5 d=1: in=30 skipdeg=0 leaves=2181 planar_out=1829 nonplanar=352
+glue n=14 k=5 d=1: in=30 skipdeg=0 leaves=2321 planar_out=1977 nonplanar=344
+glue n=14 k=5 d=2: in=134 skipdeg=0 leaves=82646 planar_out=55264 nonplanar=27382
+glue n=14 k=5 d=2: in=135 skipdeg=0 leaves=81773 planar_out=53242 nonplanar=28531
+glue n=14 k=5 d=2: in=134 skipdeg=0 leaves=86193 planar_out=57119 nonplanar=29074
+glue n=14 k=5 d=3: in=186 skipdeg=88 leaves=15711 planar_out=315 nonplanar=15396
+glue n=14 k=5 d=3: in=187 skipdeg=89 leaves=15531 planar_out=408 nonplanar=15123
+glue n=14 k=5 d=3: in=187 skipdeg=81 leaves=15955 planar_out=431 nonplanar=15524
+glue P(14,5) =    22858  nonplanar-rejects(labelled) =   132067
+glue n=15 k=5 d=2: in=29 skipdeg=0 leaves=17952 planar_out=11082 nonplanar=6870
+glue n=15 k=5 d=2: in=30 skipdeg=0 leaves=16561 planar_out=9422 nonplanar=7139
+glue n=15 k=5 d=2: in=30 skipdeg=0 leaves=17335 planar_out=10788 nonplanar=6547
+glue n=15 k=5 d=3: in=134 skipdeg=24 leaves=19402 planar_out=543 nonplanar=18859
+glue n=15 k=5 d=3: in=135 skipdeg=22 leaves=19122 planar_out=396 nonplanar=18726
+glue n=15 k=5 d=3: in=134 skipdeg=27 leaves=18799 planar_out=381 nonplanar=18418
+glue P(15,5) =     3266  nonplanar-rejects(labelled) =    76559
+glue n=16 k=5 d=3: in=29 skipdeg=0 leaves=1136 planar_out=23 nonplanar=1113
+glue n=16 k=5 d=3: in=30 skipdeg=0 leaves=713 planar_out=9 nonplanar=704
+glue n=16 k=5 d=3: in=30 skipdeg=0 leaves=765 planar_out=3 nonplanar=762
+glue P(16,5) =        2  nonplanar-rejects(labelled) =     2579
+glue P(17,5) =        0  nonplanar-rejects(labelled) =        0

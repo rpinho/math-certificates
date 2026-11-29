@@ -1,0 +1,9 @@
+glue rerun wall 139
+glue n=26 k=8 d=3: in=5153 skipdeg=0 leaves=5433367 planar_out=0 nonplanar=5433367
+glue n=26 k=8 d=3: in=5153 skipdeg=0 leaves=5459790 planar_out=0 nonplanar=5459790
+glue n=26 k=8 d=3: in=5153 skipdeg=0 leaves=5375233 planar_out=0 nonplanar=5375233
+       0
+{"file": "tmp/np26/np_0", "tested": 5433367, "dmp_planar": 0, "dmp_nonplanar": 5433367}
+{"file": "tmp/np26/np_1", "tested": 5459790, "dmp_planar": 0, "dmp_nonplanar": 5459790}
+{"file": "tmp/np26/np_2", "tested": 5375233, "dmp_planar": 0, "dmp_nonplanar": 5375233}
+np26_all wall 1079

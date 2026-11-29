@@ -1,0 +1,105 @@
+{
+ "model": "Claude Opus 5.5",
+ "author": "separate clean-room cross-family referee session (producer code withheld)",
+ "producer_author": "GPT-6.2 Sol via Codex",
+ "read_producer_code": false,
+ "ran_producer_code": false,
+ "checker": "src/checker.py",
+ "checker_sha256": "2fd17c3a9d717bf844a10c10408adb1328f8cbdf01a445c1f289062327554353",
+ "search_code": {
+  "src/glue.c": "75aa8e5202118e305b874ca00e3acae26ae397c43d2c6d66aae232fbd3faec93",
+  "src/common.h": "f214a1ddca9e08a7e9cd1ec4092b6beea7e6d6b5673d5ac7aaff286643c813ea",
+  "src/prune_geng.c": "91df983ac0d538bdf5ef6158c5a65328768cf045567e63179543ff0a4c369105",
+  "src/pipeline.sh": "ee417be559b8701f3da65d593a46d4e1fa909b887ffc529f0083fa14505ce158",
+  "src/finish.sh": "9dc10c082ff0035306789071353f634215da0f0e76ed83d11be05c55b1bec737",
+  "src/np26_all.sh": "efe1a89ac5cddc10b886de81fb660b34dabaa7f69585984c9a56eea42deaaf98",
+  "src/np_sample.py": "f64b713b1202cc228c06f6e0b04bafb9275ab48db716aedf6a20b4a815cdcb23",
+  "src/controls_after.sh": "996ea4508c4a969262c1c97ba52142b3ebfed7b1ba19b53511023cc98aadee9f",
+  "src/controls_c.sh": "88bb096c975acaf329005fa9f88849ffe0fc5fb897a0961fe4f5bc7f69434a1a"
+ },
+ "vendor_sha256": {
+  "nauty2_9_3.tar.gz": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+  "plantri58.tar.gz": "e78a944116fec9f2c9f5e484206276cc2b0043bae803e9815f4b2683614629b8"
+ },
+ "report": "REPORT.md",
+ "report_sha256": "6cb909a3bc379f7ef3e17b9a105c3e123891af17e5ced34ea8c76a75d90b8ca2",
+ "status": "PASS",
+ "results": {
+  "P_26_8_count": 0,
+  "P_22_7_count": 15459,
+  "P_23_7_count": 0,
+  "order26_nonplanar_rejects": 16268390,
+  "order26_rejects_dmp_nonplanar": 16268390,
+  "lower_witness_25_valid": true,
+  "verdict": "HOLDS"
+ },
+ "catalog_hashes": "CATALOGS.tsv",
+ "catalogs_sha256": "5c073cbd787f602166bf6dc71d48eb2149fe282379d0dc364753c4efbf9213c0",
+ "runs": {
+  "glue_18_6": {
+   "command": "glue 18 6 d=0..3 < P(n-1-d,5)",
+   "exit_code": 0,
+   "wall_seconds": 95
+  },
+  "glue_19_6": {
+   "command": "glue 19 6 d=0..3 < P(n-1-d,5)",
+   "exit_code": 0,
+   "wall_seconds": 3
+  },
+  "glue_20_6": {
+   "command": "glue 20 6 d=0..3 < P(n-1-d,5)",
+   "exit_code": 0,
+   "wall_seconds": 1
+  },
+  "glue_22_7": {
+   "command": "glue 22 7 d=0..3 < P(n-1-d,6)",
+   "exit_code": 0,
+   "wall_seconds": 3046
+  },
+  "glue_23_7": {
+   "command": "glue 23 7 d=0..3 < P(n-1-d,6)",
+   "exit_code": 0,
+   "wall_seconds": 0
+  },
+  "glue_26_8": {
+   "command": "glue 26 8 d=0..3 < P(n-1-d,7)",
+   "exit_code": 0,
+   "wall_seconds": 144
+  },
+  "direct_16_6": {
+   "command": "C4K=6 gengc4 -f -q 16 | labelg -q | sort -u",
+   "exit_code": 0,
+   "wall_seconds": 303
+  },
+  "glue_16_6": {
+   "command": "glue 16 6 d=0..3 < P(n-1-d,5)",
+   "exit_code": 0,
+   "wall_seconds": 296
+  },
+  "np26_all": {
+   "command": "src/np26_all.sh (glue 26 8 3 rerun keeping all rejects; checker.py dmp on all)",
+   "exit_code": 0,
+   "wall_seconds": 1079
+  },
+  "controls_after": {
+   "command": "src/controls_after.sh",
+   "exit_code": 0,
+   "wall_seconds": 46
+  },
+  "controls_c": {
+   "command": "src/controls_c.sh",
+   "exit_code": 0,
+   "wall_seconds": 601
+  },
+  "witness": {
+   "command": "python3 -I src/checker.py witness inputs/witness/*.json",
+   "exit_code": 1,
+   "wall_seconds": 1
+  },
+  "catalogs_alpha_le_5_direct_and_glue": {
+   "command": "src/pipeline.sh direct n k / glue n k for k=1..5, n<=R (see logs/runs.tsv)",
+   "exit_code": 0,
+   "wall_seconds": 10
+  }
+ }
+}

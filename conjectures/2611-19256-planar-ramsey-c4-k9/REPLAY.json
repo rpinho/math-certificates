@@ -1,211 +1,106 @@
 {
+  "model": "Claude Opus 5.5",
+  "author": "separate clean-room cross-family referee session (producer code withheld)",
+  "producer_author": "GPT-6.2 Sol via Codex",
+  "read_producer_code": false,
+  "ran_producer_code": false,
   "status": "PASS",
-  "status_scope": "Historical referee verdict and the recorded certificate replay. Publication lint has separate acceptance criteria.",
   "value": "26",
   "values": [
     "26"
   ],
   "arithmetic": "exact",
-  "model": "Claude Opus 5.5",
-  "author": "Claude Opus 5.5, referee",
-  "producer_author": "GPT-6.2 Sol via Codex",
-  "read_producer_code": true,
-  "ran_producer_code": null,
-  "review_access": "Item 3 explicitly inspects producer source. The referee reports using its own programs for reconstruction. Its report does not attest that no producer code was ever run. The packaging job reran the producer witness checker.",
-  "checker": "referee/src/rglue_a.c",
-  "checker_sha256": "268cfb9c347c8e305e7b17e38716fbfd123f8ac5ca52bb5f80658d0bec36c99b",
-  "report": "referee/REFEREE.md",
-  "report_sha256": "35640828676944fb00e2ff55e00f308e570ff469fb9a5340e220378cafbe0e8a",
   "inputs": {
-    "code/SEARCH.md": "ee8a474f491307595107c9f49d4e6b1301e1ff37593e674109dc84df90cc8ad9",
-    "certificates/cores-22-a7.g6.gz": "b7e57e027a2a348f4ed4922f8dbdc5193aa7eb7f188247bfd8febccb780a5e51",
-    "certificates/ramsey-lower-22.json": "e8a4f97086c1c37a26a44e05fecdc883935d60f39696789ca646df9ec7d01760",
+    "referee-cleanroom/REPORT.md": "6cb909a3bc379f7ef3e17b9a105c3e123891af17e5ced34ea8c76a75d90b8ca2",
+    "certificates/corrupted-figure1.json": "2f59fbdde54b4092d869073238464b2a252cd7df3d8c22cd4d120c40a181cc9c",
+    "certificates/kelly-figure1.json": "218a2c104f8de47123663587dbb45e67da907f067a8eec08868fa6639e28da5f",
     "certificates/ramsey-lower-25.json": "9ec28e6180ef41ab95888918029f8d9d732b99de91e3db00a42f27e0707c48b1",
-    "certificates/ramsey-lower-28.json": "0cc86eab3646ef894a51120d782b79e37d298bee4c526ef268242b375598fe99",
-    "certificates/ramsey-lower-32.json": "5095a32947b1534897dba78982c50dae9374428cdc3f776699e9f397c607a06a",
-    "certificates/ramsey-lower-35.json": "fafe6fca29fb6d188efda945842203503ca436542dcbc48875165314f63c7b50",
-    "certificates/kelly-figure1.json": "218a2c104f8de47123663587dbb45e67da907f067a8eec08868fa6639e28da5f"
+    "certificates/ramsey-lower-28.json": "0cc86eab3646ef894a51120d782b79e37d298bee4c526ef268242b375598fe99"
   },
-  "inputs_hash": "309057fb5fa5be8f8dfac95eb0c6b22a0278824c8a854f47b7b17a0f459f4209",
-  "catalogs": {
-    "certificates/cores-22-a7.g6.gz": {
-      "gzip_sha256": "b7e57e027a2a348f4ed4922f8dbdc5193aa7eb7f188247bfd8febccb780a5e51",
-      "raw_sha256": "2ba35d78d947c551617d913d334e44865a9ce96f463e6161073195c3dd981679",
-      "raw_bytes": 633819,
-      "rows": 15459
+  "inputs_hash": "d5e3d29a3f7de68f783ec43d0ec963f4a5ee64d69d290f89cc2aa7fc26877a75",
+  "checker": "referee-cleanroom/src/checker.py",
+  "checker_sha256": "2fd17c3a9d717bf844a10c10408adb1328f8cbdf01a445c1f289062327554353",
+  "report": "referee-cleanroom/REPORT.md",
+  "report_sha256": "6cb909a3bc379f7ef3e17b9a105c3e123891af17e5ced34ea8c76a75d90b8ca2",
+  "original_attestation": "referee-cleanroom/REPLAY.json",
+  "original_attestation_sha256": "ed1701de2850ae5f63e3aea90ddbda780ffa67ad8d44410e27f271c629dda6f8",
+  "manifest": "referee-cleanroom/SHA256SUMS",
+  "manifest_sha256": "357818163ae6ff03c8a53e6afcf633f561aa86d4ff94c18ffc8b004628e32d1d",
+  "results": {
+    "P_26_8_count": 0,
+    "P_22_7_count": 15459,
+    "P_23_7_count": 0,
+    "order26_nonplanar_rejects": 16268390,
+    "order26_rejects_dmp_nonplanar": 16268390,
+    "lower_witness_25_valid": true,
+    "verdict": "HOLDS"
+  },
+  "runs": {
+    "glue_18_6": {
+      "command": "glue 18 6 d=0..3 < P(n-1-d,5)",
+      "exit_code": 0,
+      "wall_seconds": 95
     },
-    "certificates/cores-25-a8-degree2.g6.gz": {
-      "gzip_sha256": "a48a57c8f94a1f3334baffdc8598a350baf2f5121c29255c2c2c8bebd6dbc0b4",
-      "raw_sha256": "fd371ea826f2cdb3a7e252f89205843abe9881251d650f36b670fd52cbd01c8d",
-      "raw_bytes": 81091192,
-      "rows": 1559446
+    "glue_19_6": {
+      "command": "glue 19 6 d=0..3 < P(n-1-d,5)",
+      "exit_code": 0,
+      "wall_seconds": 3
     },
-    "certificates/order29-degree2-candidates.g6.gz": {
-      "gzip_sha256": "c4e84554189e69a5554fc76025274384e82f8b18b8ed7e1e733ee30871b4f8c5",
-      "raw_sha256": "e67470d6580f323d60a621ad6eb09c4d0f55b2f64b23db56100f563bd3e254cc",
-      "raw_bytes": 1108520,
-      "rows": 15836
+    "glue_20_6": {
+      "command": "glue 20 6 d=0..3 < P(n-1-d,5)",
+      "exit_code": 0,
+      "wall_seconds": 1
     },
-    "certificates/sampled-25-a8-degree3.g6.gz": {
-      "gzip_sha256": "c581c0bba2317c28c68879a5369e5bee831ede71aab1d5665569a387ac883b08",
-      "raw_sha256": "7fd16b637c44863c48e1a261f62a20ecea29c37493df60a5f09f387acf51c694",
-      "raw_bytes": 2624648,
-      "rows": 50474
+    "glue_22_7": {
+      "command": "glue 22 7 d=0..3 < P(n-1-d,6)",
+      "exit_code": 0,
+      "wall_seconds": 3046
+    },
+    "glue_23_7": {
+      "command": "glue 23 7 d=0..3 < P(n-1-d,6)",
+      "exit_code": 0,
+      "wall_seconds": 0
+    },
+    "glue_26_8": {
+      "command": "glue 26 8 d=0..3 < P(n-1-d,7)",
+      "exit_code": 0,
+      "wall_seconds": 144
+    },
+    "direct_16_6": {
+      "command": "C4K=6 gengc4 -f -q 16 | labelg -q | sort -u",
+      "exit_code": 0,
+      "wall_seconds": 303
+    },
+    "glue_16_6": {
+      "command": "glue 16 6 d=0..3 < P(n-1-d,5)",
+      "exit_code": 0,
+      "wall_seconds": 296
+    },
+    "np26_all": {
+      "command": "src/np26_all.sh (glue 26 8 3 rerun keeping all rejects; checker.py dmp on all)",
+      "exit_code": 0,
+      "wall_seconds": 1079
+    },
+    "controls_after": {
+      "command": "src/controls_after.sh",
+      "exit_code": 0,
+      "wall_seconds": 46
+    },
+    "controls_c": {
+      "command": "src/controls_c.sh",
+      "exit_code": 0,
+      "wall_seconds": 601
+    },
+    "witness": {
+      "command": "python3 -I src/checker.py witness inputs/witness/*.json",
+      "exit_code": 1,
+      "wall_seconds": 1
+    },
+    "catalogs_alpha_le_5_direct_and_glue": {
+      "command": "src/pipeline.sh direct n k / glue n k for k=1..5, n<=R (see logs/runs.tsv)",
+      "exit_code": 0,
+      "wall_seconds": 10
     }
   },
-  "historical_replay": {
-    "upper": "referee/logs/S26-8-d3a.log",
-    "layers": "referee/logs/catalog-sha256.log",
-    "lower": "referee/logs/witness-referee.log",
-    "controls": [
-      "referee/logs/planarg-control-referee.log",
-      "referee/logs/plantri-control-referee.log"
-    ],
-    "input_note": "Digests describe packaged copies. The referee compared raw order-22 graph6 before packaging compression and rebuilt its own layer."
-  },
-  "packaging_replay": {
-    "python": "3.12.13",
-    "networkx": "3.7",
-    "runs": [
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "certificates/check.py",
-          "--expect",
-          "equal",
-          "certificates/kelly-figure1.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.023156,
-        "stdout": "ACCEPT certificates/kelly-figure1.json n=16 edges=26 faces=12 alpha=5 gap=0 relation=equal\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "certificates/check.py",
-          "certificates/ramsey-lower-25.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.020687,
-        "stdout": "ACCEPT certificates/ramsey-lower-25.json n=25 edges=35 faces=18 alpha=8 gap=3 relation=above\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "certificates/check.py",
-          "certificates/ramsey-lower-28.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.020221,
-        "stdout": "ACCEPT certificates/ramsey-lower-28.json n=28 edges=38 faces=20 alpha=9 gap=4 relation=above\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "certificates/check.py",
-          "--expect",
-          "equal",
-          "certificates/corrupted-figure1.json"
-        ],
-        "exit_code": 1,
-        "expected_exit": 1,
-        "elapsed_seconds": 0.021109,
-        "stdout": "",
-        "stderr": "REJECT certificates/corrupted-figure1.json: larger independent set exists\n"
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "referee/src/check_witness.py",
-          "referee/witness/kelly-figure1.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.074087,
-        "stdout": "referee/witness/kelly-figure1.json: n=16 m=26 components=1 faces=12 euler_genus0=True LR_planar=True C4_pairs=0 alpha=5 witness_set_size=5 witness_independent=True 16a>=5n:True\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "referee/src/check_witness.py",
-          "referee/witness/ramsey-lower-22.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.073456,
-        "stdout": "referee/witness/ramsey-lower-22.json: n=22 m=32 components=3 faces=16 euler_genus0=True LR_planar=True C4_pairs=0 alpha=7 witness_set_size=7 witness_independent=True 16a>=5n:True\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "referee/src/check_witness.py",
-          "referee/witness/ramsey-lower-25.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.07786,
-        "stdout": "referee/witness/ramsey-lower-25.json: n=25 m=35 components=4 faces=18 euler_genus0=True LR_planar=True C4_pairs=0 alpha=8 witness_set_size=8 witness_independent=True 16a>=5n:True\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "referee/src/check_witness.py",
-          "referee/witness/ramsey-lower-28.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.083931,
-        "stdout": "referee/witness/ramsey-lower-28.json: n=28 m=38 components=5 faces=20 euler_genus0=True LR_planar=True C4_pairs=0 alpha=9 witness_set_size=9 witness_independent=True 16a>=5n:True\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "referee/src/check_witness.py",
-          "referee/witness/ramsey-lower-32.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.08565,
-        "stdout": "referee/witness/ramsey-lower-32.json: n=32 m=52 components=2 faces=24 euler_genus0=True LR_planar=True C4_pairs=0 alpha=10 witness_set_size=10 witness_independent=True 16a>=5n:True\n",
-        "stderr": ""
-      },
-      {
-        "argv": [
-          "python3",
-          "-IB",
-          "referee/src/check_witness.py",
-          "referee/witness/ramsey-lower-35.json"
-        ],
-        "exit_code": 0,
-        "expected_exit": 0,
-        "elapsed_seconds": 0.098362,
-        "stdout": "referee/witness/ramsey-lower-35.json: n=35 m=55 components=3 faces=26 euler_genus0=True LR_planar=True C4_pairs=0 alpha=11 witness_set_size=11 witness_independent=True 16a>=5n:True\n",
-        "stderr": ""
-      }
-    ],
-    "cwd": "packet root",
-    "interpreter": "python3 from the interpreter environment identified by the versions above",
-    "timing": "Wall-clock seconds per foreground process, including interpreter startup.",
-    "validation": "Checked actual output, including order, alpha, witness size, C4_pairs=0, both planarity flags and witness_independent=True for each referee witness. The referee checker prints these fields. Exit zero alone is insufficient.",
-    "enumeration_rerun": false
-  }
+  "note": "The attestations and run records are from the sealed referee session. Commands use its original working directory. The four packaged witnesses match its inputs byte for byte. The proof digest binds the referee’s own report of the upper enumeration. The checker verifies witnesses and implements the independent planarity test. The search sources and their hashes are in the original attestation."
 }
