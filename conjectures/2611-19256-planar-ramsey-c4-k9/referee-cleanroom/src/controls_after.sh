@@ -1,7 +1,7 @@
 #!/bin/bash
 # controls run after the order-26 search (<= 3 concurrent processes, nice 10)
 set -u
-cd /Users/ricardo/dev/open-science/math_wave_1030/c4clean
+cd ${WORK:-.}
 export LC_ALL=C
 NA=build/nauty2_9_3
 t0=$(date +%s)

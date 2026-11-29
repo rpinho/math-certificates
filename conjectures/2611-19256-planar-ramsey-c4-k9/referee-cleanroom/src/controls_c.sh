@@ -2,7 +2,7 @@
 # (c) gluing vs direct at alpha<=6, order 16 (largest direct catalog we can afford);
 # (d) sanity check of Dowden's bound at small orders without using it (plain geng -f + planarg)
 set -u
-cd /Users/ricardo/dev/open-science/math_wave_1030/c4clean
+cd ${WORK:-.}
 export LC_ALL=C
 NA=build/nauty2_9_3; t0=$(date +%s)
 cp cat/P_16_6.g6 tmp/P_16_6.bak 2>/dev/null || true

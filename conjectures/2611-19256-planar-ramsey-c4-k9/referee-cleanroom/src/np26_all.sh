@@ -1,7 +1,7 @@
 #!/bin/bash
 # Exhaustive planarity cross-check at order 26: rerun the order-26 glue keeping every
 # nonplanar reject, then re-test all of them with the independent DMP code (3 workers).
-cd /Users/ricardo/dev/open-science/math_wave_1030/c4clean
+cd ${WORK:-.}
 export LC_ALL=C
 t0=$(date +%s)
 mkdir -p tmp/np26

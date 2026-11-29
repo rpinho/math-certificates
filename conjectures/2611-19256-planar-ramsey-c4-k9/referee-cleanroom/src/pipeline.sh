@@ -5,7 +5,7 @@
 #   glue   n k   : union over d=0..3 of bin/glue n k d < P(n-1-d,k-1)  (src/glue.c)
 set -euo pipefail
 export LC_ALL=C
-ROOT=/Users/ricardo/dev/open-science/math_wave_1030/c4clean
+ROOT=${WORK:-.}
 B=$ROOT/bin; NA=$ROOT/build/nauty2_9_3; CAT=$ROOT/cat; LOG=$ROOT/logs; TMP=$ROOT/tmp
 mkdir -p $CAT $LOG $TMP
 canon() { nice -n 10 $NA/labelg -q | sort -u -S 1G -T $TMP; }
