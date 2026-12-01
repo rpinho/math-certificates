@@ -1,0 +1,4 @@
+{
+  "steps": [],
+  "scope": "All 2,432,400 leaves (4,864,799 nodes, 0 excluded leaves, exact partition sum 1) of the 11-dimensional five-body certificate for C13b > 8367/10000 = 0.83670 are verified with 0 failures and minimum leaf bound 0.8367002002470554 by three outward-rounded interval/ball checkers: the clean-room AI referee's float-free Fraction + 128-bit Arb checker (referee/referee_check.py), Will Kirschenman's unmodified 128-bit Arb verifier (verify_arb.py), and Will Kirschenman's unmodified 160-bit C/MPFR verifier (verify_mpfr) at pinned commit c6c6d4ebd679498c44b696d068f20d947310f642. The underlying analytic reduction is Will Kirschenman's PROOF.md (Lemmas 1.1-4.1), unchanged and unrefereed, with Lemma 2.2 re-derived by the referee for T = 27/128 and B_9 and the rotation domains proved exactly via pi < 22/7. No mechanical formalization or human review is claimed."
+}

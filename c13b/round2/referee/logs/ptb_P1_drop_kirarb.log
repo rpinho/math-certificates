@@ -1,0 +1,10 @@
+verifier A (Arb ball arithmetic, 128-bit): bodies [3, 5, 7, 9], tau = 8367/10000
+  B_3: 93 arc grid points verified inside all unit discs about the vertices
+  B_5: 155 arc grid points verified inside all unit discs about the vertices
+  B_7: 217 arc grid points verified inside all unit discs about the vertices
+  B_9: 279 arc grid points verified inside all unit discs about the vertices
+  exclusion lemma n=3: |t|>=T implies area >= f(d) = [0.838951818719 +/- 4.67e-13] > tau
+  exclusion lemma n=5: |t|>=T implies area >= f(d) = [0.839129119053 +/- 2.86e-13] > tau
+  exclusion lemma n=7: |t|>=T implies area >= f(d) = [0.839662110581 +/- 1.29e-13] > tau
+  exclusion lemma n=9: |t|>=T implies area >= f(d) = [0.839934027671 +/- 1.85e-13] > tau
+REJECT: malformed certificate: truncated tree

@@ -1,0 +1,219 @@
+verifier A (Arb ball arithmetic, 128-bit): bodies [3, 5, 7, 9], tau = 523/625
+  B_3: 93 arc grid points verified inside all unit discs about the vertices
+  B_5: 155 arc grid points verified inside all unit discs about the vertices
+  B_7: 217 arc grid points verified inside all unit discs about the vertices
+  B_9: 279 arc grid points verified inside all unit discs about the vertices
+  exclusion lemma n=3: |t|>=T implies area >= f(d) = [0.838951818719 +/- 4.67e-13] > tau
+  exclusion lemma n=5: |t|>=T implies area >= f(d) = [0.839129119053 +/- 2.86e-13] > tau
+  exclusion lemma n=7: |t|>=T implies area >= f(d) = [0.839662110581 +/- 1.29e-13] > tau
+  exclusion lemma n=9: |t|>=T implies area >= f(d) = [0.839934027671 +/- 1.85e-13] > tau
+  tree: 4864799 nodes, 2432400 leaves (2432400 Taylor, 0 excluded); structure complete
+  ... 200/2432400 leaves checked, failures 3
+  ... 121800/2432400 leaves checked, failures 16678
+  ... 243400/2432400 leaves checked, failures 28646
+Process SpawnPoolWorker-6:
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "<python-stdlib>/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "<python-stdlib>/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-1:
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "<python-stdlib>/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "<python-stdlib>/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-4:
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "<python-stdlib>/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "<python-stdlib>/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-2:
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "<python-stdlib>/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "<python-stdlib>/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-3:
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "<python-stdlib>/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "<python-stdlib>/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-5:
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<python-stdlib>/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "<python-stdlib>/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "<python-stdlib>/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+  File "<python-stdlib>/multiprocessing/queues.py", line 399, in put
+    self._writer.send_bytes(obj)
+  File "<python-stdlib>/multiprocessing/connection.py", line 200, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+  File "<python-stdlib>/multiprocessing/connection.py", line 427, in _send_bytes
+    self._send(header + buf)
+  File "<python-stdlib>/multiprocessing/connection.py", line 384, in _send
+    n = write(self._handle, buf)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+<python-stdlib>/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

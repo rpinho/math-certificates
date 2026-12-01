@@ -1,0 +1,33 @@
+verifier A (Arb ball arithmetic, 128-bit): bodies [3, 5, 7, 9], tau = 8367/10000
+  B_3: 93 arc grid points verified inside all unit discs about the vertices
+  B_5: 155 arc grid points verified inside all unit discs about the vertices
+  B_7: 217 arc grid points verified inside all unit discs about the vertices
+  B_9: 279 arc grid points verified inside all unit discs about the vertices
+  exclusion lemma n=3: |t|>=T implies area >= f(d) = [0.838951818719 +/- 4.67e-13] > tau
+  exclusion lemma n=5: |t|>=T implies area >= f(d) = [0.839129119053 +/- 2.86e-13] > tau
+  exclusion lemma n=7: |t|>=T implies area >= f(d) = [0.839662110581 +/- 1.29e-13] > tau
+  exclusion lemma n=9: |t|>=T implies area >= f(d) = [0.839934027671 +/- 1.85e-13] > tau
+  tree: 4864799 nodes, 2432400 leaves (2432400 Taylor, 0 excluded); structure complete
+  ... 200/2432400 leaves checked, failures 0
+  ... 121800/2432400 leaves checked, failures 0
+  ... 243400/2432400 leaves checked, failures 0
+  ... 365000/2432400 leaves checked, failures 0
+  ... 486600/2432400 leaves checked, failures 0
+  ... 608200/2432400 leaves checked, failures 0
+  ... 729800/2432400 leaves checked, failures 0
+  ... 851400/2432400 leaves checked, failures 0
+  ... 973000/2432400 leaves checked, failures 0
+  ... 1094600/2432400 leaves checked, failures 0
+  ... 1216200/2432400 leaves checked, failures 0
+  ... 1337800/2432400 leaves checked, failures 0
+  ... 1459400/2432400 leaves checked, failures 0
+  ... 1581000/2432400 leaves checked, failures 0
+  ... 1702600/2432400 leaves checked, failures 0
+  ... 1824200/2432400 leaves checked, failures 0
+  ... 1945800/2432400 leaves checked, failures 0
+  ... 2067400/2432400 leaves checked, failures 0
+  ... 2189000/2432400 leaves checked, failures 0
+  ... 2310600/2432400 leaves checked, failures 0
+  ... 2432200/2432400 leaves checked, failures 0
+  leaves checked: 2432400, failures: 0, min certified leaf bound: 0.8367002002470554
+VERIFIER A RESULT: PASS  (tau = 8367/10000, 960.1 s)

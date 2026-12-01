@@ -1,0 +1,38 @@
+[PASS (both rejected)] C01_main_dropped_leaf_truncated: MAIN 5-body cert truncated by 500 bytes (dropped leaf / incomplete 11D cover)
+  Verifier A (rc=1): struct.error: unpack_from requires a buffer of at least 858154398 bytes for unpacking 4 bytes at offset 858154394 (actual buffer size is 858154397)
+  Verifier C (rc=1):   B_9: 279 arc grid points certified inside every unit disc about a vertex
+[PASS (both rejected)] C02_main_trailing_bytes: MAIN 5-body cert with 16 extra trailing bytes after tree EOF
+  Verifier A (rc=1): REJECT: malformed certificate: trailing bytes after tree
+  Verifier C (rc=1):   B_9: 279 arc grid points certified inside every unit disc about a vertex
+[PASS (both rejected)] C03_main_perturb_body_b9_to_b11: Perturb body B_9 -> B_11 in MAIN 5-body header (wrong geometry/witness indices)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8367/10000, 319.0 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+[PASS (both rejected)] C04_main_tau_raised_084: Raise tau on MAIN 5-body cert to 0.84 (above certified bound and exclusion lemma)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 84/100, 671.0 s)
+  Verifier C (rc=1): Independent Verifier C (MPFR 4.2.2, 256-bit endpoint intervals + GMP mpq_t): bodies 3 5 7 9, tau = 21/25
+[PASS (both rejected)] C05_main_b9_rotation_short: Shrink B_9 rotation upper bound on MAIN 5-body cert to 69/100 < 2*pi/9
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8367/10000, 743.8 s)
+  Verifier C (rc=1): Independent Verifier C (MPFR 4.2.2, 256-bit endpoint intervals + GMP mpq_t): bodies 3 5 7 9, tau = 8367/10000
+[PASS (both rejected)] C06_cal_tau_raised_8e-7_above_worst_leaf: Raise tau to 0.834701 (just 8e-7 above worst leaf 0.83470023)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 834701/1000000, 1.6 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+[PASS (both rejected)] C07_dropped_bodies_b7_b9: D+B3+B5 certificate offered for tau = 8367/10000 = 0.83670 (B7, B9 dropped)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8367/10000, 1.8 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+[PASS (both rejected)] C08_translation_cutoff_small: Translation cut-off T shrunk to 1/8 (exclusion lemma f(d_n(T)) > tau fails)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8347/10000, 2.0 s)
+  Verifier C (rc=1): Independent Verifier C (MPFR 4.2.2, 256-bit endpoint intervals + GMP mpq_t): bodies 3 5, tau = 8347/10000
+[PASS (both rejected)] C09_negative_lp_weight: Perturb LP witness weight to -0.5 (negative weight)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8347/10000, 1.6 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+[PASS (both rejected)] C10_non_normalized_lp_weight: Perturb LP witness weight to 1.01 (sum of weights > 1)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8347/10000, 1.9 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+[PASS (both rejected)] C11_merged_sibling_leaf: Merge a tight sibling leaf pair into its coarse parent box (insufficient subdivision)
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8347/10000, 1.7 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+[PASS (both rejected)] C12_reversed_orientation: Reverse cyclic vertex order of one witness polygon
+  Verifier A (rc=1): VERIFIER A RESULT: FAIL  (tau = 8347/10000, 1.7 s)
+  Verifier C (rc=1): INDEPENDENT VERIFIER RESULT: FAIL
+
+NEGATIVE CONTROLS SUMMARY: 12/12 ALL REJECTED BY BOTH CHECKERS

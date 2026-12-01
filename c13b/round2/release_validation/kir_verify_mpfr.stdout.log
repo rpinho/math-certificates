@@ -1,0 +1,12 @@
+verifier B (MPFR 4.2.2, 160-bit endpoint intervals): bodies 3 5 7 9, tau = 8367/10000
+  B_3: 93 arc grid points certified inside every unit disc about a vertex
+  B_5: 155 arc grid points certified inside every unit disc about a vertex
+  B_7: 217 arc grid points certified inside every unit disc about a vertex
+  B_9: 279 arc grid points certified inside every unit disc about a vertex
+  exclusion lemma n=3: f(d_n(T)) >= 0.838951818719 > tau
+  exclusion lemma n=5: f(d_n(T)) >= 0.839129119053 > tau
+  exclusion lemma n=7: f(d_n(T)) >= 0.839662110581 > tau
+  exclusion lemma n=9: f(d_n(T)) >= 0.839934027671 > tau
+  tree complete: 2432400 leaves (2432400 Taylor, 0 excluded)
+  leaves checked: 2432400, failures: 0, min certified leaf bound: 0.836700200247
+VERIFIER B RESULT: PASS  (tau = 8367/10000)

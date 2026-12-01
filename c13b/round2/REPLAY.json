@@ -1,0 +1,21 @@
+{
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "author": "separate clean-room referee session (c13b referee)",
+  "status": "PASS",
+  "verdict": "HOLDS",
+  "value": "0.83670",
+  "arithmetic": "interval",
+  "inputs": {
+    "referee/sources/producer-report.md": "40f4a24d93f2b718e24151850bc71d9e38d727e91f34444150b73d55b3bea48a",
+    "certificates/cert_c3579_083670.bin.gz": "dd89178090acc6d68d1d6ecf4249ae3b8d398507964869f2c70de35e826baf73",
+    "certificates/cert_c3579_083670.hdr.json": "191342fc774288cfd920603f98c6fc1578eeb75abc8ff8657456efd0c4140637"
+  },
+  "inputs_hash": "7569cce4a7401c6b3a691654e6bbe9344b05babb487b53fc9c65437fb0fb2520",
+  "read_producer_code": false,
+  "ran_producer_code": false,
+  "checker": "referee/referee_check.py",
+  "checker_sha256": "af2d16165231c93b148081b289c1ba277b128dd93fd9202a5b9c1cc7bf8c3b44",
+  "report": "referee/REFEREE.md",
+  "report_sha256": "6788076b3ea8ab834814fc746a304a9f1f7f6dadf53862b646508b7faa8237a1",
+  "note": "Clean-room AI referee on a different model family (Claude Opus 5.5 vs producer Gemini 4 Neon). Its own float-free Fraction + 128-bit Arb checker (referee/referee_check.py) verified all 2,432,400 leaves (4,864,799 nodes, 0 excluded, exact partition sum 1) with 0 failures and minimum leaf bound 0.8367002002470554, re-derived Lemma 2.2 for T = 27/128 and B_9, proved the rotation ranges exactly via pi < 22/7, and rejected all four perturbations. Kirschenman's two unmodified verifiers (verify_arb.py and verify_mpfr at c6c6d4ebd679498c44b696d068f20d947310f642) also pass all 2,432,400 leaves with 0 failures. Kirschenman's PROOF.md remains unrefereed. Hashes do not establish historical isolation."
+}

@@ -1,0 +1,28 @@
+referee checker (arb 128 bits + exact rationals): bodies [3, 5, 7, 9], NP 11, tau 523/625, T 27/128
+  arc grid points proved inside B_n: B3:93, B5:155, B7:217, B9:279
+  rotation range body B5: [0, 161/128]; hi - 44/(7n) = 3/4480 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B7: [0, 921/1024]; hi - 44/(7n) = 73/50176 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B9: [0, 179/256]; hi - 44/(7n) = 13/16128 (exact, >=0 needed); arb hi > 2pi/n: True
+  cut-off lemma B3: f(d_n(T)) = [0.838951818719 +/- 4.67e-13]  > tau: True
+  cut-off lemma B5: f(d_n(T)) = [0.839129119053 +/- 2.86e-13]  > tau: True
+  cut-off lemma B7: f(d_n(T)) = [0.839662110581 +/- 1.29e-13]  > tau: True
+  cut-off lemma B9: f(d_n(T)) = [0.839934027671 +/- 1.85e-13]  > tau: True
+  stopping at first failure
+  tree: {}
+  leaves checked 500, failures 15
+  failure: bound [0.836745887493 +/- 1.16e-13] not > tau at payload offset 41743 box (3, 3, 0, 3, 7, 4, 13, 5, 1, 3, 14, 5, 7, 4, 0, 2, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836716789027 +/- 1.81e-13] not > tau at payload offset 49352 box (3, 3, 0, 3, 14, 5, 7, 4, 3, 4, 15, 5, 15, 5, 0, 3, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836708305336 +/- 2.38e-13] not > tau at payload offset 50174 box (7, 4, 0, 3, 15, 5, 7, 4, 3, 4, 15, 5, 15, 5, 0, 3, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836785319782 +/- 3.81e-13] not > tau at payload offset 62669 box (1, 2, 0, 2, 6, 4, 3, 3, 0, 3, 6, 4, 7, 4, 1, 2, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836707529141 +/- 3.35e-13] not > tau at payload offset 73468 box (3, 3, 0, 2, 7, 4, 6, 4, 0, 3, 7, 4, 15, 5, 3, 3, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836764149364 +/- 1.09e-13] not > tau at payload offset 79092 box (3, 3, 0, 2, 13, 5, 7, 4, 1, 3, 7, 4, 7, 4, 1, 2, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836775592947 +/- 2.74e-13] not > tau at payload offset 101532 box (3, 3, 0, 2, 7, 4, 3, 3, 2, 3, 7, 4, 13, 5, 1, 3, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836795058891 +/- 1.20e-13] not > tau at payload offset 110064 box (7, 4, 0, 4, 29, 6, 27, 6, 5, 4, 15, 5, 15, 5, 1, 3, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836707415750 +/- 1.94e-14] not > tau at payload offset 117428 box (7, 4, 0, 2, 7, 4, 7, 4, 2, 3, 15, 5, 28, 6, 0, 3, 0, 0, 0, 0, 0, 0)
+  failure: bound [0.836797775401 +/- 4.10e-14] not > tau at payload offset 119785 box (6, 4, 0, 2, 7, 4, 7, 4, 2, 3, 14, 5, 15, 5, 1, 3, 0, 0, 0, 0, 0, 0)
+  min certified leaf lower bound: [0.8368089617601605 +/- 2.79e-17] (exact dyadic 71187833542100122363436500269205676895/85070591730234615865843651857942052864)  at payload offset 107761
+  margin over tau: [8.96176e-6 +/- 1.62e-13]
+  body sets used per leaf (union over its witnesses): {'3+5+D': 39, '3+7+D': 28, '3+5+7+D': 418}
+  witnesses per leaf: {1: 363, 2: 74, 3: 39, 4: 9}
+elapsed 5 s
+REFEREE CHECK RESULT: FAIL

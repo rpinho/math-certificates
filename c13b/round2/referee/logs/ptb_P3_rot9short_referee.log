@@ -1,0 +1,11 @@
+referee checker (arb 128 bits + exact rationals): bodies [3, 5, 7, 9], NP 11, tau 8367/10000, T 27/128
+  arc grid points proved inside B_n: B3:93, B5:155, B7:217, B9:279
+  rotation range body B5: [0, 161/128]; hi - 44/(7n) = 3/4480 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B7: [0, 921/1024]; hi - 44/(7n) = 73/50176 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B9: [0, 89/128]; hi - 44/(7n) = -25/8064 (exact, >=0 needed); arb hi > 2pi/n: False
+FAIL rotation range body 9
+  cut-off lemma B3: f(d_n(T)) = [0.838951818719 +/- 4.67e-13]  > tau: True
+  cut-off lemma B5: f(d_n(T)) = [0.839129119053 +/- 2.86e-13]  > tau: True
+  cut-off lemma B7: f(d_n(T)) = [0.839662110581 +/- 1.29e-13]  > tau: True
+  cut-off lemma B9: f(d_n(T)) = [0.839934027671 +/- 1.85e-13]  > tau: True
+REFEREE CHECK RESULT: FAIL (global lemma/domain check failed)

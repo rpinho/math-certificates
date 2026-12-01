@@ -1,0 +1,12 @@
+PASS: exact rational parameter, rotation-range, and margin check
+tau = 8367/10000 = 8367/10000
+texcl = 27/128 = 27/128
+bodies = [3, 5, 7, 9], KG = 32, MD = 65536, total_arc_points = 744
+rot_B5: 161/128 - 2*(22/7)/5 = 3/4480 > 0
+rot_B7: 921/1024 - 2*(22/7)/7 = 73/50176 > 0
+rot_B9: 179/256 - 2*(22/7)/9 = 13/16128 > 0
+margin_over_Kir2026 (16729/20000) = 1/4000 = 0.00025
+margin_over_Tomar2026 (8366/10000) = 1/10000 = 0.00010
+margin_over_M2026 (8344/10000) = 23/10000 = 0.0023
+margin_over_BS2005 (832/1000) = 47/10000 = 0.0047
+leaves = 2432400, full_binary_tree_nodes = 4864799

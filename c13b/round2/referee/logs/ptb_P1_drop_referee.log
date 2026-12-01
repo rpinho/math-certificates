@@ -1,0 +1,33 @@
+referee checker (arb 128 bits + exact rationals): bodies [3, 5, 7, 9], NP 11, tau 8367/10000, T 27/128
+  arc grid points proved inside B_n: B3:93, B5:155, B7:217, B9:279
+  rotation range body B5: [0, 161/128]; hi - 44/(7n) = 3/4480 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B7: [0, 921/1024]; hi - 44/(7n) = 73/50176 (exact, >=0 needed); arb hi > 2pi/n: True
+  rotation range body B9: [0, 179/256]; hi - 44/(7n) = 13/16128 (exact, >=0 needed); arb hi > 2pi/n: True
+  cut-off lemma B3: f(d_n(T)) = [0.838951818719 +/- 4.67e-13]  > tau: True
+  cut-off lemma B5: f(d_n(T)) = [0.839129119053 +/- 2.86e-13]  > tau: True
+  cut-off lemma B7: f(d_n(T)) = [0.839662110581 +/- 1.29e-13]  > tau: True
+  cut-off lemma B9: f(d_n(T)) = [0.839934027671 +/- 1.85e-13]  > tau: True
+  ... 200000 leaves checked, failures 0, 67 s
+  ... 400000 leaves checked, failures 0, 137 s
+  ... 600000 leaves checked, failures 0, 203 s
+  ... 800000 leaves checked, failures 0, 274 s
+  ... 1000000 leaves checked, failures 0, 341 s
+  stopping at first failure
+  tree: {}
+  leaves checked 1000500, failures 124
+  failure: cross product not positive on box at payload offset 352105572 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 4, 4, 3, 3, 0, 1)
+  failure: cross product not positive on box at payload offset 352105993 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 5, 4, 6, 4, 0, 1)
+  failure: cross product not positive on box at payload offset 352106487 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 5, 4, 14, 5, 0, 2)
+  failure: cross product not positive on box at payload offset 352107146 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 11, 5, 30, 6, 0, 3)
+  failure: centre cross product not > 0 at payload offset 352107683 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 23, 6, 31, 6, 0, 3)
+  failure: cross product not positive on box at payload offset 352107997 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 11, 5, 15, 5, 1, 3)
+  failure: cross product not positive on box at payload offset 352108234 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 5, 4, 14, 5, 1, 2)
+  failure: cross product not positive on box at payload offset 352108944 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 11, 5, 30, 6, 1, 2)
+  failure: cross product not positive on box at payload offset 352109229 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 11, 5, 31, 6, 2, 3)
+  failure: cross product not positive on box at payload offset 352109457 box (127, 8, 2, 7, 568, 10, 66, 7, 239, 8, 262, 9, 269, 9, 10, 6, 11, 5, 31, 6, 3, 3)
+  min certified leaf lower bound: [0.8367002002470554 +/- 1.10e-17] (exact dyadic 284714324543291189129498703199133932017/340282366920938463463374607431768211456)  at payload offset 119255807
+  margin over tau: [2.00247e-7 +/- 5.54e-14]
+  body sets used per leaf (union over its witnesses): {'3+5+D': 1316, '3+7+D': 819, '3+5+7+D': 271719, '9+D': 70686, '3+5+7+9+D': 653877, '3+5+7+9': 70, '5+7+D': 160, '3+5+7': 1702, '3+5+9+D': 21, '3+7+9+D': 5, '3+D': 1}
+  witnesses per leaf: {1: 765929, 2: 131302, 3: 76881, 4: 22218, 5: 3603, 6: 410, 7: 33}
+elapsed 342 s
+REFEREE CHECK RESULT: FAIL

@@ -1,0 +1,310 @@
+{
+  "claims": [
+    {
+      "value": "0.83670",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": true,
+      "label": "Certified C13b lower bound 8367/10000"
+    },
+    {
+      "value": "8367/10000",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exact rational form of 0.83670"
+    },
+    {
+      "value": "0.8367002002470554",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Minimum certified leaf lower bound (128-bit Arb)"
+    },
+    {
+      "value": "0.836700200247",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Minimum certified leaf lower bound (12-digit prefix / verify_mpfr)"
+    },
+    {
+      "value": "2.0025e-7",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Smallest leaf margin above 8367/10000"
+    },
+    {
+      "value": "0.838951818719",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exclusion cut-off f(d_3(27/128))"
+    },
+    {
+      "value": "0.839129119053",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exclusion cut-off f(d_5(27/128))"
+    },
+    {
+      "value": "0.839662110581",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exclusion cut-off f(d_7(27/128))"
+    },
+    {
+      "value": "0.839934027671",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exclusion cut-off f(d_9(27/128))"
+    },
+    {
+      "value": "0.00225",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Smallest exclusion margin above 8367/10000"
+    },
+    {
+      "value": "1/4000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin above Kirschenman 16729/20000"
+    },
+    {
+      "value": "0.00025",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact decimal margin above Kirschenman 0.83645"
+    },
+    {
+      "value": "1/10000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin above Tomar 8366/10000"
+    },
+    {
+      "value": "0.00010",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact decimal margin above Tomar 0.8366"
+    },
+    {
+      "value": "23/10000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin above Mishra 8344/10000"
+    },
+    {
+      "value": "0.0023",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact decimal margin above Mishra 0.8344"
+    },
+    {
+      "value": "47/10000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin above Brass-Sharifi 832/1000"
+    },
+    {
+      "value": "0.0047",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact decimal margin above Brass-Sharifi 0.832"
+    },
+    {
+      "value": "27/128",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact dyadic translation cut-off T"
+    },
+    {
+      "value": "0.2109375",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact decimal form of T = 27/128"
+    },
+    {
+      "value": "161/128",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rotation upper bound for B_5"
+    },
+    {
+      "value": "921/1024",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rotation upper bound for B_7"
+    },
+    {
+      "value": "179/256",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rotation upper bound for B_9"
+    },
+    {
+      "value": "22/7",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Archimedes upper bound on pi"
+    },
+    {
+      "value": "3/4480",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin 161/128 - 2*(22/7)/5"
+    },
+    {
+      "value": "73/50176",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin 921/1024 - 2*(22/7)/7"
+    },
+    {
+      "value": "13/16128",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin 179/256 - 2*(22/7)/9"
+    },
+    {
+      "value": "32",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Arc grid parameter KG"
+    },
+    {
+      "value": "65536",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Disc grid parameter MD"
+    },
+    {
+      "value": "744",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Total interior arc grid points (93+155+217+279)"
+    },
+    {
+      "value": "2432400",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Total leaves in certificate tree"
+    },
+    {
+      "value": "4864799",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Total nodes in certificate tree (2*2432400 - 1)"
+    },
+    {
+      "value": "87",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Maximum tree depth"
+    },
+    {
+      "value": "16729/20000",
+      "kind": "cited",
+      "source": "sources/pr435.json",
+      "new_bound": false,
+      "label": "Kirschenman [Kir2026] rational bound"
+    },
+    {
+      "value": "0.83645",
+      "kind": "cited",
+      "source": "sources/pr435.json",
+      "new_bound": false,
+      "label": "Kirschenman [Kir2026] decimal bound"
+    },
+    {
+      "value": "0.8366",
+      "kind": "cited",
+      "source": "https://doi.org/10.5281/zenodo.23509970",
+      "new_bound": false,
+      "label": "Tomar unlisted Zenodo v10 claim"
+    },
+    {
+      "value": "0.8344",
+      "kind": "cited",
+      "source": "sources/pr314.json",
+      "new_bound": false,
+      "label": "Mishra [M2026] bound"
+    },
+    {
+      "value": "0.832",
+      "kind": "cited",
+      "source": "https://github.com/teorth/optimizationproblems/blob/8a8e5dcb30960214023bb6597c82504662cbc988/constants/13b.md",
+      "new_bound": false,
+      "label": "Brass-Sharifi [BS2005] bound"
+    },
+    {
+      "value": "4862904",
+      "kind": "cited",
+      "source": "sources/pr435.json",
+      "new_bound": false,
+      "label": "Erroneous unused search_stats.nodes field flagged by referee"
+    }
+  ]
+}

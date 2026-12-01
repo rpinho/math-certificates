@@ -1,0 +1,9 @@
+# Credits (C13b Lower Bound Round 2)
+
+This round builds directly on Will Kirschenman's method and verifiers and Tejasvi Singh Tomar's five-body test family, following the lower-bound history on `constants/13b.md`:
+
+1. **Will Kirschenman (`willk30`, `[Kir2026]`, PR #435):** developed the analytic reduction (`PROOF.md`, Lemmas 1.1–4.1), the `C13BCERT` binary certificate format, and the two unmodified verifiers (`verify_arb.py` in 128-bit `python-flint` Arb and `verify_mpfr.c` in 160-bit C/MPFR) at commit `c6c6d4ebd679498c44b696d068f20d947310f642` of [willk30/optimization-certificates](https://github.com/willk30/optimization-certificates/tree/c6c6d4ebd679498c44b696d068f20d947310f642/c13b-lower), and established the `16729/20000 = 0.83645*` row on `constants/13b.md` using $(D, B_3, B_5, B_7)$. Both of his verifiers natively accept the five-body header and verify this round's certificate unmodified.
+2. **Tejasvi Singh Tomar (Zenodo [doi:10.5281/zenodo.23509970](https://doi.org/10.5281/zenodo.23509970), version 10, record `24644666`, 28 Nov 2026; code [tejasvi/lebesgue-cover-bound](https://github.com/tejasvi/lebesgue-cover-bound/tree/10af98606c98ca9ffd0d9f402cae1e2efe74b792) tag `v9`):** introduced the five-body test set $(D, B_3, B_5, B_7, B_9)$ for Lebesgue's universal covering problem and published the earlier unlisted `0.8366` lower-bound claim and certificate archive.
+3. **Ujjwal Mishra (`[M2026]`, arXiv:2608.30538, added to `constants/13b.md` in PR #314 by `maximusrufus`):** `0.8344*` lower bound using $(D, B_3, B_5)$.
+4. **Peter Brass and Mehrbod Sharifi (`[BS2005]`):** `0.832` unasterisked lower bound using a circle, equilateral triangle, and regular pentagon.
+5. **György Elekes (`[Elek1994]`):** `0.8257` (unit disc and equilateral triangle) and `0.8271` (with regular $3^j$-gons), following the trivial unit-disc lower bound $\pi/4$.
