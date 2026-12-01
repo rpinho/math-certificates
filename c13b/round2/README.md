@@ -7,7 +7,7 @@ The candidate lower bound is **C13b > 8367/10000 = 0.83670** (rigorous 128-bit A
 Exact margins over prior lower bounds (checked in exact rational arithmetic by `comparison.py`):
 
 - **0.00025** (`1/4000`) above Will Kirschenman's `[Kir2026]` table record `16729/20000` (`0.83645*`) on the C13b page.
-- **0.00010** (`1/10000`) above Tejasvi Singh Tomar's five-body bound `0.8366`, public since 21 Oct 2026 (Zenodo [doi:10.5281/zenodo.23509970](https://doi.org/10.5281/zenodo.23509970), version 3 onward; current version 10, record `24644666`), not yet listed on `constants/13b.md`.
+- **0.00010** (`1/10000`) above Tejasvi Singh Tomar's five-body bound `0.8366`, public since 21 Oct 2026 ([Zenodo record](https://doi.org/10.5281/zenodo.23509970), version 3 onward; current version 10), not yet listed on Tao's C13b page.
 - **0.0023** (`23/10000`) above Ujjwal Mishra's `[M2026]` row `0.8344*` on the C13b page.
 - **0.0047** (`47/10000`) above Peter Brass and Mehrbod Sharifi's `[BS2005]` unasterisked row `0.832` on the C13b page.
 
