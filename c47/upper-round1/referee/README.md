@@ -18,7 +18,7 @@ The referee wrote [check_c47u.py](check_c47u.py) from scratch using only `fracti
 ## Caveats recorded in REFEREE.md
 
 1. The referee's own C4 check covered only the seven cells listed above; full-domain C4 rests on Kirschenman's two unmodified verifiers.
-2. The comparison principle is Lin's, proved in Tomar's unrefereed preprint (Theorem 2.1), and this result has had no human review.
+2. The comparison principle is Lin's, proved in Tomar's unrefereed preprint (Theorem 2.2), and this result has had no human review.
 3. The certified slack below `1149/320 = 3.590625` is `8.2e-8` (rigorous, `referee/check_c47u.py`), which is rigorous but small.
 
 ## Files in this folder
@@ -32,3 +32,5 @@ The referee wrote [check_c47u.py](check_c47u.py) from scratch using only `fracti
 - [kir_runs/](kir_runs/) — referee's runs of Kirschenman's unmodified verifiers
 - [logs/](logs/) — referee's main and subset run logs (stdlib warning path relativised)
 - [sources/producer-report.md](sources/producer-report.md) — producer report read by the referee (home path on line 65 relativised)
+
+- **Numbering erratum (added at release, 1 Dec 2026):** [REFEREE.md](REFEREE.md) cites Tomar's comparison principle as "Theorem 2.1" and the closed forms as "Lemmas 3.2-3.5". In `paper/main.tex` at `3af09fc`, theorems share the equation counter, so the principle is Theorem 2.2 and the lemmas are 3.1, 3.2 and 3.4–3.6. The referee's line reference (lines 135-137) and the statement it quotes are correct; only the numbers are off. REFEREE.md is kept byte for byte.

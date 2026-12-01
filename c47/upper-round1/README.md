@@ -12,7 +12,7 @@ Exact margins below prior upper-bound rows on the C47 page (rigorous exact subtr
 
 ## Summary of the certificate
 
-This round adds no new analytic lemma. The theorem is Yongxi Lin's comparison principle as proved in Tejasvi Singh Tomar's preprint (Theorem 2.1, v5, not peer reviewed), paired with Will Kirschenman's `[Kir2026]` verifier framework, unchanged and unrefereed (see [PROOF.md](PROOF.md)).
+This round adds no new analytic lemma. The theorem is Yongxi Lin's comparison principle as proved in Tejasvi Singh Tomar's preprint (Theorem 2.2, v5, not peer reviewed), paired with Will Kirschenman's `[Kir2026]` verifier framework, unchanged and unrefereed (see [PROOF.md](PROOF.md)).
 
 The certificate [certificates/C47-upper-new.json](certificates/C47-upper-new.json) (SHA-256 `a0895078f6a1b3d75b25846d7ec3bf70e453e686b53076b834711a4855d71d5e`) keeps the fractional-Laplacian exponent, cutoff radius, and spline grid spacing unchanged from `[Tom2026]` and `[Kir2026]` and re-optimises only the radial coefficient and spline weights (rigorous exact parameter check, `comparison.py`):
 
@@ -24,7 +24,7 @@ The certificate [certificates/C47-upper-new.json](certificates/C47-upper-new.jso
 
 - **Kirschenman's unmodified Arb and mpmath verifiers:** cloned from commit `c1ead4cfdde623a57d3a60f8b8abe56337095927` of [Kirschenman's repository](https://github.com/willk30/optimization-certificates/tree/c1ead4cfdde623a57d3a60f8b8abe56337095927/c47-upper) ([Arb verifier](https://github.com/willk30/optimization-certificates/blob/c1ead4cfdde623a57d3a60f8b8abe56337095927/c47-upper/verify/verify_arb.py) and [mpmath verifier](https://github.com/willk30/optimization-certificates/blob/c1ead4cfdde623a57d3a60f8b8abe56337095927/c47-upper/verify/verify_mpmath.py), external sources, not shipped in this packet). Both accept [certificates/C47-upper-new.json](certificates/C47-upper-new.json) across the full domain (C1, C2 including the $2^{-28}$-extended obstacle, C3, and C4: `33248` Arb boxes and `41877` `mpmath.iv` boxes).
 - **Clean-room AI referee ([referee/README.md](referee/README.md), [referee/REFEREE.md](referee/REFEREE.md)):** Claude Opus 5.5, cross-family to the Gemini 4 Neon producer, returned `HOLDS WITH CAVEATS`. Its own float-free `Fraction` + 128-bit Arb checker ([referee/check_c47u.py](referee/check_c47u.py)) proved C1, C2, and C3 over the full domain and C4 on seven knot cells near the origin, and rejected all six perturbations. Full-domain C4 rests on Kirschenman's two unmodified verifiers.
-- **Unrefereed theorem and AI review:** Lin's comparison principle as proved in Tomar's preprint (Theorem 2.1) and Kirschenman's verifier framework are unchanged and unrefereed, and this submission has had no human review; the asterisk on the C47 table stays.
+- **Unrefereed theorem and AI review:** Lin's comparison principle as proved in Tomar's preprint (Theorem 2.2) and Kirschenman's verifier framework are unchanged and unrefereed, and this submission has had no human review; the asterisk on the C47 table stays.
 
 ## Contents
 
