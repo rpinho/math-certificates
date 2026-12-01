@@ -1,0 +1,53 @@
+atom 3: F table 4097 pts in 1s; F(pi) <= 267393
+atom 3: tables built in 4s (|Sg|=818977, nmax=386777)
+3 2 {'status': 'certified', 'leaves': 11, 'evals': 51, 'min_log_lb': '-4.64649880478100'}
+  atom 3 m=3: evals=24989 open=1734 leaves=0 worst=-4.7862888 logT=-4.6514288 t=10s
+3 3 {'status': 'certified', 'leaves': 3239, 'evals': 48518, 'min_log_lb': '-4.65139201799093'}
+{
+ "atom": 3,
+ "t": "838539/1000000",
+ "eta": "13637/250000000000",
+ "delta": "4747933903/500000000000",
+ "M_bits": 12,
+ "tt2": "0.994545210449583",
+ "target_C": "0.00954794986314137",
+ "logT_hi": "-4.65142882155187",
+ "R0p": "6.59481269175582",
+ "R_floor": "5.59029865264893",
+ "cap_log_lb": "-4.64984256318084",
+ "m2": {
+  "status": "certified",
+  "leaves": 11,
+  "evals": 51,
+  "min_log_lb": "-4.64649880478100"
+ },
+ "m3": {
+  "status": "certified",
+  "leaves": 3239,
+  "evals": 48518,
+  "min_log_lb": "-4.65139201799093"
+ },
+ "C_MJ_lower": "0.00954830126816249",
+ "delta_max_certified": "0.00949621729418068",
+ "delta_margin_abs": "3.49488e-7",
+ "certified": true,
+ "seconds": 22
+}
+       22.52 real         6.86 user         0.13 sys
+            77365248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                7738  page reclaims
+                  20  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  71  voluntary context switches
+               19370  involuntary context switches
+         68925263297  instructions retired
+         19351004080  cycles elapsed
+            65454704  peak memory footprint

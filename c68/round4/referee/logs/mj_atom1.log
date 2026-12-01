@@ -1,0 +1,37 @@
+atom 1: F table 4097 pts in 0s; F(pi) <= 45277
+atom 1: tables built in 2s (|Sg|=702590, nmax=328584)
+1 2 {'status': 'certified', 'leaves': 11, 'evals': 51, 'min_log_lb': '-3.73333090330016'}
+  atom 1 m=3: evals=12471 open=872 leaves=0 worst=-4.0047938 logT=-3.7445887 t=4s
+  atom 1 m=3: evals=24956 open=1737 leaves=0 worst=-3.8460757 logT=-3.7445887 t=7s
+  atom 1 m=3: evals=37991 open=2552 leaves=0 worst=-3.7536036 logT=-3.7445887 t=12s
+1 3 {'status': 'certified', 'leaves': 2711, 'evals': 40433, 'min_log_lb': '-3.74457777862972'}
+{
+ "atom": 1,
+ "t": "304953/500000",
+ "eta": "26409/200000000000",
+ "delta": "23333130701/1000000000000",
+ "M_bits": 12,
+ "tt2": "0.986795649266873",
+ "target_C": "0.0236453522249870",
+ "logT_hi": "-3.74458870661378",
+ "R0p": "5.70685835234831",
+ "R_floor": "4.69967937469482",
+ "cap_log_lb": "-3.74299349285791",
+ "m2": {
+  "status": "certified",
+  "leaves": 11,
+  "evals": 51,
+  "min_log_lb": "-3.73333090330016"
+ },
+ "m3": {
+  "status": "certified",
+  "leaves": 2711,
+  "evals": 40433,
+  "min_log_lb": "-3.74457777862972"
+ },
+ "C_MJ_lower": "0.0236456106224312",
+ "delta_max_certified": "0.0233333856864737",
+ "delta_margin_abs": "2.54985e-7",
+ "certified": true,
+ "seconds": 15
+}

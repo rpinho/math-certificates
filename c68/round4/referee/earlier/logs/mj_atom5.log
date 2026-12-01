@@ -1,0 +1,25 @@
+PASS c in [1/4,1)
+PASS c^2 < R < R1 < R2 < 1
+PASS t_1 == c^2
+PASS t_m == R
+PASS t strictly increasing
+PASS w_j > 0
+PASS eta,delta >= 0
+PASS eta_1 = delta_1 = 0
+PASS delta_j=0 => eta_j=0
+PASS N_green >= 1, K_tail > 0
+PASS M0a sum w <= R (exact)
+PASS M0b sum w(1+delta) >= R (exact)
+PASS K1 tail w_m (K1+1) >= R (exact)
+PASS u_max < pi/2
+PASS K_tail <= analytic slope bound
+PASS atom 1: 1/tau0c^2 - eta > 1
+PASS atom 2: 1/tau0c^2 - eta > 1
+PASS atom 3: 1/tau0c^2 - eta > 1
+PASS atom 4: 1/tau0c^2 - eta > 1
+PASS atom 5: 1/tau0c^2 - eta > 1
+PASS M1 for 1<=k<17515
+PASS M2 for 1<=k<27333
+PASS K2 tail
+{"mu_total": 0.990661874130766, "case2_mass": 1.0000023090650827, "K1_tail_ratio": 1.0000867333396597, "K_tail_analytic_lb": 0.0316979292234793, "K_tail": 0.03169475943, "M1_min_rel": [1.7601395598224725e-06, 8512], "M2_min_rel": [8.632318178535429e-07, 5027], "K2_tail_ratio": 5.75916400915211e-05}
+part1 0.9s

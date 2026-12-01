@@ -1,0 +1,39 @@
+Generated 12 negative controls in /var/folders/sd/cfrkn77d2vj0rlnzpnqhsf_w0000gn/T/c68_r4_controls_688v_djn
+  [REJECTED] neg01_inflated_c: Inflated c from 4519/10000 to 46/100 (t_0 = c^2) [0.5s]
+     Arb-320:  AssertionError: K_tail FAILED: [0.031694759430000000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 3.96e-98] > analytic bound [0.0281271585760380922259856410527099180188440606101864197518028882366968620327642525011592733516 +/- 7.21e-95]
+     MPFR-320: [MPFR-320 FAIL] K_tail analytic bound failed (margin=-3.568e-03)
+  [REJECTED] neg02_overstated_K_tail: Overstated analytic tail slope K_tail by +1% [0.6s]
+     Arb-320:  AssertionError: K_tail FAILED: [0.032011707024300000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 5.38e-98] > analytic bound [0.0316979292234793040417622828313404719801626208916481153107918826333813638321835317878545768546 +/- 7.50e-95]
+     MPFR-320: [MPFR-320 FAIL] K_tail analytic bound failed (margin=-3.138e-04)
+  [REJECTED] neg03_inflated_mj_delta: Inflated Minkowski-Jensen bonus delta_1 by +5% [1126.3s]
+     Arb-320:  AssertionError: Atom 1 (t=304953/500000): MJ bonus FAILED: tt2*C_lb=[0.023806940880415773778692330051371406301386804139570331689171653240270592246174420657629115872422 +/- 2.23e-97] <= delta=[0.024499787236050000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 2.12e-98]
+     MPFR-320: [MPFR-320 FAIL] Minkowski-Jensen check failed at atom 1 (margin=-4.215e-05)
+  [REJECTED] neg04_m0_deficit: Shrank w_0 by 2e-4 breaking M0 zeroth-moment >= R [0.5s]
+     Arb-320:  AssertionError: M0 bonus deficit: sum(w*(1+delta))=0.998802309065 < R=0.999000000000
+     MPFR-320: [MPFR-320 FAIL] M0 zeroth moment violated: sum w_j(1+delta_j) < R
+  [REJECTED] neg05_m0_mass_exceeded: Inflated w_0 by +0.015 breaking sum(w_j) <= R [0.3s]
+     Arb-320:  AssertionError: M0 mass overflow: sum(w)=1.004661874131 > R=0.999000000000
+     MPFR-320: [MPFR-320 FAIL] M0 mass violated: sum w_j > R
+  [REJECTED] neg06_weight_sum_ne_R: Perturbed w_0 by +1e-5 on 0.446 cert so sum(w_j) != R [0.2s]
+     Arb-320:  AssertionError: M0 mass overflow: sum(w)=0.999010000000 > R=0.999000000000
+     MPFR-320: [MPFR-320 FAIL] M0 mass violated: sum w_j > R
+  [REJECTED] neg07_k1_tail_broken: Reduced K1 cutoff from 17515 to 10000 breaking M1 tail [0.3s]
+     Arb-320:  AssertionError: K1 tail FAILED: w_m*(K1+1)=0.570442198716 < R=0.999000000000
+     MPFR-320: [MPFR-320 FAIL] K1 tail failed: w_m*(K1+1) < R
+  [REJECTED] neg08_k2_tail_broken: Reduced K2 cutoff from 27333 to 5000 breaking M2 tail [769.8s]
+     Arb-320:  AssertionError: K2 tail FAILED: lhs=[3.6533964569612121127636411387759970420490147399199321143466948055321235635242994495838932877e-6 +/- 3.52e-98] >= rhs=[3.1694759430000000000000000000000000000000000000000000000000000000000000000000000000000000000e-10 +/- 5.47e-102]
+     MPFR-320: [MPFR-320 FAIL] K2 tail check failed (ratio=1.153e+04)
+  [REJECTED] neg09_negative_weight: Flipped sign of atom weight w_6 (non-positive measure) [0.3s]
+     Arb-320:  AssertionError: Non-positive weight at atom 6: -2191052729347/1000000000000000
+     MPFR-320: [MPFR-320 FAIL] Non-positive w or negative eta/delta at atom 6
+  [REJECTED] neg10_boundary_bonus: Added invalid nonzero bonus at inner boundary t_0 = c^2 [0.3s]
+     Arb-320:  AssertionError: Bonus not allowed at boundary t=20421361/100000000
+     MPFR-320: [MPFR-320 FAIL] Boundary atom 0 invalid
+  [REJECTED] neg11_wrong_mode_bonus: Declared exact_kirszbraun mode while retaining nonzero MJ deltas [0.3s]
+     Arb-320:  AssertionError: Non-zero eta/delta in mode exact_kirszbraun
+     MPFR-320: [MPFR-320 FAIL] Nonzero eta/delta in non-MJ mode at 1
+  [REJECTED] neg12_m1_violation: Shifted interior atom t_2 downward by 0.01 breaking M1 [768.9s]
+     Arb-320:  AssertionError: M1 FAILED at k=2: lhs=[0.33158505648352554629840202577760000000000000000000000000000000000000000000000000000000000000000 +/- 6.25e-96] < rhs=[0.33233433300000000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.25e-96]
+     MPFR-320: [MPFR-320 FAIL] M1 failed at k=2 (diff_lo=-7.493e-04)
+
+Negative Controls Summary: 12/12 rejected by BOTH Verifier A (Arb-320) and Verifier B (MPFR-320).

@@ -1,0 +1,20 @@
+[MPFR-320 PASS] record_0.4519 (c=0.451900, mode=minkowski_jensen, atoms=16, K1=17515, K2=27333) | M1_min_rel=+1.760e-06 (k=8512), M2_min_rel=+8.632e-07 (k=5027), K2_tail_ratio=5.759e-05, min_delta_margin=+5.516e-06 [639.38s]
+      639.53 real       309.41 user         3.22 sys
+             4456448  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 642  page reclaims
+                  42  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+              727099  involuntary context switches
+       3697005310788  instructions retired
+        852058051226  cycles elapsed
+             3588552  peak memory footprint
+EXIT 0

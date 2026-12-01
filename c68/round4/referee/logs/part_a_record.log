@@ -1,0 +1,26 @@
+[PASS] mode == minkowski_jensen 
+[PASS] c in [1/4,1) c=4519/10000
+[PASS] c^2 < R < R1 < R2 < 1 
+[PASS] t_1 == c^2 t1=20421361/100000000
+[PASS] t strictly increasing 
+[PASS] t_m == R 
+[PASS] w_j > 0 
+[PASS] eta_j, delta_j >= 0 
+[PASS] eta_1 == delta_1 == 0 
+[PASS] delta_j == 0 => eta_j == 0 
+[PASS] delta_j > 0 => eta_j > 0 
+[PASS] N >= 1, K1 >= 1, K2 >= 1, K_tail > 0 
+[PASS] tilde tau_j^2 in (0,1) for j>=2 1:0.986795649 2:0.994336959 3:0.994545210 4:0.997742356 5:0.999015111
+[PASS] atom 1: 1/tau0^2 - eta > 1 
+[PASS] atom 2: 1/tau0^2 - eta > 1 
+[PASS] atom 3: 1/tau0^2 - eta > 1 
+[PASS] atom 4: 1/tau0^2 - eta > 1 
+[PASS] atom 5: 1/tau0^2 - eta > 1 
+[PASS] tail slope: Lemma 6.2(1) bound >= K_tail bound=0.0316979292235 K_tail=0.0316947594300
+[PASS] M0a: sum w <= R sum w=0.989661874131
+[PASS] M0b: sum w(1+delta) >= R excess=2.30906508278e-6
+[PASS] M1 for 1<=k<17515 min rel margin 1.76014e-6 at k=8512
+[PASS] M1 tail (Lemma 6.2(2)): w_m (K1+1) >= R ratio=1.00008673334
+[PASS] M2 for 1<=k<27333 min rel margin 8.62433e-7 at k=5027
+[PASS] M2 tail (Lemma 6.2(3)) ratio=5.75916e-5
+PART_A: PASS
