@@ -1,0 +1,22 @@
+C3 half_mass=[3.590237562659893635915526977 +/- 9.42e-28] bound=1149/320
+C3 seconds=0.048
+C1: boxes=349 depth=17
+REJECT C1 unresolved box (23, 23, Fraction(3082803, 131072), Fraction(770701, 32768), Fraction(6021, 256), Fraction(3082753, 131072))
+        0.41 real         0.12 user         0.02 sys
+            34553856  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                3522  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                 413  involuntary context switches
+          1254479945  instructions retired
+           422097190  cycles elapsed
+            19055144  peak memory footprint

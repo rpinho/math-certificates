@@ -1,0 +1,50 @@
+{
+  "certificate_sha256": "a0895078f6a1b3d75b25846d7ec3bf70e453e686b53076b834711a4855d71d5e",
+  "runs": [
+    {
+      "key": "comparison",
+      "label": "comparison.py (exact parameters and margins)",
+      "wall_seconds": 0.03,
+      "peak_rss_bytes": 20922368,
+      "peak_rss_mib": 19.95,
+      "stdout_log": "release_validation/comparison.stdout.log",
+      "time_log": "release_validation/comparison.time.log"
+    },
+    {
+      "key": "kir_verify_arb",
+      "label": "Kirschenman unmodified verify_arb.py (c1ead4c)",
+      "wall_seconds": 25.92,
+      "peak_rss_bytes": 164216832,
+      "peak_rss_mib": 156.61,
+      "stdout_log": "release_validation/kir_verify_arb.stdout.log",
+      "time_log": "release_validation/kir_verify_arb.time.log"
+    },
+    {
+      "key": "kir_verify_mpmath",
+      "label": "Kirschenman unmodified verify_mpmath.py (c1ead4c)",
+      "wall_seconds": 95.96,
+      "peak_rss_bytes": 253624320,
+      "peak_rss_mib": 241.88,
+      "stdout_log": "release_validation/kir_verify_mpmath.stdout.log",
+      "time_log": "release_validation/kir_verify_mpmath.time.log"
+    },
+    {
+      "key": "referee_c1c2c3",
+      "label": "Referee check_c47u.py --only C1,C2,C3 --workers 4",
+      "wall_seconds": 1.32,
+      "peak_rss_bytes": 36913152,
+      "peak_rss_mib": 35.2,
+      "stdout_log": "release_validation/referee_c1c2c3.stdout.log",
+      "time_log": "release_validation/referee_c1c2c3.time.log"
+    },
+    {
+      "key": "referee_c4_subset",
+      "label": "Referee check_c47u.py C4 7-cell subset (4 workers)",
+      "wall_seconds": 94.52,
+      "peak_rss_bytes": 34930688,
+      "peak_rss_mib": 33.31,
+      "stdout_log": "release_validation/referee_c4_subset.stdout.log",
+      "time_log": "release_validation/referee_c4_subset.time.log"
+    }
+  ]
+}

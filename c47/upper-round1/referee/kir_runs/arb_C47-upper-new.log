@@ -1,0 +1,40 @@
+C3 half_mass=[3.590624918022182182258752852 +/- 7.64e-28] bound=1149/320
+C3 seconds=0.004
+C1 PASS boxes=2275 max_depth=8
+C1 seconds=0.575
+C2 PASS boxes=3322 max_depth=5
+C2 seconds=1.224
+C4 progress i=4 boxes=374 depth=4
+C4 progress i=9 boxes=1509 depth=8
+C4 progress i=14 boxes=6047 depth=8
+C4 progress i=19 boxes=11372 depth=8
+C4 progress i=24 boxes=17318 depth=8
+C4 progress i=29 boxes=22249 depth=8
+C4 progress i=34 boxes=25981 depth=8
+C4 progress i=39 boxes=28680 depth=8
+C4 progress i=44 boxes=31194 depth=8
+C4 progress i=49 boxes=32495 depth=8
+C4 progress i=54 boxes=33159 depth=9
+C4 progress i=59 boxes=33211 depth=9
+C4 progress i=64 boxes=33244 depth=9
+C4 PASS boxes=33248 max_depth=9
+C4 seconds=40.441
+ACCEPT seconds=42.245
+       42.85 real        13.04 user         0.25 sys
+           166576128  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               11399  page reclaims
+                 184  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  59  voluntary context switches
+               40807  involuntary context switches
+        159492349348  instructions retired
+         36980148035  cycles elapsed
+           148439664  peak memory footprint

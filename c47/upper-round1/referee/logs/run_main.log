@@ -1,0 +1,14 @@
+params {'alpha': '47/40', 'R': '33/20', 'h': '1/32', 'c': '179929097/100000000', 'bound': '1149/320'} max index 65
+param_ok True
+C3 {'half_mass': '[3.590624918022182182258752852321472757 +/- 2.54e-37]', 'spline_part': '-14485949689/51200000000', 'radial_part': '[3.873553622885463432258752852321472757 +/- 2.48e-37]', 'bound': '1149/320', 'bound_minus_half_upper': '[8.1977817817741247147678527242724917306e-8 +/- 3.33e-46]', 'ok': True}
+C1 {'cells': 1184, 'bernstein_boxes': 2338, 'max_depth': 10, 'failures': [], 'ok': True}
+C2 {'cells': 272, 'bernstein_boxes': 481, 'max_depth': 2, 'failures': [], 'ok': True}
+C4cell 0 1184 (0, 0, True, 396, 5, '[367.89860200913913060793446715569702104 +/- 1.51e-37]', '')
+C4cell 1 1184 (1, 1, True, 1288, 6, '[0.73034816384603506014157146632637505098 +/- 1.21e-39]', '')
+C4cell 2 1184 (2, 2, True, 2405, 6, '[21.390357002751083589361876162263923351 +/- 3.52e-37]', '')
+C4cell 3 1184 (2, 1, True, 13245, 8, '[0.060900058084177777934821415405644533789 +/- 4.42e-40]', '')
+C4cell 4 1184 (1, 0, True, 18653, 10, '[0.00019961514441050084878839508145665166707 +/- 2.90e-42]', '')
+C4cell 5 1184 (3, 3, True, 2941, 7, '[6.9577830572630897315601531231436894932 +/- 2.59e-38]', '')
+C4cell 6 1184 (3, 2, True, 17325, 8, '[0.012617664509803317519830887658534643818 +/- 4.26e-40]', '')
+<python-stdlib>/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

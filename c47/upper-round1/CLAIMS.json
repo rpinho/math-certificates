@@ -1,0 +1,250 @@
+{
+  "claims": [
+    {
+      "value": "3.590625",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": true,
+      "label": "Certified C47 upper bound 1149/320 (C1-C3 in referee/check_c47u.py; full C1-C4 in Kirschenman unmodified verify_arb.py and verify_mpmath.py)"
+    },
+    {
+      "value": "1149/320",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exact rational form of 3.590625"
+    },
+    {
+      "value": "3.5906249180221821822587528523",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Certified half-mass prefix (29 digits)"
+    },
+    {
+      "value": "3.590624918022182182258752852321472757",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Certified half-mass 128-bit Arb midpoint"
+    },
+    {
+      "value": "2.54e-37",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Half-mass 128-bit Arb ball radius"
+    },
+    {
+      "value": "8.2e-8",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Certified slack below 1149/320"
+    },
+    {
+      "value": "0.000244",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin below Kirschenman 3.590869"
+    },
+    {
+      "value": "61/250000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin below Kirschenman 3590869/1000000"
+    },
+    {
+      "value": "0.000605",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin below Tomar 3.59123"
+    },
+    {
+      "value": "121/200000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin below Tomar 359123/100000"
+    },
+    {
+      "value": "0.288375",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin below Lin 3.879"
+    },
+    {
+      "value": "2307/8000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin below Lin 3879/1000"
+    },
+    {
+      "value": "47/40",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Unchanged generator exponent alpha"
+    },
+    {
+      "value": "33/20",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Unchanged radial cutoff R"
+    },
+    {
+      "value": "1/32",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Unchanged spline spacing h"
+    },
+    {
+      "value": "179929097/100000000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Re-optimised radial coefficient c"
+    },
+    {
+      "value": "1076",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Count of exact rational spline weights"
+    },
+    {
+      "value": "65",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Maximum nonzero knot index"
+    },
+    {
+      "value": "3590869/1000000",
+      "kind": "cited",
+      "source": "sources/pr423.json",
+      "new_bound": false,
+      "label": "Kirschenman [Kir2026] rational bound"
+    },
+    {
+      "value": "3.590869",
+      "kind": "cited",
+      "source": "sources/pr423.json",
+      "new_bound": false,
+      "label": "Kirschenman [Kir2026] decimal bound"
+    },
+    {
+      "value": "3.59123",
+      "kind": "cited",
+      "source": "sources/pr321.json",
+      "new_bound": false,
+      "label": "Tomar [Tom2026] bound"
+    },
+    {
+      "value": "3.879",
+      "kind": "cited",
+      "source": "sources/pr423.json",
+      "new_bound": false,
+      "label": "Lin [Lin2026] unasterisked bound"
+    },
+    {
+      "value": "33248",
+      "kind": "cited",
+      "source": "referee/REFEREE.md",
+      "new_bound": false,
+      "label": "Kirschenman verify_arb.py C4 box count"
+    },
+    {
+      "value": "41877",
+      "kind": "cited",
+      "source": "referee/REFEREE.md",
+      "new_bound": false,
+      "label": "Kirschenman verify_mpmath.py C4 box count"
+    },
+    {
+      "value": "9",
+      "kind": "cited",
+      "source": "referee/REFEREE.md",
+      "new_bound": false,
+      "label": "Kirschenman verify_arb.py max depth"
+    },
+    {
+      "value": "20",
+      "kind": "cited",
+      "source": "referee/REFEREE.md",
+      "new_bound": false,
+      "label": "Kirschenman verify_mpmath.py max depth"
+    },
+    {
+      "value": "1184",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Referee C1 cell count"
+    },
+    {
+      "value": "2338",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Referee C1 Bernstein box count"
+    },
+    {
+      "value": "272",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Referee C2 cell count"
+    },
+    {
+      "value": "481",
+      "kind": "rigorous",
+      "producer": "referee/check_c47u.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Referee C2 Bernstein box count"
+    },
+    {
+      "value": "128",
+      "kind": "cited",
+      "source": "referee/REFEREE.md",
+      "new_bound": false,
+      "label": "Referee Arb precision bits"
+    },
+    {
+      "value": "256",
+      "kind": "cited",
+      "source": "referee/REFEREE.md",
+      "new_bound": false,
+      "label": "SHA-256 hash name"
+    }
+  ]
+}

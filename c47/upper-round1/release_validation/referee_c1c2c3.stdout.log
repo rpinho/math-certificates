@@ -1,0 +1,6 @@
+params {'alpha': '47/40', 'R': '33/20', 'h': '1/32', 'c': '179929097/100000000', 'bound': '1149/320'} max index 65
+param_ok True
+C3 {'half_mass': '[3.590624918022182182258752852321472757 +/- 2.54e-37]', 'spline_part': '-14485949689/51200000000', 'radial_part': '[3.873553622885463432258752852321472757 +/- 2.48e-37]', 'bound': '1149/320', 'bound_minus_half_upper': '[8.1977817817741247147678527242724917306e-8 +/- 3.33e-46]', 'ok': True}
+C1 {'cells': 1184, 'bernstein_boxes': 2338, 'max_depth': 10, 'failures': [], 'ok': True}
+C2 {'cells': 272, 'bernstein_boxes': 481, 'max_depth': 2, 'failures': [], 'ok': True}
+RESULT ACCEPT

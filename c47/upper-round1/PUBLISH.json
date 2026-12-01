@@ -1,0 +1,21 @@
+{
+  "target": "teorth/optimizationproblems",
+  "new_bound": true,
+  "producer_author": "producer search-and-certification session (c47u_r1)",
+  "producer_model": "Gemini 4 Neon (gemini-4-neon-medium via agy)",
+  "replay_inputs": {
+    "referee/sources/producer-report.md": "proof",
+    "certificates/C47-upper-new.json": "certificate"
+  },
+  "publication_commit": "8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_tree": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+  "linked_trees": {
+    "willk30/optimization-certificates@c1ead4cfdde623a57d3a60f8b8abe56337095927": "sources/publish-trees/willk30__optimization-certificates@c1ead4cfdde623a57d3a60f8b8abe56337095927.json",
+    "tejasvi/square-maximal-weak-type@3af09fc359ce262f4a7f63d34b0d97e6d4d95d1a": "sources/publish-trees/tejasvi__square-maximal-weak-type@3af09fc359ce262f4a7f63d34b0d97e6d4d95d1a.json",
+    "teorth/optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json"
+  },
+  "submitter": "rpinho",
+  "destination": "c47/upper-round1",
+  "base": "teorth/optimizationproblems main 8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_links": "COMMIT_SHA denotes the pending certificate commit in rpinho/math-certificates. The publication tree is teorth main at the branch point; the PR adds a row to constants/47a.md and edits README.md there."
+}
