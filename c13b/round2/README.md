@@ -7,13 +7,13 @@ The candidate lower bound is **C13b > 8367/10000 = 0.83670** (rigorous 128-bit A
 Exact margins over prior lower bounds (checked in exact rational arithmetic by `comparison.py`):
 
 - **0.00025** (`1/4000`) above Will Kirschenman's `[Kir2026]` table record `16729/20000` (`0.83645*`) on the C13b page.
-- **0.00010** (`1/10000`) above Tejasvi Singh Tomar's unlisted five-body claim `0.8366` (Zenodo [doi:10.5281/zenodo.23509970](https://doi.org/10.5281/zenodo.23509970), version 10, record `24644666`, 28 Nov 2026).
+- **0.00010** (`1/10000`) above Tejasvi Singh Tomar's five-body bound `0.8366`, public since 21 Oct 2026 (Zenodo [doi:10.5281/zenodo.23509970](https://doi.org/10.5281/zenodo.23509970), version 3 onward; current version 10, record `24644666`), not yet listed on `constants/13b.md`.
 - **0.0023** (`23/10000`) above Ujjwal Mishra's `[M2026]` row `0.8344*` on the C13b page.
 - **0.0047** (`47/10000`) above Peter Brass and Mehrbod Sharifi's `[BS2005]` unasterisked row `0.832` on the C13b page.
 
 ## Summary of the certificate
 
-This round adds no new analytic method. It applies Will Kirschenman's `[Kir2026]` reduction, certificate format, and verifiers (unchanged and unrefereed, [PROOF.md](PROOF.md)) to Tejasvi Singh Tomar's five-body test family $(D, B_3, B_5, B_7, B_9)$ — the unit-diameter disc plus regular Reuleaux $3$-, $5$-, $7$-, and $9$-gons of constant width $1$ — with exact dyadic translation cut-off $T = 27/128$ (`0.2109375`), arc grid $K = 32$ (744 arc points), and disc grid $M = 65536$.
+This certificate adds no new analytic method. The method is Tomar's (his five-body paper) as written up by Will Kirschenman `[Kir2026]` for four bodies; this certificate uses Kirschenman's reduction, certificate format, and verifiers (unrefereed, [PROOF.md](PROOF.md)) with the five bodies Tomar certified (proposed as test sets by Gibbs), with the numerical minimum for these bodies about `0.83730` (Tomar's paper), so this family cannot go much further. The bodies are $(D, B_3, B_5, B_7, B_9)$ — the unit-diameter disc plus regular Reuleaux $3$-, $5$-, $7$-, and $9$-gons of constant width $1$ — with exact dyadic translation cut-off $T = 27/128$ (`0.2109375`), arc grid $K = 32$ (744 arc points), and disc grid $M = 65536$.
 
 The certificate consists of [certificates/cert_c3579_083670.bin.gz](certificates/cert_c3579_083670.bin.gz) (84,394,808 bytes compressed, under GitHub's 100 MB file limit; 858,154,897 bytes uncompressed; SHA-256 `dd89178090acc6d68d1d6ecf4249ae3b8d398507964869f2c70de35e826baf73`) and its exact rational header [certificates/cert_c3579_083670.hdr.json](certificates/cert_c3579_083670.hdr.json) (SHA-256 `191342fc774288cfd920603f98c6fc1578eeb75abc8ff8657456efd0c4140637`):
 

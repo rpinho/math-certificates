@@ -11,7 +11,7 @@ Checked: 2026-12-01.
 
 ## 2. Unlisted Public Preprint: T. S. Tomar (2026)
 
-- **Preprint:** T. S. Tomar, *A lower bound of 0.8366 for Lebesgue's universal covering problem*, Zenodo concept DOI [10.5281/zenodo.23509970](https://doi.org/10.5281/zenodo.23509970), version 10 (record `24644666`, published 28 Nov 2026; not listed on `constants/13b.md`).
+- **Preprint:** T. S. Tomar, *A lower bound of 0.8366 for Lebesgue's universal covering problem*, Zenodo concept DOI [10.5281/zenodo.23509970](https://doi.org/10.5281/zenodo.23509970), version 10 (record `24644666`, published 28 Nov 2026; not listed on `constants/13b.md`). The title and bound `0.8366` first appear in version 3 (record `23533588`, 21 Oct 2026); versions 1-2 (20 Oct 2026) claimed `0.836`. The repository includes Lean 4 proofs of `0.8366` checked in Lean's kernel.
 - **Code repository:** [tejasvi/lebesgue-cover-bound](https://github.com/tejasvi/lebesgue-cover-bound/tree/10af98606c98ca9ffd0d9f402cae1e2efe74b792) (tag `v9`, commit `10af98606c98ca9ffd0d9f402cae1e2efe74b792`).
 - **Claim:** $M(D, B_3, B_5, B_7, B_9) \ge 0.8366$.
 
