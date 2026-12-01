@@ -1,0 +1,274 @@
+{
+  "claims": [
+    {
+      "value": "0.4519",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": true,
+      "label": "Certified C68 lower bound (also Kirschenman unmodified verify_mpfr)"
+    },
+    {
+      "value": "4519/10000",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Exact rational form of 0.4519"
+    },
+    {
+      "value": "0.0014",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin over Kirschenman 0.4505"
+    },
+    {
+      "value": "7/5000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin over Kirschenman 901/2000"
+    },
+    {
+      "value": "0.0049",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin over Pin2026b 0.447"
+    },
+    {
+      "value": "49/10000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin over Pin2026b 447/1000"
+    },
+    {
+      "value": "0.0199",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin over Pin2026 0.432"
+    },
+    {
+      "value": "199/10000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin over Pin2026 54/125"
+    },
+    {
+      "value": "0.0059",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin over Pat2026 0.446"
+    },
+    {
+      "value": "59/10000",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin over Pat2026 223/500"
+    },
+    {
+      "value": "0.0256",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact margin over Wik2026 0.4263"
+    },
+    {
+      "value": "16/625",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact rational margin over Wik2026 4263/10000"
+    },
+    {
+      "value": "901/2000",
+      "kind": "cited",
+      "source": "sources/pr439.json",
+      "new_bound": false,
+      "label": "Kirschenman [Kir2026] bound"
+    },
+    {
+      "value": "0.4505",
+      "kind": "cited",
+      "source": "sources/pr439.json",
+      "new_bound": false,
+      "label": "Kirschenman [Kir2026] decimal bound"
+    },
+    {
+      "value": "0.447",
+      "kind": "cited",
+      "source": "sources/pr299.json",
+      "new_bound": false,
+      "label": "Pinho [Pin2026b] bound"
+    },
+    {
+      "value": "0.446",
+      "kind": "cited",
+      "source": "sources/pr274.json",
+      "new_bound": false,
+      "label": "Patankar [Pat2026] bound"
+    },
+    {
+      "value": "0.432",
+      "kind": "cited",
+      "source": "sources/pr239.json",
+      "new_bound": false,
+      "label": "Pinho [Pin2026] bound"
+    },
+    {
+      "value": "0.4263",
+      "kind": "cited",
+      "source": "https://arxiv.org/abs/2607.17748",
+      "new_bound": false,
+      "label": "Wikstrom [Wik2026] unasterisked bound"
+    },
+    {
+      "value": "16",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Atom count"
+    },
+    {
+      "value": "12",
+      "kind": "cited",
+      "source": "sources/pr439.json",
+      "new_bound": false,
+      "label": "Kirschenman atom count / negative control count"
+    },
+    {
+      "value": "5",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Case-2 Minkowski-Jensen bonus atom count"
+    },
+    {
+      "value": "80",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "MJ grid n_R"
+    },
+    {
+      "value": "500",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "MJ grid n_th"
+    },
+    {
+      "value": "6",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "MJ grid n_sub"
+    },
+    {
+      "value": "7/5",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "MJ grid dR_max"
+    },
+    {
+      "value": "1e-5",
+      "kind": "cited",
+      "source": "referee/sources/producer-report.md",
+      "new_bound": false,
+      "label": "Search eta_mult parameter"
+    },
+    {
+      "value": "999/1000",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Tail cutoff R"
+    },
+    {
+      "value": "4999/5000",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "M2 tail split R1"
+    },
+    {
+      "value": "9999/10000",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "M2 tail split R2"
+    },
+    {
+      "value": "3169475943/100000000000",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Analytic tail slope K_tail"
+    },
+    {
+      "value": "17515",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "M1 finite cutoff K1"
+    },
+    {
+      "value": "27333",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "M2 finite cutoff K2"
+    },
+    {
+      "value": "3",
+      "kind": "rigorous",
+      "producer": "verify_arb320.py",
+      "arithmetic": "interval",
+      "new_bound": false,
+      "label": "Green partial sum N_green"
+    },
+    {
+      "value": "320",
+      "kind": "cited",
+      "source": "referee/sources/producer-report.md",
+      "new_bound": false,
+      "label": "Working precision bits (MPFR-320 / Arb-320)"
+    },
+    {
+      "value": "256",
+      "kind": "cited",
+      "source": "referee/sources/producer-report.md",
+      "new_bound": false,
+      "label": "SHA-256 hash name"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "author": "separate clean-room referee session (referee 6)",
+  "status": "PASS",
+  "verdict": "HOLDS WITH CAVEATS",
+  "value": "0.4519",
+  "arithmetic": "interval",
+  "inputs": {
+    "referee/sources/producer-report.md": "f57798e2cc67aea39ac1978bd8dd342704ea13840dcbfac5077d9dfee920d37a",
+    "certificates/record_0.4519.json": "bfc702aeef02b7481fb712e3e8b529266ca3c868387da89eaf1bd8831d3c6050"
+  },
+  "inputs_hash": "616187f07c9f9599e2b73a7e8bbb0fa2cd801e9f72041d04c6da9c05cc3f881f",
+  "read_producer_code": false,
+  "ran_producer_code": false,
+  "checker": "referee/src/part_a.py",
+  "checker_sha256": "eb305d698462057b2e8303ee57764cda7c16fade6111603f7b3a7fe701e6abef",
+  "additional_checkers": {
+    "referee/src/core.py": "53b3924ce5890f4d80518ed15f98eff3202238b1afa69ff2abcaddebe9af0a0a",
+    "referee/src/mj.py": "e75dc4815daf12f843e3cf3dd43ea7a4c9896df524212a9ea1a29eebe927f989",
+    "referee/src/run_mj.py": "b48c307b9a46b6f69cd281d98468ff4a748a9b99369b332520ffd0ddbc85f844",
+    "referee/src/upper.py": "cf5b372465e855ffb6835608f074c9c50acb796b70b198725fc81004094c97d2",
+    "referee/src/run_upper.py": "d046694862dbf7a208057177ccb2cd176601f0570e516b8d6c8041529eba2352"
+  },
+  "report": "referee/REFEREE.md",
+  "report_sha256": "5f623f9675c95add2925c87ae939111bc22567f8519a5c61e466d7b894f1d097",
+  "note": "Clean-room AI referee 6 on a different model family (Claude vs producer Gemini 4 Neon). Its own interval-only checker (referee/src/part_a.py, referee/src/run_mj.py, referee/src/mj.py, referee/src/core.py; python-flint Arb 256-bit + exact Fraction/fmpq + integer-only int64 arrays) verified structure, M0, M1, M2, both tails, the tail slope, tau_0, and all five Minkowski-Jensen infima, closing earlier referee 5's caveat on the MJ step (referee 5 report and logs preserved in referee/earlier/). Kirschenman's PROOF.md remains unrefereed. Hashes do not establish historical isolation."
+}

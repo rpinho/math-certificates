@@ -1,0 +1,4 @@
+{
+  "steps": [],
+  "scope": "All quantitative certificate checks (structure, M0, M1, M2, both tails, tail slope, tau_0, and all 5 Minkowski-Jensen infima) are checked in 320-bit interval arithmetic by verify_arb320.py and Kirschenman's unmodified verify_mpfr, and in 256-bit interval arithmetic by referee 6's own interval-only checker (referee/src/part_a.py, referee/src/run_mj.py, referee/src/mj.py, referee/src/core.py). The underlying analytic theorem is Kirschenman's [Kir2026] PROOF.md, unchanged and unrefereed; no mechanical formalization or human review is claimed."
+}

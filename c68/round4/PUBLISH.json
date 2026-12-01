@@ -1,0 +1,20 @@
+{
+  "target": "teorth/optimizationproblems",
+  "new_bound": true,
+  "producer_author": "producer search-and-checker session",
+  "producer_model": "Gemini 4 Neon (gemini-4-neon-medium)",
+  "replay_inputs": {
+    "referee/sources/producer-report.md": "proof",
+    "certificates/record_0.4519.json": "certificate"
+  },
+  "publication_commit": "8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_tree": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+  "linked_trees": {
+    "willk30/optimization-certificates@b3346b5b39db17316d0fc4bc799b99a8bc1ef86b": "sources/publish-trees/willk30__optimization-certificates@b3346b5b39db17316d0fc4bc799b99a8bc1ef86b.json",
+    "teorth/optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json"
+  },
+  "submitter": "rpinho",
+  "destination": "c68/round4",
+  "base": "teorth/optimizationproblems main 8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_links": "COMMIT_SHA denotes the pending certificate commit in rpinho/math-certificates. The publication tree is teorth main at the branch point; the PR adds a row to constants/68a.md and edits README.md there."
+}

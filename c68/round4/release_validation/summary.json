@@ -1,0 +1,96 @@
+{
+  "controls_r4": {
+    "real_seconds": 1126.41,
+    "peak_rss_bytes": 37601280,
+    "peak_rss_mb": 35.86,
+    "tail_lines": [
+      "     Arb-320:  AssertionError: M1 FAILED at k=2: lhs=[0.33158505648352554629840202577760000000000000000000000000000000000000000000000000000000000000000 +/- 6.25e-96] < rhs=[0.33233433300000000000000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 1.25e-96]",
+      "     MPFR-320: [MPFR-320 FAIL] M1 failed at k=2 (diff_lo=-7.493e-04)",
+      "Negative Controls Summary: 12/12 rejected by BOTH Verifier A (Arb-320) and Verifier B (MPFR-320)."
+    ]
+  },
+  "verify_mpfr": {
+    "real_seconds": 711.61,
+    "peak_rss_bytes": 4440064,
+    "peak_rss_mb": 4.23,
+    "tail_lines": [
+      "[MPFR-320 PASS] record_0.4519 (c=0.451900, mode=minkowski_jensen, atoms=16, K1=17515, K2=27333) | M1_min_rel=+1.760e-06 (k=8512), M2_min_rel=+8.632e-07 (k=5027), K2_tail_ratio=5.759e-05, min_delta_margin=+5.516e-06 [711.59s]"
+    ]
+  },
+  "verify_arb320": {
+    "real_seconds": 2025.11,
+    "peak_rss_bytes": 38682624,
+    "peak_rss_mb": 36.89,
+    "tail_lines": [
+      "[Arb-320-Indep PASS] record_0.4519 (c=4519/10000=0.451900, mode=minkowski_jensen, atoms=16, bonus=5, K1=17515, K2=27333) | M1_min_rel=+1.760e-06 (k=8512), M2_min_rel=+8.632e-07 (k=5027), K2_tail_ratio=5.759e-05 [2024.86s]"
+    ]
+  },
+  "referee6_part_a": {
+    "real_seconds": 0.85,
+    "peak_rss_bytes": 31195136,
+    "peak_rss_mb": 29.75,
+    "checks_passed": 25,
+    "checks_total": 25,
+    "tail_lines": [
+      "[PASS] M1 tail (Lemma 6.2(2)): w_m (K1+1) >= R ratio=1.00008673334",
+      "[PASS] M2 for 1<=k<27333 min rel margin 8.62433e-7 at k=5027",
+      "[PASS] M2 tail (Lemma 6.2(3)) ratio=5.75916e-5",
+      "PART_A: PASS"
+    ]
+  },
+  "referee6_mj_atom1": {
+    "real_seconds": 12.56,
+    "peak_rss_bytes": 80396288,
+    "peak_rss_mb": 76.67,
+    "certified": true,
+    "C_MJ_lower": "0.0236456106224312",
+    "delta_max_certified": "0.0233333856864737",
+    "delta_margin_abs": "2.54985e-7",
+    "m2_evals": 51,
+    "m3_evals": 40433
+  },
+  "referee6_mj_atom2": {
+    "real_seconds": 9.8,
+    "peak_rss_bytes": 84934656,
+    "peak_rss_mb": 81.0,
+    "certified": true,
+    "C_MJ_lower": "0.00991911651356408",
+    "delta_max_certified": "0.00986294414534943",
+    "delta_margin_abs": "6.16750e-7",
+    "m2_evals": 51,
+    "m3_evals": 48331
+  },
+  "referee6_mj_atom3": {
+    "real_seconds": 8.03,
+    "peak_rss_bytes": 85491712,
+    "peak_rss_mb": 81.53,
+    "certified": true,
+    "C_MJ_lower": "0.00954830126816249",
+    "delta_max_certified": "0.00949621729418068",
+    "delta_margin_abs": "3.49488e-7",
+    "m2_evals": 51,
+    "m3_evals": 48518
+  },
+  "referee6_mj_atom4": {
+    "real_seconds": 11.63,
+    "peak_rss_bytes": 88571904,
+    "peak_rss_mb": 84.47,
+    "certified": true,
+    "C_MJ_lower": "0.00391515643074250",
+    "delta_max_certified": "0.00390631740159602",
+    "delta_margin_abs": "4.26160e-9",
+    "m2_evals": 51,
+    "m3_evals": 52995
+  },
+  "referee6_mj_atom5": {
+    "real_seconds": 11.67,
+    "peak_rss_bytes": 96698368,
+    "peak_rss_mb": 92.22,
+    "certified": true,
+    "C_MJ_lower": "0.00170174480683494",
+    "delta_max_certified": "0.00170006877692122",
+    "delta_margin_abs": "5.78919e-8",
+    "m2_evals": 51,
+    "m3_evals": 54612
+  }
+}
