@@ -1,0 +1,58 @@
+{
+  "measure": "BSD /usr/bin/time -l, maximum resident set size in bytes; one traversal at a time",
+  "nice": 10,
+  "threads": {
+    "referee": 7,
+    "counter_B": 7,
+    "Walsh": 1
+  },
+  "counter_B_scope": "unmodified and unpartitioned, full red and blue traversals",
+  "traversals": [
+    {
+      "traversal": "r1_blue",
+      "wall_seconds": "22.78",
+      "peak_rss_bytes": 3096576
+    },
+    {
+      "traversal": "r1_red",
+      "wall_seconds": "28.69",
+      "peak_rss_bytes": 3178496
+    },
+    {
+      "traversal": "dem_blue",
+      "wall_seconds": "23.69",
+      "peak_rss_bytes": 3129344
+    },
+    {
+      "traversal": "dem_red",
+      "wall_seconds": "25.84",
+      "peak_rss_bytes": 3145728
+    },
+    {
+      "traversal": "cand_blue",
+      "wall_seconds": "11.60",
+      "peak_rss_bytes": 3031040
+    },
+    {
+      "traversal": "cand_red",
+      "wall_seconds": "3393.41",
+      "peak_rss_bytes": 2998272
+    },
+    {
+      "traversal": "walsh",
+      "wall_seconds": "3.60",
+      "peak_rss_bytes": 1966080
+    },
+    {
+      "traversal": "B_blue",
+      "wall_seconds": "3.36",
+      "peak_rss_bytes": 17088512
+    },
+    {
+      "traversal": "B_red",
+      "wall_seconds": "3296.71",
+      "peak_rss_bytes": 14696448
+    }
+  ],
+  "comparison": "comparison.json"
+}

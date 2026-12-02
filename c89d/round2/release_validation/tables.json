@@ -1,0 +1,31 @@
+{
+ "candidate_sha256": "17d22c005f65ff21cc906dbc4f6e240c9c61e73d0e7beb67975e4e98d9b2dd6d",
+ "candidate": {
+  "p_in_file": "17163/957296",
+  "entries_compared": 1024,
+  "mismatches_rule_vs_red_density": 0,
+  "mismatches_rule_vs_integer_labels": 0,
+  "class_sizes_rule": {
+   "hard_red": 496,
+   "hard_blue": 272,
+   "fractional": 256
+  },
+  "class_sizes_file_claimed": {
+   "-2": 496,
+   "-1": 272,
+   "0": 256
+  },
+  "q0": "1"
+ },
+ "dem2026_vars": [
+  "93877/500000",
+  "467743/500000"
+ ],
+ "r1_vars": [
+  "18003/125000",
+  "496309/500000"
+ ],
+ "perturbation": {
+  "difference_flipped_blue_to_red": 3
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "target": "teorth/optimizationproblems",
+  "new_bound": true,
+  "submitter": "rpinho",
+  "producer_author": "C89d round-two producer",
+  "producer_model": "gpt-6.2-astra",
+  "replay_inputs": {
+    "referee/sources/producer-excerpt.md": "proof",
+    "cert/construction_c89d_r2.json": "certificate"
+  },
+  "publication_commit": "8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_tree": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+  "linked_trees": {
+    "teorth/optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+    "mvanhorn/beat-alphaevolve@e7052491aefa78e4b4e4b5eeb1c416159ef4466a": "sources/publish-trees/mvanhorn__beat-alphaevolve@e7052491aefa78e4b4e4b5eeb1c416159ef4466a.json",
+    "JeetuSK0808/tao-constants-certificates@41ee6fa500495a7712495085fdfe295788110599": "sources/publish-trees/JeetuSK0808__tao-constants-certificates@41ee6fa500495a7712495085fdfe295788110599.json",
+    "factory-ahmet-demirbas/ramsey-multiplicity-k7-certificate@96c3554b6814bbf17e08622dfa592dd310fefcc8": "sources/publish-trees/factory-ahmet-demirbas__ramsey-multiplicity-k7-certificate@96c3554b6814bbf17e08622dfa592dd310fefcc8.json"
+  },
+  "publication_tree_scope": "Target main at preparation. The proposed patch edits two existing Markdown files."
+}

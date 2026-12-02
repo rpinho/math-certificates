@@ -1,0 +1,36 @@
+{
+  "author": "C89d clean-room referee session",
+  "model": "claude-opus-5-5",
+  "status": "PASS",
+  "verdict": "HOLDS",
+  "arithmetic": "exact",
+  "values": [
+    "410772098688477720185298624471708176278037964674947754939602037671447954915921/651260528778402413872494412259190680594242433907567184349108634448523080104952201216",
+    "0.661372438711"
+  ],
+  "inputs": {
+    "cert/construction_c89d_r2.json": "17d22c005f65ff21cc906dbc4f6e240c9c61e73d0e7beb67975e4e98d9b2dd6d",
+    "referee/sources/producer-excerpt.md": "feae02b9272266134f4e07f5baeada7bbc0b4e854646f0350934225b5d6f8e91"
+  },
+  "inputs_hash": "9afb7555533d89a4a399fe19ef5fd5bdfa5755dc00c10144dddf38d132f5c37b",
+  "read_producer_code": false,
+  "ran_producer_code": false,
+  "checker": "referee/src/evaluate.py",
+  "checker_sha256": "fc91e291eca30820d3d713c2126273ed458669b5ebc58eb6b4166b22e44a1937",
+  "checker_sources": {
+    "brute.py": "5eda291c1704e685af86a6dc59757411c47def81e2f7ced0be6cb8fa334f1853",
+    "test_small.py": "a89342274c24b742dafde7a5960f6e725a354f035569f6b0c46cba88747c2764",
+    "build_tables.py": "e751e43af69238a9c1a151180a49bc54264c6e16725e12ea97ebeb752c7902c2",
+    "k7count.c": "4df0c66881396c13ceaa25edbb33eb0730da6d481806c7a22bce41a51940ef94",
+    "evaluate.py": "fc91e291eca30820d3d713c2126273ed458669b5ebc58eb6b4166b22e44a1937"
+  },
+  "report": "referee/REFEREE.md",
+  "report_sha256": "4a6375f1443b10e51fad94f5a0f3874b95c1b299c3fe38f28ce2ece323500cf9",
+  "original_report_sha256": "ddc393b76565c72192bc3ae837eefdf38cbb6c44b3ba3e00d6e40778dc66c5e8",
+  "original_full_producer_report_sha256": "eef567215e125af77e559fec0897534213c82c59f79edeff3b9fb8878e2b6ca1",
+  "proof_excerpt_byte_range": [
+    156,
+    1950
+  ],
+  "provenance": "Packager transcribed the prior referee’s recorded verdict, code-access account and values. The referee read the full producer report and certificate. The proof input here is a byte-exact excerpt of that report, from Exact bound through Construction. Only the Python interpreter path in the archived referee report was relativised. The exact evaluator consumes both outputs of k7count.c."
+}

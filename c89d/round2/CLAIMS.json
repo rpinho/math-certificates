@@ -1,0 +1,262 @@
+{
+  "claims": [
+    {
+      "value": "410772098688477720185298624471708176278037964674947754939602037671447954915921/651260528778402413872494412259190680594242433907567184349108634448523080104952201216",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": true,
+      "label": "Exact ordinary density"
+    },
+    {
+      "value": "0.661372438711",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": true,
+      "label": "Upward-rounded scaled endpoint"
+    },
+    {
+      "value": "0.661372438710972072",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": false,
+      "label": "Lower decimal prefix of exact scaled density"
+    },
+    {
+      "value": "0.000126175118990687",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": false,
+      "label": "Lower decimal prefix of the scaled gap to VH2026b"
+    },
+    {
+      "value": "0.021172214128547488",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": false,
+      "label": "Lower decimal prefix of the scaled gap to Dem2026"
+    },
+    {
+      "value": "2⁻²⁰",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": false,
+      "label": "Exact normalization used by the density conversion"
+    },
+    {
+      "value": "17163/957296",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Common fractional red probability"
+    },
+    {
+      "value": "256",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Number of fractional differences"
+    },
+    {
+      "value": "13",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Nonzero red coefficients"
+    },
+    {
+      "value": "4",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Nonzero blue coefficients"
+    },
+    {
+      "value": "54",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Number of small-table comparisons"
+    },
+    {
+      "value": "5.5",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Claude Opus model version"
+    },
+    {
+      "value": "4.5",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Original referee oversubscription time, approximately, in minutes"
+    },
+    {
+      "value": "6.2",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Producer model series"
+    },
+    {
+      "value": "6",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Referee core cap and packaging model series"
+    },
+    {
+      "value": "7",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Order of the clique"
+    },
+    {
+      "value": "1024",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Number of equal blocks"
+    },
+    {
+      "value": "496",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Number of hard red differences"
+    },
+    {
+      "value": "272",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Number of hard blue differences"
+    },
+    {
+      "value": "2",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Two edge colours and base of the scaling factor"
+    },
+    {
+      "value": "-20",
+      "kind": "cited",
+      "source": "sources/referee-record.json",
+      "new_bound": false,
+      "label": "Exponent of the conventional normalization"
+    },
+    {
+      "value": "32",
+      "kind": "cited",
+      "source": "sources/pr412.json",
+      "new_bound": false,
+      "label": "Jacob cut size"
+    },
+    {
+      "value": "0.661498613829962759636",
+      "kind": "cited",
+      "source": "sources/pr495.json",
+      "new_bound": false,
+      "label": "Prefix of Van Horn exact scaled value"
+    },
+    {
+      "value": "0.682544652839519560677",
+      "kind": "cited",
+      "source": "sources/pr462.json",
+      "new_bound": false,
+      "label": "Prefix of Demirbas exact scaled value"
+    },
+    {
+      "value": "0.6614986139",
+      "kind": "cited",
+      "source": "sources/pr495.json",
+      "new_bound": false,
+      "label": "Van Horn’s upward-rounded table proposal"
+    },
+    {
+      "value": "0.6825446529",
+      "kind": "cited",
+      "source": "sources/pr462.json",
+      "new_bound": false,
+      "label": "Merged table value"
+    },
+    {
+      "value": "412",
+      "kind": "cited",
+      "source": "sources/pr412.json",
+      "new_bound": false,
+      "label": "Public pull request identifier"
+    },
+    {
+      "value": "462",
+      "kind": "cited",
+      "source": "sources/pr462.json",
+      "new_bound": false,
+      "label": "Public pull request identifier"
+    },
+    {
+      "value": "495",
+      "kind": "cited",
+      "source": "sources/pr495.json",
+      "new_bound": false,
+      "label": "Public pull request identifier"
+    },
+    {
+      "value": "410772098688477720185298624471708176278037964674947754939602037671447954915921/621090439585115827438826000460806542009584840686385330533131250809214668374016",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": false,
+      "label": "Exact coefficient of 2^-20"
+    },
+    {
+      "value": "6960313225213206628019460907029448364616989382418455148615745749106396989220876666584088109980191742529950400122507380289453921773380605940410969659799769008606166618418547155953/55163912512156427986449536190321522433917852684571532731639398400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "kind": "rigorous",
+      "arithmetic": "exact",
+      "producer": "compare.py",
+      "new_bound": false,
+      "label": "Exact scaled margin to Van Horn"
+    }
+  ],
+  "raw_coefficients": {
+    "anchored_red": {
+      "0": 339896958976,
+      "1": 2816810680320,
+      "2": 15138375598080,
+      "3": 48136370257920,
+      "4": 101850430832640,
+      "5": 153203606814720,
+      "6": 169464621957120,
+      "7": 140863434915840,
+      "8": 87099719024640,
+      "9": 38018686648320,
+      "10": 10719657984000,
+      "11": 1740248186880,
+      "12": 178197626880
+    },
+    "anchored_blue": {
+      "0": 4211343360,
+      "6": 58958807040,
+      "10": 158379540480,
+      "12": 176876421120
+    }
+  },
+  "identifiers": {
+    "constant": "89d",
+    "claim_key": "Pinho2026",
+    "prior_key": "VH2026b",
+    "producer_model": "gpt-6.2-astra",
+    "referee_model": "claude-opus-5-5",
+    "packaging_model": "Codex (GPT-6)",
+    "Jeetu_comment": "7335071244",
+    "construction_sha256": "17d22c005f65ff21cc906dbc4f6e240c9c61e73d0e7beb67975e4e98d9b2dd6d"
+  }
+}
