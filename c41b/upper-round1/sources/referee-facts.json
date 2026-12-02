@@ -1,0 +1,20 @@
+{
+  "source": "referee/REFEREE.md",
+  "source_sha256": "1d09e02f88dcd329e566a52b96b9cb30dc957491b52f48bae955114a18f7b37b",
+  "table_bound": "433/250",
+  "certificate_target": "1727/1000",
+  "difference": "1/200",
+  "tight_strip_margin": "107/141000",
+  "rejected_target": "8633/5000",
+  "rejected_sine": "704/1217",
+  "controls": 3,
+  "checkers": 3,
+  "rejections": 9,
+  "reduced_target_first_failure_one_based": 40,
+  "control_log": "referee/logs/controls.log",
+  "referee_python": {
+    "worker_zero": 850000,
+    "range": 475000,
+    "distinct": 1325000
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "applicable": false,
+  "reason": "Exhaustive rational certificate, with no fitted predictor, score or statistical holdout.",
+  "comparison": {
+    "prior": "433/250",
+    "candidate": "1727/1000",
+    "difference": "1/200",
+    "prior_replay": "release_validation/baseline.log",
+    "original_referee_replay": "referee/logs/baseline.log"
+  }
+}

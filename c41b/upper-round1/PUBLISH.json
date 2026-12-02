@@ -1,0 +1,26 @@
+{
+  "target": "teorth/optimizationproblems",
+  "new_bound": true,
+  "submitter": "rpinho",
+  "destination": "c41b/upper-round1",
+  "producer_author": "C41b first-round producer under Ricardo Pinho",
+  "producer_model": "claude-sonnet-5-5",
+  "replay_inputs": {
+    "certificates/cert.json": "certificate",
+    "certificates/tree.bin.gz": "certificate",
+    "sources/producer-argument.md": "proof"
+  },
+  "publication_commit": "8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_tree": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+  "linked_trees": {
+    "ElVec1o/moving-sofa-local-max@43286b37c06438130b0f8a308addfe62d1b5a7c6": "sources/publish-trees/ElVec1o__moving-sofa-local-max@43286b37c06438130b0f8a308addfe62d1b5a7c6.json",
+    "OmarMohammedSTEM/Ambidextrous-Sofa-Problem@58ab52a9401180b587934fc1bba8445ba5e343ae": "sources/publish-trees/OmarMohammedSTEM__Ambidextrous-Sofa-Problem@58ab52a9401180b587934fc1bba8445ba5e343ae.json",
+    "google-deepmind/alphaevolve_repository_of_problems@8f447457957deac61e28bf1676746f0753b3b2f8": "sources/publish-trees/google-deepmind__alphaevolve_repository_of_problems@8f447457957deac61e28bf1676746f0753b3b2f8.json",
+    "teorth/optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+    "teorth/optimizationproblems@e73baa5b7d11d1f432d6d2ec8dd2d40d2c74af8c": "sources/publish-trees/teorth__optimizationproblems@e73baa5b7d11d1f432d6d2ec8dd2d40d2c74af8c.json",
+    "vidigoat/optimization-records@cf620ea3fe673782b4e8b6d414012437d6165590": "sources/publish-trees/vidigoat__optimization-records@cf620ea3fe673782b4e8b6d414012437d6165590.json",
+    "vltanh/lean4-ambidextrous-sofa@5e90d029cab30151441a5794db31423bc277aad8": "sources/publish-trees/vltanh__lean4-ambidextrous-sofa@5e90d029cab30151441a5794db31423bc277aad8.json",
+    "willk30/optimization-certificates@621a2b015a687491d4b30f5d428d61a380baf2cf": "sources/publish-trees/willk30__optimization-certificates@621a2b015a687491d4b30f5d428d61a380baf2cf.json"
+  },
+  "publication_scope": "The tree above describes the target main used for this draft. Pin the actual packet and PR head after they exist."
+}

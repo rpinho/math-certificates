@@ -1,0 +1,27 @@
+[v1] side conditions OK (T = 1727/1000 = 1.7270000000, K = 4, D = 7)
+[v1] tree parsed: 2633672 leaf boxes; they tile the root box
+[v1] worker 0: 50000 leaves checked
+[v1] worker 0: 100000 leaves checked
+[v1] worker 0: 150000 leaves checked
+[v1] worker 0: 200000 leaves checked
+[v1] worker 0: 250000 leaves checked
+[v1] worker 0: 300000 leaves checked
+[v1] ACCEPT: all 2633672 leaves have exact area bound < T = 1727/1000
+     4949.63 real      7274.17 user       115.77 sys
+            52330496  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1267185  page reclaims
+                2257  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                2721  messages sent
+                5440  messages received
+                   0  signals received
+               11623  voluntary context switches
+            21988196  involuntary context switches
+         25665091550  instructions retired
+          6252759691  cycles elapsed
+            39666288  peak memory footprint

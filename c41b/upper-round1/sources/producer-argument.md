@@ -1,0 +1,3 @@
+## Validity of the angle-pair generalisation (what I checked, not a new proof)
+Kir's PROOF.md Sec. 2 uses theta_-, theta_+ only through: (A) beta1 < max angle => area <= 1/cos(max) <= T; (B) e > min R angle => area <= 1/sin(min) <= T; (C) otherwise all angles are attained by IVT, giving S in H ∩ C1..C4; the Proposition needs 1/|cos|>T forces theta(t1) > theta_+ on (-pi/4,3pi/4) and |sin|<1/T forces theta(t3) in (-theta_-, theta_-) (needs theta_- < pi/4: 35.4 < 45 yes); Lemma 2 split case area <= max(1/s,1/c) <= T; Lemma 3 x-range replaced by the exact inequality the verifiers check. All of these hold for 35.40/54.60 at T=1.727 > sqrt 2. The only 3-4-5-specific numbers in the proof (5/3, 16/5, 9/5, +-5) are recomputed from the angles by the verifiers.
+

@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-astra",
+  "author": "Clean-room C41b referee",
+  "status": "PASS",
+  "verdict": "HOLDS WITH CAVEATS",
+  "value": "1727/1000",
+  "arithmetic": "exact",
+  "inputs": {
+    "certificates/cert.json": "9321c1c51a99b72cd9ac0cce954c45d8b3664a121f4871d24705ea0f0fc7eea0",
+    "certificates/tree.bin.gz": "26c5440053728f26bd8733cfd7b82a8776d880165e42ff0384d83c2e8b076f6a",
+    "sources/producer-argument.md": "a9af6a52005edd329ae65bacbfb8ec08e9677aa9ca39d10d248536092f5a3c14"
+  },
+  "inputs_hash": "bf189ad6bf0b3cb2198bbe3986d5ffb6f94111bcf7a041dd16e0af61450db819",
+  "read_producer_code": false,
+  "ran_producer_code": false,
+  "checker": "referee/geometry.c",
+  "checker_sha256": "60d77fe3688da4c1f4411a1b1b8928cedbf36ff509fc9bfdb2af537debe04496",
+  "front_end": "referee/check.py",
+  "front_end_sha256": "13b2158d62e9809795e8eedd350cdb00dde3d29faa9bed094ed91f2ef49ceaeb",
+  "report": "referee/REFEREE.md",
+  "report_sha256": "1d09e02f88dcd329e566a52b96b9cb30dc957491b52f48bae955114a18f7b37b",
+  "original_referee_report_sha256": "fdd69207f25efa6a788f54a8466086d188c41eb238920ee581ef39bdfc76f0b3",
+  "original_checker_sha256": "0d080ce7b6b1a86515d2289f73be1e9831b195a2405bf107bf297b4295e7867a",
+  "original_front_end_sha256": "c1c450572d55e5e6a266d0504cb55fcf77a0ba0066ab4a413b9a34c8a96a3104",
+  "original_producer_report_sha256": "3ec99bc0973e94807cf7fb626786048f921343c5f00b3609ffcb663c4d12a635",
+  "upstream_proof": {
+    "url": "https://github.com/willk30/optimization-certificates/blob/621a2b015a687491d4b30f5d428d61a380baf2cf/c41b-upper/PROOF.md",
+    "sha256": "0843dd9dd959d121098840704ae1823b68a6fe557822f41a6592e468a369e57e"
+  },
+  "scope": "Packaging transcription of the original referee result. PASS refers to the full rational referee calculation. The dated review records 1325000 distinct stock Python positives and no stock Python ACCEPT at its deadline. The proof input is the verbatim angle-window section of the producer report available to the referee. The upstream proof is separately identified above. Editorial changes to the archived report and source comments are described in the referee README."
+}

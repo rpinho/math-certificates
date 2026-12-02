@@ -1,0 +1,13 @@
+{
+  "os": "macOS 27.2",
+  "architecture": "arm64",
+  "python": "3.12.13",
+  "python_flint": "0.9.0",
+  "numpy": "2.5.4",
+  "gmp": "gmp 6.3.0",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "nice": 10,
+  "python_leaf_workers": 8,
+  "gmp_leaf_workers": 8,
+  "referee_geometry_workers": 1
+}

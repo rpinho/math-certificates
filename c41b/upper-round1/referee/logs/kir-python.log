@@ -1,0 +1,21 @@
+[v1] side conditions OK (T = 1727/1000 = 1.7270000000, K = 4, D = 7)
+[v1] tree parsed: 2633672 leaf boxes; they tile the root box
+[v1] worker 0: 50000 leaves checked
+[v1] worker 0: 100000 leaves checked
+[v1] worker 0: 150000 leaves checked
+[v1] worker 0: 200000 leaves checked
+[v1] worker 0: 250000 leaves checked
+[v1] worker 0: 300000 leaves checked
+[v1] worker 0: 350000 leaves checked
+[v1] worker 0: 400000 leaves checked
+[v1] worker 0: 450000 leaves checked
+[v1] worker 0: 500000 leaves checked
+[v1] worker 0: 550000 leaves checked
+[v1] worker 0: 600000 leaves checked
+[v1] worker 0: 650000 leaves checked
+[v1] worker 0: 700000 leaves checked
+[v1] worker 0: 750000 leaves checked
+[v1] worker 0: 800000 leaves checked
+[v1] worker 0: 850000 leaves checked
+lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

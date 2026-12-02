@@ -1,0 +1,195 @@
+{
+  "claims": [
+    {
+      "value": "1727/1000",
+      "kind": "rigorous",
+      "label": "Area ceiling under the analytic reduction and root checks",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": true
+    },
+    {
+      "value": "1.727",
+      "kind": "rigorous",
+      "label": "Exact decimal expression of the same rational ceiling",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "2633672",
+      "kind": "rigorous",
+      "label": "Leaf count",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "5267343",
+      "kind": "rigorous",
+      "label": "Node count",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "958147",
+      "kind": "rigorous",
+      "label": "One-based index of the largest referee leaf result",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "1.7269999971851",
+      "kind": "rigorous",
+      "label": "Truncated decimal prefix of the largest returned rational, used only for identification",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "552357",
+      "kind": "rigorous",
+      "label": "Fattening closures",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "2081315",
+      "kind": "rigorous",
+      "label": "Arm/joint closures",
+      "producer": "referee/geometry.c",
+      "arithmetic": "exact",
+      "new_bound": false
+    },
+    {
+      "value": "433/250",
+      "kind": "cited",
+      "label": "Prior table upper bound",
+      "source": "https://github.com/teorth/optimizationproblems/blob/8a8e5dcb30960214023bb6597c82504662cbc988/constants/41b.md",
+      "new_bound": false
+    },
+    {
+      "value": "1.732",
+      "kind": "cited",
+      "label": "Decimal form of prior row",
+      "source": "https://github.com/teorth/optimizationproblems/blob/8a8e5dcb30960214023bb6597c82504662cbc988/constants/41b.md",
+      "new_bound": false
+    },
+    {
+      "value": "705/1217",
+      "kind": "cited",
+      "label": "sine of the smaller angle",
+      "source": "sources/producer-argument.md",
+      "new_bound": false
+    },
+    {
+      "value": "992/1217",
+      "kind": "cited",
+      "label": "cosine of the smaller angle",
+      "source": "sources/producer-argument.md",
+      "new_bound": false
+    },
+    {
+      "value": "1/200",
+      "kind": "cited",
+      "label": "Exact table improvement",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "107/141000",
+      "kind": "cited",
+      "label": "Exact tight strip margin",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "704/1217",
+      "kind": "cited",
+      "label": "Nonunit perturbation",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "8633/5000",
+      "kind": "cited",
+      "label": "Lower target perturbation",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "850000",
+      "kind": "cited",
+      "label": "Distinct stock worker-zero positives at original cutoff",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "9",
+      "kind": "cited",
+      "label": "Referee checker/control rejections",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "40",
+      "kind": "cited",
+      "label": "One-based first failure for the reduced target",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "3",
+      "kind": "cited",
+      "label": "Perturbations and checker implementations",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "475000",
+      "kind": "cited",
+      "label": "Disjoint range positives at original cutoff",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "1325000",
+      "kind": "cited",
+      "label": "Total distinct Python positives at original cutoff",
+      "source": "sources/referee-facts.json",
+      "new_bound": false
+    },
+    {
+      "value": "1.644955",
+      "kind": "cited",
+      "label": "Decimal prefix reported for the matching-entrance Lean predicate",
+      "source": "https://github.com/vltanh/lean4-ambidextrous-sofa",
+      "new_bound": false
+    },
+    {
+      "value": "1.64520731",
+      "kind": "cited",
+      "label": "Discretised Romik path, Paper 3, N=50",
+      "source": "https://github.com/OmarMohammedSTEM/Ambidextrous-Sofa-Problem",
+      "new_bound": false
+    }
+  ],
+  "identifiers": {
+    "constant": "41b",
+    "reference_keys": [
+      "Kir2026",
+      "Pat2026",
+      "Pinho2026"
+    ],
+    "source_prs": [
+      438,
+      358
+    ],
+    "producer": "claude-sonnet-5-5",
+    "referee": "gpt-6.2-astra",
+    "packaging": "OpenAI Codex (GPT-6)"
+  }
+}

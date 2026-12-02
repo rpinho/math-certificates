@@ -1,0 +1,36 @@
+root conditions pass; exact midpoint partition: 7186931 nodes, 3593466 leaves
+checked 250000 leaves
+checked 500000 leaves
+checked 750000 leaves
+checked 1000000 leaves
+checked 1250000 leaves
+checked 1500000 leaves
+checked 1750000 leaves
+checked 2000000 leaves
+checked 2250000 leaves
+checked 2500000 leaves
+checked 2750000 leaves
+checked 3000000 leaves
+checked 3250000 leaves
+checked 3500000 leaves
+ACCEPT nodes=7186931 leaves=3593466 fat=529360 joint_or_arm=3064106
+maximum=44206201812969941299034229157991170181594068219443379/25523211224306595225813176280307021010137480429568000 leaf_one_based=1793211
+worst_box_grid=163840 [-137216,-135680] [400,800] [300288,301056] [-97600,-96800] [-137216,-135680] [-95200,-94800] [299520,301056]
+      828.45 real       151.56 user         2.85 sys
+            35340288  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                6503  page reclaims
+                  61  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 547  voluntary context switches
+              575108  involuntary context switches
+         18188407482  instructions retired
+          3755312402  cycles elapsed
+            30097888  peak memory footprint

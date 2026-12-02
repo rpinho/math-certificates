@@ -1,0 +1,47 @@
+{
+  "inputs_sha256": {
+    "cert.json": "9321c1c51a99b72cd9ac0cce954c45d8b3664a121f4871d24705ea0f0fc7eea0",
+    "tree.bin.gz": "26c5440053728f26bd8733cfd7b82a8776d880165e42ff0384d83c2e8b076f6a"
+  },
+  "upstream_commit": "621a2b015a687491d4b30f5d428d61a380baf2cf",
+  "arithmetic": "exact",
+  "comparison": "433/250",
+  "target": "1727/1000",
+  "improvement": "1/200",
+  "tight_strip_margin": "107/141000",
+  "raw_nodes": 5267343,
+  "raw_leaves": 2633672,
+  "release_replays": {
+    "python-flint": {
+      "exit_code": 0,
+      "verdict": "ACCEPT",
+      "leaves": 2633672,
+      "workers": 8,
+      "real_seconds": "4949.63",
+      "maximum_rss_bytes": 52330496,
+      "sampled_group_peak_rss_bytes": 325320704
+    },
+    "c-gmp": {
+      "exit_code": 0,
+      "verdict": "ACCEPT",
+      "leaves": 2633672,
+      "workers": 8,
+      "real_seconds": "1551.95",
+      "maximum_rss_bytes": 9486336,
+      "sampled_group_peak_rss_bytes": 13434880
+    },
+    "referee": {
+      "exit_code": 0,
+      "verdict": "ACCEPT",
+      "leaves": 2633672,
+      "workers": 1,
+      "real_seconds": "231.79",
+      "maximum_rss_bytes": 40894464,
+      "sampled_group_peak_rss_bytes": 44695552
+    }
+  },
+  "maximum_referee_leaf": {
+    "one_based": 958147,
+    "rational": "1332557515747587335564387739265581322594806939656246072489988591500118489820422479239529368036785883924652982579403513807570422425200401642868469/771602500242936574558919136256693096707891445779951596824537682179577209821647196261035363183269365675399346063396326064351314301021430218752000"
+  }
+}

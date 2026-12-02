@@ -1,0 +1,53 @@
+low own: exit=1
+root conditions pass; exact midpoint partition: 5267343 nodes, 2633672 leaves
+REJECT: leaf does not close
+leaf 40 upper 222988407194438269229/129147394826802831360
+
+low gmp: exit=1
+[v2] side conditions OK (T = 8633/5000, K = 4, D = 7); tree 5267343 bytes
+[v2] tree structure OK: 2633672 leaves tile the root box
+REJECT: a leaf box has exact bound >= T
+  failing leaf index (worker 0): 39
+
+low flint: exit=1
+[v1] side conditions OK (T = 8633/5000 = 1.7266000000, K = 4, D = 7)
+[v1] tree parsed: 2633672 leaf boxes; they tile the root box
+REJECT: leaf 39 has bound >= T (checked 40/2633672)
+
+collapse own: exit=1
+root conditions pass; exact midpoint partition: 3 nodes, 2 leaves
+REJECT: leaf does not close
+leaf 1 upper 1870529/466240
+
+collapse gmp: exit=1
+[v2] side conditions OK (T = 1727/1000, K = 4, D = 7); tree 3 bytes
+[v2] tree structure OK: 2 leaves tile the root box
+REJECT: a leaf box has exact bound >= T
+  failing leaf index (worker 0): 0
+
+collapse flint: exit=1
+[v1] side conditions OK (T = 1727/1000 = 1.7270000000, K = 4, D = 7)
+[v1] tree parsed: 2 leaf boxes; they tile the root box
+REJECT: leaf 0 has bound >= T (checked 1/2)
+
+angle own: exit=1
+REJECT: positive, ordered unit vector
+
+angle gmp: exit=1
+corridor 0: bad direction
+corridor 0: 1/sin > T
+corridor 0: h-range
+corridor 1: bad direction
+corridor 1: 1/cos > T
+corridor 1: h-range
+corridor 2: bad direction
+corridor 2: 1/cos > T
+corridor 2: h-range
+corridor 3: bad direction
+corridor 3: 1/sin > T
+corridor 3: h-range
+REJECT: side conditions
+
+angle flint: exit=1
+REJECT: side conditions failed: constraint 0: not a unit vector in the open first quadrant; constraint 0: band area exceeds T; constraint 1: not a unit vector in the open first quadrant; constraint 1: band area exceeds T; constraint 2: not a unit vector in the open first quadrant; constraint 2: band area exceeds T; constraint 3: not a unit vector in the open first quadrant; constraint 3: band area exceeds T; window: 1/cos(max angle) > T; window: 1/sin(min right angle) > T; h-range of constraint 0 must be [-(s+c),1]; h-range of constraint 1 must be [0,1+s+c]; h-range of constraint 2 must be [-(s+c),1]; h-range of constraint 3 must be [0,1+s+c]
+

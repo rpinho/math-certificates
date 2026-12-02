@@ -1,0 +1,22 @@
+[v2] side conditions OK (T = 1727/1000, K = 4, D = 7); tree 5267343 bytes
+[v2] tree structure OK: 2633672 leaves tile the root box
+[v2] worker 0: 200000 leaves checked
+[v2] ACCEPT: every leaf has exact area bound < T = 1727/1000
+     1551.95 real      2196.28 user        23.21 sys
+             9486336  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               37231  page reclaims
+                  55  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  19  voluntary context switches
+             5103933  involuntary context switches
+       2944299343694  instructions retired
+        783973118226  cycles elapsed
+             9404872  peak memory footprint
