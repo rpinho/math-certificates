@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T16:10Z",
+  "teorth_main": "9044ccaf94ae1f0db5b549027462239bba32e0bf",
+  "constants_47a_strongest_lower": ">1.7069150840375* [Wei2026]",
+  "open_prs": 12,
+  "open_prs_touching_47a": [],
+  "open_pr_numbers": [
+    281,
+    290,
+    381,
+    382,
+    478,
+    479,
+    480,
+    481,
+    483,
+    484,
+    485,
+    486
+  ],
+  "pr468": "merged 2026-11-29T20:00:50Z; consolidated #321, #341, #350, #392, #401, #405 and #423 into constants/47a.md",
+  "heads": {
+    "cweill/c47-lower-bound": "0f9cffe50585f3d41cac46055f739dba47931c71 (2026-11-27)",
+    "AndreRoehrig/optimization-constants-certificates": "812a0aa62e5c (2026-11-24)",
+    "tejasvi/square-maximal-weak-type": "3af09fc359ce (2026-10-28)",
+    "BakeLab/Epi-results": "97fa6a420f41 (2026-09-14)",
+    "google-deepmind/alphaevolve_results": "4226acbf237f (2026-01-05)",
+    "openai/math": "3344da59991e (2026-11-25)",
+    "kisonecat/openai-math": "77bce8d6471b (2026-10-09)",
+    "plasma-ai/erdos": "6ca84eeb1eb9 (2026-11-16)"
+  },
+  "code_search_c47-witness-rectangles-v1": "only cweill/c47-lower-bound and rpinho/math-certificates",
+  "lab_repo_code_search_maximal_operator": "no C47 / centred-square maximal constant files in openai/math, plasma-ai/erdos, BakeLab/Epi-results, google-deepmind/alphaevolve_results",
+  "arxiv": "export.arxiv.org query maximal AND weak type AND squares, newest first: no new C47 paper"
+}

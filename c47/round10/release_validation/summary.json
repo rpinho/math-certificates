@@ -1,0 +1,118 @@
+{
+ "certificate_sha256": "81a2da8021d8bad4b30371e60b5b3a158737ec535131b9f6a925ba4418fa54c6",
+ "q": "71490162176050455516978144942234743464163519001788796704943829/41880369947337325680536644258650678468647321600000000000000000",
+ "replays": {
+  "exact": {
+   "exit": 0,
+   "seconds": 542.76,
+   "peak_rss_bytes": 93175808,
+   "peak_rss_MiB": 88.9
+  },
+  "controls": {
+   "exit": 0,
+   "seconds": 458.76,
+   "peak_rss_bytes": 209338368,
+   "peak_rss_MiB": 199.6
+  },
+  "finite": {
+   "exit": 0,
+   "seconds": 0.14,
+   "peak_rss_bytes": 69976064,
+   "peak_rss_MiB": 66.7
+  },
+  "weill": {
+   "exit": 0,
+   "seconds": 17.53,
+   "peak_rss_bytes": 120455168,
+   "peak_rss_MiB": 114.9
+  },
+  "own": {
+   "exit": 0,
+   "seconds": 44.76,
+   "peak_rss_bytes": 106037248,
+   "peak_rss_MiB": 101.1
+  },
+  "referee": {
+   "exit": 0,
+   "seconds": 4.09,
+   "peak_rss_bytes": 116654080,
+   "peak_rss_MiB": 111.2
+  },
+  "referee_slabs": {
+   "exit": 0,
+   "seconds": 6.95,
+   "peak_rss_bytes": 98762752,
+   "peak_rss_MiB": 94.2
+  },
+  "referee17_baseline": {
+   "exit": 0,
+   "seconds": 8.16,
+   "peak_rss_bytes": 77447168,
+   "peak_rss_MiB": 73.9
+  },
+  "referee17_candidate": {
+   "exit": 0,
+   "seconds": 42.85,
+   "peak_rss_bytes": 127811584,
+   "peak_rss_MiB": 121.9
+  },
+  "referee17_controls": {
+   "exit": 0,
+   "seconds": 4.39,
+   "peak_rss_bytes": 126631936,
+   "peak_rss_MiB": 120.8
+  }
+ },
+ "earlier_referee_runs": [
+  "referee",
+  "referee_slabs"
+ ],
+ "current_referee_runs": [
+  "referee17_baseline",
+  "referee17_candidate",
+  "referee17_controls"
+ ],
+ "checks": {
+  "referee17_candidate_bound": true,
+  "referee17_all_witnesses": true,
+  "referee17_baseline": true,
+  "referee17_controls": true,
+  "referee17_original_results": true,
+  "exact_PASS_and_ratio_eq_q": true,
+  "weill_PASS_and_L_eq_q": true,
+  "own_PASS_and_ratio_eq_q": true,
+  "referee_ratio_eq_q": true,
+  "referee_slabs_ratio_eq_q": true,
+  "referee_finite_eq_finite_json": true,
+  "finite_json_byte_identical_to_finite_pinho": true,
+  "controls_7_of_7_rejected": true,
+  "witnesses_21380": true,
+  "atoms_3537": true,
+  "all_exit_codes_zero": true
+ },
+ "controls_attempt1": {
+  "exit": 1,
+  "note": "all 7 cases rejected (rc 1, FAIL) but rejection_controls.py raised FileNotFoundError writing logs/ (folder absent); rerun unchanged after mkdir logs",
+  "log": "release_validation/controls-attempt1.log"
+ },
+ "weill_checker": {
+  "source": "https://github.com/cweill/c47-lower-bound",
+  "commit": "0f9cffe50585f3d41cac46055f739dba47931c71",
+  "file": "independent_check.py",
+  "sha256": "c868c14e82e084cff9a6b0f2d3152250fac224a82de018707d0450efd17f5114",
+  "shipped": false
+ },
+ "comparison": {
+  "margins": {
+   "Weill [Wei2026]": "0.0000937667903",
+   "Roehrig [R2026d]": "0.0008443141213",
+   "round 9 [Pinho2026b]": "0.0014175358278"
+  },
+  "q_prefix": "1.707008850827872",
+  "finite_prefix": "1.70700885082780",
+  "completion_gain": 6.39664737730933e-05,
+  "reoptimisation_gain": 2.9800316572978165e-05,
+  "periodic_gain_over_Weill": 9.376679034607146e-05,
+  "result": "PASS"
+ }
+}

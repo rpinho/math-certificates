@@ -1,0 +1,15 @@
+{
+  "number": 405,
+  "author": {
+    "id": "MDQ6VXNlcjIzNDM3MTE=",
+    "is_bot": false,
+    "login": "cweill",
+    "name": "Charles Weill"
+  },
+  "title": "C47: candidate lower bound 1.7069150840375*",
+  "state": "CLOSED",
+  "url": "https://github.com/teorth/optimizationproblems/pull/405",
+  "body": "This raises the C47 lower bound to $C_{47} > 1.7069150840375$\\*. The best open claim is $1.7061645367065$\\* ([#392](https://github.com/teorth/optimizationproblems/pull/392)); the merged record is $\\Phi\\approx1.6855099933$ [Lin2026].\n\n- **Construction.** A periodic measure with 3,537 rational atoms and 9,308 witness rectangles. It is grown from the 452-atom measure of #392, itself a reworking of Pinho's round-nine measure (#350).\n  - The search uses smoothed gradient ascent over all atom positions, masses and both periods.\n  - It adds witness squares at uncovered centers.\n  - It repeatedly inserts small atoms into uncovered regions.\n- **Periodic ratio.** $q = 1.70691508403752643035\\ldots$, exact fraction in the [certificate README](https://github.com/cweill/c47-lower-bound/tree/0f9cffe50585f3d41cac46055f739dba47931c71) and `exact.json`.\n- **Finite function.** Tomar's finite-period argument with $N=516653004122147$ and a two-cell margin gives $q(1-4/N)^2>1.7069150840375$ for an integrable function.\n- **Checks.** Pinho's unmodified `verify_exact.py` and `finite_instance.py` ([rpinho/math-certificates `ff861fe`](https://github.com/rpinho/math-certificates/tree/ff861fefd56af14b7e24d6a4cbd5b7160fe3eeee/c47/round9)) both pass. A separately written exact checker gives the same fraction. Pinho's `rejection_controls.py` refuses all 7 corrupted certificates.\n- **Certificate and outputs:** [cweill/c47-lower-bound at `0f9cffe`](https://github.com/cweill/c47-lower-bound/tree/0f9cffe50585f3d41cac46055f739dba47931c71).\n\nCONTRIBUTING.md line 45 says competing rows are merged in order. So this branches from `main`, not from #392, and appends one row to the lower-bound table. `scripts/check_pages.py` reports 0 errors, 0 warnings, 0 notes.\n\nClaude (Anthropic), running in [sagent](https://github.com/rekursiv-ai/sagent) agents with results tracked in [Trackinizer](https://github.com/rekursiv-ai/trackinizer), carried out the search, wrote the checker and prepared the text. Charles Weill reviewed the result and replayed both of Pinho's checkers on the certificate.\n\n\n\n\n",
+  "mergedAt": null,
+  "closedAt": "2026-11-29T20:03:03Z"
+}

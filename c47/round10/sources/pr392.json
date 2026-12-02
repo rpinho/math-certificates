@@ -1,0 +1,15 @@
+{
+  "number": 392,
+  "author": {
+    "id": "MDQ6VXNlcjg3NTE3Mg==",
+    "is_bot": false,
+    "login": "AndreRoehrig",
+    "name": "André Röhrig"
+  },
+  "title": "Improve C9, C47 and C49 lower bounds with verification certificates",
+  "state": "CLOSED",
+  "url": "https://github.com/teorth/optimizationproblems/pull/392",
+  "body": "This PR proposes three computer-assisted lower bounds. Each decimal in the last column is certified by a finite construction.\n\n| Constant | Previous construction | Proposed strict lower bound |\n| --- | --- | --- |\n| C9, Shannon capacity of the 7-cycle | 3.258838705444608832… [Tang](https://github.com/teorth/optimizationproblems/pull/296) | **3.25883916095583330** |\n| C47, centered maximal constant for squares in the plane | 1.705591315040972705… [Pinho, round 9](https://github.com/teorth/optimizationproblems/pull/350) | **1.7061645367065** |\n| C49, three-sunflower-free capacity | 1.567867203055880727… [Canli's extension of Tilley](https://github.com/teorth/optimizationproblems/pull/379#issuecomment-7066247701) | **1.567868436047630** |\n\n- **C9** uses a larger independent set in the same dimension, 680. Tang's unmodified checker reproduces its 349-digit cardinality. A second calculation of the neighborhood counts leads to the same result and verifies the strict decimal comparison. [Construction and replay](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/812a0aa62e5ca32d6c3d09efa98045dca0bc6489/notes/c9.md)\n- **C47** varies the weights and positions of Pinho's 452 atoms. Pinho's exact geometry checker reproduces the union of 3,808 witness rectangles, and the finite-instance checker verifies the bound after truncating and smoothing the measure. [Construction and replay](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/812a0aa62e5ca32d6c3d09efa98045dca0bc6489/notes/c47.md)\n- **C49** adds 455 disjoint product families and 1,059,497 sets to the 54-point block. Canli's published referee also checks the antichain and sunflower conditions and reproduces the four port counts. A chain of $2^{55}+1$ blocks certifies the decimal. [Construction and replay](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/812a0aa62e5ca32d6c3d09efa98045dca0bc6489/notes/c49.md)\n\nThe README and the three constant pages record the new bounds with verification asterisks. The pages give the finite parameters and, for C47 and C49, the limiting values. All three verifiers and the SHA-256 manifest passed at the [pinned certificate commit](https://github.com/AndreRoehrig/optimization-constants-certificates/tree/812a0aa62e5ca32d6c3d09efa98045dca0bc6489). The repository's page checker reports zero errors and zero warnings.\n\nOpenAI Codex performed the searches, implemented the verification programs, and prepared the text. André Röhrig personally reviewed the mathematical arguments, references, and supporting material.\n",
+  "mergedAt": null,
+  "closedAt": "2026-11-29T20:02:53Z"
+}

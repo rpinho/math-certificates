@@ -1,0 +1,8 @@
+raised-claim 1 {'result': 'FAIL', 'error': 'ratio 71490162176050455516978144942234743464163519001788796704943829/41880369947337325680536644258650678468647321600000000000000000 is below claim 87268264375061591207248712087740019328748603915367838561038183201255673/51123498470870758887373833323548191490048000000000000000000000000000000', 'seconds': 611.4195301532745}
+changed-heavy-mass 1 {'result': 'FAIL', 'error': 'witness lacks strict mass margin', 'seconds': 0.08840489387512207}
+oversized-radius 1 {'result': 'FAIL', 'error': 'witness lacks strict mass margin', 'seconds': 0.09438776969909668}
+expanded-rectangle 1 {'result': 'FAIL', 'error': 'rectangle not inside witness', 'seconds': 0.08410072326660156}
+atom-outside-cell 1 {'result': 'FAIL', 'error': 'invalid atom', 'seconds': 0.04710674285888672}
+zero-mass 1 {'result': 'FAIL', 'error': 'invalid atom', 'seconds': 0.03624606132507324}
+duplicate-atom 1 {'result': 'FAIL', 'error': 'duplicate atom', 'seconds': 0.05497622489929199}
+rc exit 0

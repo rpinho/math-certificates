@@ -1,0 +1,21 @@
+{
+  "model": "OpenAI gpt-6.2-astra",
+  "author": "c47_referee17",
+  "status": "PASS",
+  "verdict": "HOLDS WITH CAVEATS",
+  "value": "1.7070088508278",
+  "arithmetic": "exact",
+  "inputs": {
+    "certificates/c47_3537atoms_1.7070088508278.json": "81a2da8021d8bad4b30371e60b5b3a158737ec535131b9f6a925ba4418fa54c6",
+    "certificates/finite_pinho.json": "c653f415ad3196fcdd4a6ac490886ab5c57c78d9e547154a6c8130f16c5a71a8",
+    "referee/sources/tomar-lemmas.tex": "201d8a54d478bdaaadbc2b6adf090b4f0f1ecb7959bfb61ce5cf72d76fda7afe"
+  },
+  "inputs_hash": "668f8ae0f65eda374a124f908f43218a552dc3f1f3739a8a967217fd5e359bf0",
+  "read_producer_code": false,
+  "ran_producer_code": false,
+  "checker": "referee/referee_check.py",
+  "checker_sha256": "77c8e94489d5be144d0558b60a6732c94a75b85cb169c386d2828831b74d600c",
+  "report": "referee/REFEREE.md",
+  "report_sha256": "5e10ae0ddb4c49fd74bb248e0d809a7eb4a3ed185eabd54410a25d8c05fe8025",
+  "note": "Transcribed from referee 17. The proof input is the pinned excerpt of Tomar's Lemmas 6.1 and 6.2 cited in the report. The referee derived the finite construction from the data. For its baseline it also read Weill's public data. During input identification a checksum wildcard read three extra producer JSON files; only filenames and hashes were displayed, and their fields were not inspected or used."
+}

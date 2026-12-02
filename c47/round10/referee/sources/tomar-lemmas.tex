@@ -1,0 +1,15 @@
+\begin{lemma}\label{lem:rect}
+Let $\mu$ be such a measure, let $\lambda>0$, let $S$ be a finite set of atoms of $\mu$, and let $0<\rho\le\sqrt{\mu(S)/(4\lambda)}$. Then $M\mu\ge\lambda$ on the rectangle $R_S(\rho)=\bigcap_{p\in S}Q(p,\rho)$.
+\end{lemma}
+
+\begin{proof}
+If $x\in R_S(\rho)$, then $|p-x|_\infty\le\rho$ for every $p\in S$, so $S\subset Q(x,\rho)$ and $\mu(Q(x,\rho))\ge\mu(S)\ge4\lambda\rho^2$.
+\end{proof}
+
+\begin{lemma}\label{lem:periodic}
+Let $\mu$ be periodic with respect to the lattice $P_x\Z\times P_y\Z$, with finitely many atoms in the cell $C=[0,P_x)\times[0,P_y)$, and let $\lambda>0$. Let $U$ be the union of the lattice translates of finitely many rectangles $R_1,\dots,R_n$, where each $R_i$ is contained in $R_{S_i}(\rho_i)$ for a finite set $S_i$ of atoms of $\mu$ and a number $0<\rho_i<\sqrt{\mu(S_i)/(4\lambda)}$. Then $c_2\ge\lambda\,|U\cap C|/\mu(C)$.
+\end{lemma}
+
+\begin{proof}
+We follow Lin's argument \cite{Lin26b}, which adapts the smoothing of point masses in \cite[Lemma~1.1]{Ald00} to atoms of arbitrary positive mass. Let $q$ be an integer with $q\min(P_x,P_y)\ge\max_i\rho_i$, let $N\ge2q$, and let $\mu_N$ be the restriction of $\mu$ to $B_N=[0,NP_x)\times[0,NP_y)$. Call the $(N-2q)^2$ cells $[kP_x,(k+1)P_x)\times[lP_y,(l+1)P_y)$ with $q\le k,l<N-q$ inner. Replace every atom $m\delta_p$ of $\mu_N$ by $m(2\varepsilon)^{-2}\mathbf 1_{Q(p,\varepsilon)}$, and call the sum $f_\varepsilon$, so that $\|f_\varepsilon\|_1=N^2\mu(C)$. Let $x$ be a point of an inner cell that lies in a translate $R_i+t$ by a lattice vector $t$. As in the proof of Lemma~\ref{lem:rect}, every atom $p$ in $S_i+t$ satisfies $|p-x|_\infty\le\rho_i$. Hence $p\in B_N$, and $Q(x,\rho_i+\varepsilon)$ contains $Q(p,\varepsilon)$, so $Mf_\varepsilon(x)\ge\mu(S_i)/(4(\rho_i+\varepsilon)^2)\ge\lambda$ if $\varepsilon\le\min_i\bigl(\sqrt{\mu(S_i)/(4\lambda)}-\rho_i\bigr)$. Since $U$ is periodic, its part in the inner cells has measure $(N-2q)^2|U\cap C|$, and \eqref{eq:weak} for $f_\varepsilon$ gives $c_2\ge\lambda|\{Mf_\varepsilon\ge\lambda\}|/\|f_\varepsilon\|_1\ge\lambda(N-2q)^2|U\cap C|/(N^2\mu(C))$. Letting $N\to\infty$ proves the lemma.
+\end{proof}

@@ -1,0 +1,157 @@
+{
+  "claims": [
+    {
+      "value": "1.7070088508278",
+      "kind": "rigorous",
+      "producer": "finite_instance.py",
+      "arithmetic": "exact",
+      "new_bound": true,
+      "label": "Finite C47 lower bound; producer finite_instance.py (also referee/referee_check.py)"
+    },
+    {
+      "value": "101451883229446825116877689420081259201893224773122841314892539437357059053790090147528309/59432546691394460530032609331082846840789946219662930717655254461877059584000000000000000",
+      "kind": "rigorous",
+      "producer": "finite_instance.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact finite ratio; producer finite_instance.py (also referee/referee_check.py)"
+    },
+    {
+      "value": "71490162176050455516978144942234743464163519001788796704943829/41880369947337325680536644258650678468647321600000000000000000",
+      "kind": "rigorous",
+      "producer": "verify_exact.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Exact periodic ratio q; producer verify_exact.py (also check_c47.py, referee/referee_check.py, Weill checker)"
+    },
+    {
+      "value": "1.70700885082780",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Downward decimal prefix of the finite ratio; producer comparison.py"
+    },
+    {
+      "value": "1.707008850827872",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Downward decimal prefix of q; producer comparison.py"
+    },
+    {
+      "value": "0.0000937667903",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Printed margin over Weill; producer comparison.py"
+    },
+    {
+      "value": "0.0014175358278",
+      "kind": "rigorous",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Printed margin over round 9; producer comparison.py"
+    },
+    {
+      "value": "1.7069150840375",
+      "kind": "cited",
+      "source": "sources/pr405.json",
+      "new_bound": false,
+      "label": "Weill printed bound [Wei2026]; cited from the table and #405"
+    },
+    {
+      "value": "1.7055913150",
+      "kind": "cited",
+      "source": "sources/pr350.json",
+      "new_bound": false,
+      "label": "Round-9 printed bound [Pinho2026b]; cited from the table and #350"
+    },
+    {
+      "value": "6.4e-5",
+      "kind": "estimate",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Witness-completion gain at Weill measure, rounded exact difference; producer comparison.py"
+    },
+    {
+      "value": "3.0e-5",
+      "kind": "estimate",
+      "producer": "comparison.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Re-optimisation plus further completion gain, rounded exact difference; producer comparison.py"
+    },
+    {
+      "value": "3537",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Atom count from the raw candidate measure; referee 17, referee/referee_check.py"
+    },
+    {
+      "value": "21380",
+      "kind": "rigorous",
+      "producer": "referee/referee_check.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Witness count from the raw candidate; referee 17, referee/referee_check.py"
+    },
+    {
+      "value": "2",
+      "kind": "rigorous",
+      "producer": "finite_instance.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Boundary cells h; producer finite_instance.py"
+    },
+    {
+      "value": "188354898718809",
+      "kind": "rigorous",
+      "producer": "finite_instance.py",
+      "arithmetic": "exact",
+      "new_bound": false,
+      "label": "Block side N; producer finite_instance.py"
+    },
+    {
+      "value": "9308",
+      "kind": "cited",
+      "source": "sources/pr405.json",
+      "new_bound": false,
+      "label": "Weill's witness count; cited from #405 and the table"
+    },
+    {
+      "value": "452",
+      "kind": "cited",
+      "source": "sources/pr392.json",
+      "new_bound": false,
+      "label": "Roehrig's atom count; cited from #392 and the table"
+    },
+    {
+      "value": "9",
+      "kind": "cited",
+      "source": "sources/pr350.json",
+      "new_bound": false,
+      "label": "Round-9 label; cited history"
+    },
+    {
+      "value": "6.2",
+      "kind": "cited",
+      "source": "https://doi.org/10.5281/zenodo.23716077",
+      "new_bound": false,
+      "label": "Tomar lemma number; cited paper"
+    },
+    {
+      "value": "256",
+      "kind": "cited",
+      "source": "sources/refresh.json",
+      "new_bound": false,
+      "label": "SHA-256 hash name; label only"
+    }
+  ]
+}

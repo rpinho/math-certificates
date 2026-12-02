@@ -1,0 +1,32 @@
+{
+  "note": "Exact periodic ratios from the round-10 producer's search history. Each value is an exact checker output on a certificate; the intermediate certificates are not shipped. Weill's value was recomputed from his public certificate. The measure (atoms, masses, periods) of the completion steps is identical to Weill's; re-optimisation then moves positions and periods only.",
+  "steps": [
+    {
+      "label": "Weill 0f9cffe certificate (3,537 atoms, 9,308 witnesses)",
+      "ratio": "5718898815054559010101290961477464828771919605743034662855581/3350429595786986054442931540692054277491785728000000000000000",
+      "checker": "verify_exact.py (round 9, unmodified) and Weill's independent_check.py, identical fraction",
+      "certificate_sha256": "8d140ec8ff97b222200c7d3def728f0569ee01c6c6061e1f2888faca7446b596"
+    },
+    {
+      "label": "witness completion, round 1 (Weill's measure unchanged)",
+      "ratio": "11438208799486353411006950565658931547149729302410404566761617/6700859191573972108885863081384108554983571456000000000000000",
+      "checker": "Weill's independent_check.py"
+    },
+    {
+      "label": "witness completion, round 2 (Weill's measure unchanged; 19,213 witnesses); split point for the two gains quoted in README.md",
+      "ratio": "11438226260442853027802395528075636809738900888596223253148577/6700859191573972108885863081384108554983571456000000000000000",
+      "checker": "Weill's independent_check.py"
+    },
+    {
+      "label": "witness completion, round 3, then position/period re-optimisation with further completion (counted in the second gain)",
+      "ratio": "2859557919052959057784697431674291316946734407193809339743523/1675214797893493027221465770346027138745892864000000000000000",
+      "checker": "Weill's independent_check.py"
+    },
+    {
+      "label": "final round-10 certificate",
+      "ratio": "71490162176050455516978144942234743464163519001788796704943829/41880369947337325680536644258650678468647321600000000000000000",
+      "checker": "verify_exact.py, check_c47.py, Weill's independent_check.py, referee/referee_check.py",
+      "certificate_sha256": "81a2da8021d8bad4b30371e60b5b3a158737ec535131b9f6a925ba4418fa54c6"
+    }
+  ]
+}

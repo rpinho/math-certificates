@@ -1,0 +1,23 @@
+{
+  "target": "teorth/optimizationproblems",
+  "new_bound": true,
+  "producer_author": "producer search-and-checker session",
+  "producer_model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "replay_inputs": {
+    "certificates/c47_3537atoms_1.7070088508278.json": "certificate",
+    "certificates/finite_pinho.json": "certificate",
+    "referee/sources/tomar-lemmas.tex": "proof"
+  },
+  "publication_commit": "8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_tree": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json",
+  "linked_trees": {
+    "cweill/c47-lower-bound@0f9cffe50585f3d41cac46055f739dba47931c71": "sources/publish-trees/cweill__c47-lower-bound@0f9cffe50585f3d41cac46055f739dba47931c71.json",
+    "AndreRoehrig/optimization-constants-certificates@812a0aa62e5ca32d6c3d09efa98045dca0bc6489": "sources/publish-trees/AndreRoehrig__optimization-constants-certificates@812a0aa62e5ca32d6c3d09efa98045dca0bc6489.json",
+    "teorth/optimizationproblems@9044ccaf94ae1f0db5b549027462239bba32e0bf": "sources/publish-trees/teorth__optimizationproblems@9044ccaf94ae1f0db5b549027462239bba32e0bf.json",
+    "teorth/optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988": "sources/publish-trees/teorth__optimizationproblems@8a8e5dcb30960214023bb6597c82504662cbc988.json"
+  },
+  "submitter": "rpinho",
+  "destination": "c47/round10",
+  "base": "teorth/optimizationproblems main 8a8e5dcb30960214023bb6597c82504662cbc988",
+  "publication_links": "COMMIT_SHA denotes the pending certificate commit in rpinho/math-certificates. The publication tree is teorth main at the branch point; the PR adds a row to constants/47a.md and edits README.md there."
+}

@@ -1,0 +1,221 @@
+{
+ "commit": "812a0aa62e5ca32d6c3d09efa98045dca0bc6489",
+ "repo": "AndreRoehrig/optimization-constants-certificates",
+ "sha": "812a0aa62e5ca32d6c3d09efa98045dca0bc6489",
+ "truncated": false,
+ "tree": [
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "fb66c5e8983fee9543a979e370b95a6d5c0d57d5",
+   "size": 71,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/fb66c5e8983fee9543a979e370b95a6d5c0d57d5"
+  },
+  {
+   "path": "MANIFEST.sha256",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "f336158159b6bd4e81cbd6894e69aa4cd908da8e",
+   "size": 2028,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/f336158159b6bd4e81cbd6894e69aa4cd908da8e"
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "2a5e617fac46cf47d49512dedda0dc288c694cb2",
+   "size": 4921,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/2a5e617fac46cf47d49512dedda0dc288c694cb2"
+  },
+  {
+   "path": "certificates",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "d40a8077965e0d8765bba23ac01701ced79ffe52",
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/trees/d40a8077965e0d8765bba23ac01701ced79ffe52"
+  },
+  {
+   "path": "certificates/c47.json.gz",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4f460bab4e42c2fea19fe63ed5082c4f4db1e3b8",
+   "size": 394797,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/4f460bab4e42c2fea19fe63ed5082c4f4db1e3b8"
+  },
+  {
+   "path": "certificates/c49.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "38bd6333b242a63ee301e3c09f71071bdb4c0308",
+   "size": 21414,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/38bd6333b242a63ee301e3c09f71071bdb4c0308"
+  },
+  {
+   "path": "certificates/c9.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8f3342569492dfd04e3e575b354454b3437b884e",
+   "size": 1558,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/8f3342569492dfd04e3e575b354454b3437b884e"
+  },
+  {
+   "path": "certificates/maximum_term.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "8c3e53499ba77bf72a1680dfe75a82be61200de8",
+   "size": 177,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/8c3e53499ba77bf72a1680dfe75a82be61200de8"
+  },
+  {
+   "path": "certificates/maximum_term_verification.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b17f7a467d3fe3bf99994d09d8b3ac8441b848d9",
+   "size": 1149,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/b17f7a467d3fe3bf99994d09d8b3ac8441b848d9"
+  },
+  {
+   "path": "certificates/turan.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e86a955078adbfda5912cda294d2ed4754be00ae",
+   "size": 800,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/e86a955078adbfda5912cda294d2ed4754be00ae"
+  },
+  {
+   "path": "certificates/turan_verification.json",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "0432ac42b52959fcf47e2957efa3cb4e0d6364a2",
+   "size": 1231,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/0432ac42b52959fcf47e2957efa3cb4e0d6364a2"
+  },
+  {
+   "path": "notes",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "9e469be2663446edbf51bf83a4a0739057a053b5",
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/trees/9e469be2663446edbf51bf83a4a0739057a053b5"
+  },
+  {
+   "path": "notes/c47.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e11df83c0879fb6a79b3a9eba7055ef97667e94a",
+   "size": 3528,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/e11df83c0879fb6a79b3a9eba7055ef97667e94a"
+  },
+  {
+   "path": "notes/c49.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "fde0d4a4e6cb57595898356f67848924045dc0d6",
+   "size": 4111,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/fde0d4a4e6cb57595898356f67848924045dc0d6"
+  },
+  {
+   "path": "notes/c9.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "001936e04f59752181f989c669482a2b142a6504",
+   "size": 3366,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/001936e04f59752181f989c669482a2b142a6504"
+  },
+  {
+   "path": "notes/maximum_term.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "d76c7312877623dd7b4b0c474f3afb6fbb18f024",
+   "size": 5365,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/d76c7312877623dd7b4b0c474f3afb6fbb18f024"
+  },
+  {
+   "path": "notes/turan.md",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "64acd8eabf8639e10bad0942eb61051d66253b7b",
+   "size": 9988,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/64acd8eabf8639e10bad0942eb61051d66253b7b"
+  },
+  {
+   "path": "requirements.txt",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "7df927e8c60026dafc7b7cc9fbcb6dc348332593",
+   "size": 14,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/7df927e8c60026dafc7b7cc9fbcb6dc348332593"
+  },
+  {
+   "path": "scripts",
+   "mode": "040000",
+   "type": "tree",
+   "sha": "c9cda9a4310941d57eee7ad80c3b6c4d8c451462",
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/trees/c9cda9a4310941d57eee7ad80c3b6c4d8c451462"
+  },
+  {
+   "path": "scripts/audit.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "e7075d54ed05af1a3f09074e96808d22c6bdf24d",
+   "size": 6032,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/e7075d54ed05af1a3f09074e96808d22c6bdf24d"
+  },
+  {
+   "path": "scripts/c9_patterns.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "b36073e2e902a9e3b4d359b4f898fe99ca18e496",
+   "size": 6007,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/b36073e2e902a9e3b4d359b4f898fe99ca18e496"
+  },
+  {
+   "path": "scripts/certify_c47.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "9cdb2e66eeaca08bb8b3743d911f28ae47e1e2e9",
+   "size": 6506,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/9cdb2e66eeaca08bb8b3743d911f28ae47e1e2e9"
+  },
+  {
+   "path": "scripts/certify_c49.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "cfe483958d4ea90de42c40111039319c4aca8114",
+   "size": 9075,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/cfe483958d4ea90de42c40111039319c4aca8114"
+  },
+  {
+   "path": "scripts/certify_c9.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "a7f48a4d9e783a9df5219245ffad002e9ad171d3",
+   "size": 4999,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/a7f48a4d9e783a9df5219245ffad002e9ad171d3"
+  },
+  {
+   "path": "scripts/certify_maximum_term.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "a7b960dbd73a952d0ce519a9a635092df6f72b37",
+   "size": 5753,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/a7b960dbd73a952d0ce519a9a635092df6f72b37"
+  },
+  {
+   "path": "scripts/certify_turan.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "25348b79c8e0fdc90afcb8260aa41108aa27acbb",
+   "size": 4899,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/25348b79c8e0fdc90afcb8260aa41108aa27acbb"
+  },
+  {
+   "path": "scripts/replay_c49_canli.py",
+   "mode": "100644",
+   "type": "blob",
+   "sha": "4f3f4e18893bc63c3b50ad01ca0c8c5044c1dfec",
+   "size": 2353,
+   "url": "https://api.github.com/repos/AndreRoehrig/optimization-constants-certificates/git/blobs/4f3f4e18893bc63c3b50ad01ca0c8c5044c1dfec"
+  }
+ ]
+}

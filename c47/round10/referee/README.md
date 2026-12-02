@@ -1,0 +1,13 @@
+# C47 clean-room AI referee
+
+The current referee used OpenAI gpt-6.2-astra, a different model family from the producer, Claude Opus 5.5. Both referees returned **HOLDS WITH CAVEATS**. Human review is pending.
+
+**Current replay (referee 17).** The referee wrote its own exact checker. It checked every witness against the periodic atoms, swept the rectangle union, and recovered both the periodic fraction and the strictly larger-than-claimed finite ratio. It also reproduced Weill's baseline. Its sole caveat concerns input identification. A checksum wildcard read three extra producer JSON files and displayed only their names and hashes. None of their fields entered the checker or the conclusion. The referee read or ran no producer or prior referee code and did not open the earlier report. [Report](REFEREE.md) · [Checker](referee_check.py) · [Controls](controls.py)
+
+**Earlier record (referee 16).** Claude Opus 5.5 ran in a separate context on the producer's model. Its two caveats were same-model AI review and a typo in the producer's original note. The smear-radius denominator in that note was missing eleven zeros. The printed radius failed 21,142 witnesses. The rational radius in the finite certificate passed every witness. The earlier archival report and logs are kept for the record. [Earlier report](earlier/REFEREE.md) · [Earlier logs](earlier/logs/) · [Original producer note](sources/producer-report.md)
+
+**Source and replay files.** The current referee's report, checker, controls, three result JSONs and prior-art note are verbatim. Their references to the original job layout describe that run. The finite input is [here](../certificates/finite_pinho.json), and the release commands are in [REPRODUCE.md](../REPRODUCE.md). The baseline, candidate and controls are reproduced from public Weill data and this packet's certificate. [Baseline](baseline_result.json) · [Candidate](candidate_result.json) · [Controls output](controls_result.json) · [Prior art](PRIOR_ART.md)
+
+The replay's mathematical proof source is Tejasvi Singh Tomar's paper, *Bounds for the weak type (1,1) constant of the centred maximal operator over squares*, following Lin. The packet includes an unmodified excerpt, lines 304–318 of the pinned TeX source cited in the referee report. The author licenses the paper under CC BY 4.0. [Excerpt](sources/tomar-lemmas.tex) · [Paper](https://doi.org/10.5281/zenodo.23716077) · [License](https://creativecommons.org/licenses/by/4.0/)
+
+The release copy relativises the job-directory path in the earlier report and the script path in the archived failed-control traceback. The traceback, exit code and earlier verdict are preserved.
